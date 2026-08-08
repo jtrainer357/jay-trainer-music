@@ -6,7 +6,7 @@ const json = (body, status = 200) =>
 
 export async function onRequestPost({ request, env }) {
   try {
-    const { firstName, email } = await request.json();
+    const { firstName, email, form } = await request.json();
 
     if (!email) {
       return json({ error: "Email is required" }, 400);
@@ -17,8 +17,15 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "Newsletter service not configured" }, 500);
     }
 
+    // Route to a specific Kit form when requested (e.g. a lead magnet with its own
+    // incentive email). Falls back to the default newsletter form.
+    const FORM_MAP = {
+      "only-so-far": env.CONVERTKIT_ONLYSOFAR_FORM_ID,
+    };
+    const formId = (form && FORM_MAP[form]) || env.CONVERTKIT_FORM_ID;
+
     const response = await fetch(
-      `https://api.convertkit.com/v3/forms/${env.CONVERTKIT_FORM_ID}/subscribe`,
+      `https://api.convertkit.com/v3/forms/${formId}/subscribe`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
