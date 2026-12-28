@@ -29,10 +29,10 @@ The three new songs — *Fractured (Acoustic)*, *Better To Breathe (Acoustic)*, 
 
 ## The Live Cuts
 
-The live recordings — *Voodoo Chile*, *Of The Sun* — came from that San Francisco era. They're messy and immediate and real in a way that studio recordings can never be. You can hear the room. You can hear the audience. You can hear the moment.
+The live recordings — *Voodoo Child*, *Of The Sun* — came from that San Francisco era. They're messy and immediate and real in a way that studio recordings can never be. You can hear the room. You can hear the audience. You can hear the moment.
 
 ## What It Became
 
 Fifteen tracks. Not a greatest hits, not a remix album — something else. A document of how songs change when you give them room to breathe. When you stop performing them and start living with them.
 
-The deluxe edition isn't the definitive version of these songs. There is no definitive version. There's just the version that exists in this moment: written by Jay Trainer, recorded in San Francisco, performed by multiple musicians, and shaped by instinct.
+The deluxe edition isn't the definitive version of these songs. There is no definitive version. There's just the version that exists in this moment: written by Jay Trainer (plus one Hendrix cover), recorded in San Francisco, performed by multiple musicians, and shaped by instinct.

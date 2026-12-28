@@ -11,4 +11,4 @@ Five tracks remastered from the original sessions. Stripped to the bone and rebu
 
 ## Credits
 
-Music written by Jay Trainer. Originally recorded 2018. Remastered 2021 in Pittsburgh, PA.
+Music written by Jay Trainer except *Born Under A Bad Sign* (Booker T. Jones and William Bell). Guitar performed by Jay Trainer. Originally recorded 2018. Remastered 2021 in Pittsburgh, PA.

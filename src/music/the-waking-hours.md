@@ -13,4 +13,4 @@ This is where *Tiny Chinese*, *Fractured*, and *Voodoo Child* first appeared in 
 
 ## Credits
 
-All music written by Jay Trainer. Recorded in San Francisco, California, and performed by multiple musicians. 2006.
+All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California, and performed by multiple musicians. 2006.

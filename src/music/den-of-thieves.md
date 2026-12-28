@@ -11,4 +11,4 @@ Six tracks spanning wide-eyed originals, reworked classics, and a blistering liv
 
 ## Credits
 
-All music written by Jay Trainer. Recorded in San Francisco, California, and performed by multiple musicians. 2015.
+All songs written by Jay Trainer except *Run Baby Run* (Sheryl Crow, Bill Bottrell and David Baerwald) and *Imagine* (John Lennon and Yoko Ono). Recorded in San Francisco, California. Duet vocals on *My Wide Open Eyes* by Kira Federer. Bass on *Tiny Chinese (Live)* by Matt Yates, drums by Justin Achziger. Produced by Jay Trainer. 2015.

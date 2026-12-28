@@ -98,7 +98,7 @@ I was probably twenty-two when that song clicked for me. I'd heard it before, bu
 
 That's the hardest kind of writing there is. Dialogue without exposition. Emotion without explanation. And it taught me to think about songwriting as a conversation — not always between two people, but between the song and the listener, between the present and the past, between a place and the person shaped by it.
 
-I've written about Pittsburgh as a collaborator, as something I'm in [constant conversation with](/music/). That idea — that a song can be a dialogue between the writer and a place — comes directly from *Boots of Spanish Leather*. Because if Dylan could build a whole world out of two people talking, then I could build a song out of one person listening to a city. Out of a man sitting in a living room in Pittsburgh, playing a chord, and hearing the room answer.
+I've written about Pittsburgh as a collaborator, as something I'm in [constant conversation with](/blog/roots-on-place-memory-and-pittsburgh/). That idea — that a song can be a dialogue between the writer and a place — comes directly from *Boots of Spanish Leather*. Because if Dylan could build a whole world out of two people talking, then I could build a song out of one person listening to a city. Out of a man sitting in a living room in Pittsburgh, playing a chord, and hearing the room answer.
 
 *Lovely In Black* is the closest I've come to writing a true dialogue song. Two perspectives, two interpretations of the same story, neither one complete without the other. It's not as good as *Boots of Spanish Leather* — nothing is — but the impulse behind it is the same: the belief that a song is richer when it contains more than one voice, even if only one person is singing.
 

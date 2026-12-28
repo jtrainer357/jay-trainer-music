@@ -13,7 +13,7 @@
     "stripePrice": "price_1TbO6SEOkdyXiRRFhVGZEkVw",
     "tracks": [
       { "title": "The Southern Winds", "duration": "3:28", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/01-the-southern-winds.mp3" },
-      { "title": "Voodoo Chile (Live)", "duration": "6:14", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/02-voodoo-chile-live.mp3" },
+      { "title": "Voodoo Child (Live)", "duration": "6:14", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/02-voodoo-chile-live.mp3" },
       { "title": "While The World Burns Down", "duration": "4:26", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/03-while-the-world-burns-down.mp3" },
       { "title": "Lovely In Black", "duration": "4:43", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/04-lovely-in-black.mp3" },
       { "title": "Alibi", "duration": "3:39", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/05-alibi.mp3" },
@@ -28,7 +28,7 @@
       { "title": "Of The Sun (Live)", "duration": "5:29", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/14-of-the-sun-live.mp3" },
       { "title": "Her Mind", "duration": "3:29", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/15-her-mind.mp3" }
     ],
-    "credits": "All music written by Jay Trainer. Recorded in San Francisco, CA, and performed by multiple musicians."
+    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA, and performed by multiple musicians."
   },
   {
     "title": "Lifeline",
@@ -46,7 +46,7 @@
     "tracks": [
       { "title": "Lifeline", "duration": "3:48", "audioFile": "", "previewFile": "/assets/audio/previews/lifeline/01-lifeline.mp3" }
     ],
-    "credits": "Performed and produced by Jay Trainer."
+    "credits": "Written by Clarence Greenwood (Citizen Cope). Performed and produced by Jay Trainer."
   },
   {
     "title": "Last Days Of Summer",
@@ -104,7 +104,7 @@
       { "title": "Same As A Poor Man", "duration": "4:52", "audioFile": "", "previewFile": "/assets/audio/previews/blackout-asylum/04-same-as-a-poor-man.mp3" },
       { "title": "Of What Is Soon To Come", "duration": "5:54", "audioFile": "", "previewFile": "/assets/audio/previews/blackout-asylum/05-of-what-is-soon-to-come.mp3" }
     ],
-    "credits": "Music written by Jay Trainer. Originally recorded 2018. Remastered in 2021."
+    "credits": "Music written by Jay Trainer except Born Under A Bad Sign (Booker T. Jones and William Bell). Guitar performed by Jay Trainer. Originally recorded 2018. Remastered in 2021."
   },
   {
     "title": "Den Of Thieves",
@@ -126,14 +126,14 @@
       { "title": "Better To Breathe (Acoustic)", "duration": "3:41", "audioFile": "", "previewFile": "/assets/audio/previews/den-of-thieves/05-better-to-breathe-acoustic.mp3" },
       { "title": "Tiny Chinese (Live)", "duration": "7:22", "audioFile": "", "previewFile": "/assets/audio/previews/den-of-thieves/06-tiny-chinese-live.mp3" }
     ],
-    "credits": "All music written by Jay Trainer. Recorded in San Francisco, CA, and performed by multiple musicians."
+    "credits": "All songs written by Jay Trainer except Run Baby Run (Sheryl Crow, Bill Bottrell and David Baerwald) and Imagine (John Lennon and Yoko Ono). Recorded in San Francisco, CA. Duet vocals on My Wide Open Eyes by Kira Federer. Bass on Tiny Chinese (Live) by Matt Yates, drums by Justin Achziger. Produced by Jay Trainer."
   },
   {
     "title": "Of The Sun",
     "shortTitle": "Of The Sun",
     "slug": "of-the-sun",
     "type": "album",
-    "year": 2010,
+    "year": 2008,
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a2614064826_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/of-the-sun",
@@ -152,7 +152,7 @@
       { "title": "Fractured", "duration": "5:07", "audioFile": "", "previewFile": "/assets/audio/previews/of-the-sun/09-fractured.mp3" },
       { "title": "The Evening Wore On", "duration": "6:51", "audioFile": "", "previewFile": "/assets/audio/previews/of-the-sun/10-the-evening-wore-on.mp3" }
     ],
-    "credits": "Music written by Jay Trainer. Recorded in San Francisco, CA. 2010."
+    "credits": "Music written by Jay Trainer except It's Not My Cross to Bear (Gregg Allman). Recorded in San Francisco, CA. 2008."
   },
   {
     "title": "The Waking Hours",
@@ -163,7 +163,7 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a4283944023_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/the-waking-hours",
-    "description": "Nine tracks from the earliest San Francisco sessions — where it all began. Studio recordings beside raw, unpolished live cuts, performed by multiple musicians around songs written by Jay Trainer.",
+    "description": "Nine tracks from the earliest San Francisco sessions — where it all began. Studio recordings beside raw, unpolished live cuts, performed by multiple musicians around mostly original songs by Jay Trainer.",
     "price": "$10.99",
     "stripePrice": "price_1TbO6UEOkdyXiRRFJ6W28sZQ",
     "tracks": [
@@ -177,6 +177,6 @@
       { "title": "Tiny Chinese (Live)", "duration": "7:22", "audioFile": "", "previewFile": "/assets/audio/previews/the-waking-hours/08-tiny-chinese-live.mp3" },
       { "title": "Voodoo Child (Live)", "duration": "6:25", "audioFile": "", "previewFile": "/assets/audio/previews/the-waking-hours/09-voodoo-child-live.mp3" }
     ],
-    "credits": "All music written by Jay Trainer. Recorded in San Francisco, CA, and performed by multiple musicians."
+    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA, and performed by multiple musicians."
   }
 ]

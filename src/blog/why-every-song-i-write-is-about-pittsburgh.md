@@ -34,13 +34,13 @@ The Mon — that's what we call the Monongahela, because nobody here has time fo
 
 ## 446 Bridges
 
-Pittsburgh has 446 bridges. More than any other city in the world, including Venice. I've walked across most of them. I've driven across all of them. And I've written songs on at least a dozen, standing in the middle of a bridge at night with the city lights reflected in the water below and a melody forming in the back of my skull.
+Pittsburgh has 446 bridges. More than Venice, as every Pittsburgher will tell you. I've walked across most of them. I've driven across all of them. And I've written songs on at least a dozen, standing in the middle of a bridge at night with the city lights reflected in the water below and a melody forming in the back of my skull.
 
 A bridge is a metaphor so obvious it almost doesn't work. Connection. Spanning the gap. Getting from one side to the other. But when you live in a city with 446 of them, the metaphor stops being a metaphor and starts being a fact of daily life. You can't get anywhere in Pittsburgh without crossing a bridge. You can't get from the North Side to downtown without crossing the Allegheny. You can't get from the South Side to Oakland without crossing the Monongahela. The bridges aren't decorative. They're necessary. The city doesn't function without them.
 
 I think about that when I'm building a song. The verses are neighborhoods. The chorus is the bridge — not in the musical sense, but in the structural sense. It's the thing that connects one side to the other, the thing that lets you cross the water and arrive somewhere new. And like a real bridge, it has to be strong enough to hold the weight of what's crossing it.
 
-*Lovely In Black* came from a night walk across the Andy Warhol Bridge — the one with the blue suspension cables that leads from the North Shore to downtown. It was January. The city was dark and cold and beautiful in the way that only cold cities can be beautiful. The Three Sisters bridges were lit up to my left. The skyline was reflected in the river. And the song started forming — not the lyrics, not yet, but the feel of it. The atmosphere. The particular shade of darkness that Pittsburgh wears in winter.
+*Lovely In Black* came from a night walk across the Andy Warhol Bridge, one of the yellow Three Sisters, leading from the North Shore to downtown. It was January. The city was dark and cold and beautiful in the way that only cold cities can be beautiful. The other two Sisters were lit up on either side of me. The skyline was reflected in the river. And the song started forming — not the lyrics, not yet, but the feel of it. The atmosphere. The particular shade of darkness that Pittsburgh wears in winter.
 
 ## The Hills
 
@@ -70,7 +70,7 @@ What there is: a community. Quiet, stubborn, supportive in the way that Pittsbur
 
 Pittsburgh isn't one city. It's ninety neighborhoods stitched together by bridges and bus routes, and each one has its own character, its own history, its own sound.
 
-The Strip District on a Saturday morning is chaos and beauty in equal measure. Vendors shouting, fish on ice, produce stacked on sidewalks, the smell of Pennsylvani Macaroni Company mixing with exhaust fumes and river air. I've written more songs walking through the Strip than anywhere else — not about the Strip specifically, but with its rhythm in my head. The pace of it. The way a dozen conversations overlap and create a kind of accidental music.
+The Strip District on a Saturday morning is chaos and beauty in equal measure. Vendors shouting, fish on ice, produce stacked on sidewalks, the smell of Pennsylvania Macaroni Company mixing with exhaust fumes and river air. I've written more songs walking through the Strip than anywhere else — not about the Strip specifically, but with its rhythm in my head. The pace of it. The way a dozen conversations overlap and create a kind of accidental music.
 
 Lawrenceville has changed more than any neighborhood in the city. When I first started playing shows there, it was dive bars and empty storefronts. Now it's galleries and craft cocktail places and tech startups. But the bones are the same. The row houses are the same. The way Butler Street runs straight and narrow like a song with no chorus — that's the same. I've played in living rooms and basements in Lawrenceville that had better acoustics than any venue I've ever been in. The old buildings have thick walls and hardwood floors and they do something to a voice that you can't replicate in a studio.
 

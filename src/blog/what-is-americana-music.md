@@ -28,7 +28,7 @@ For most of the twentieth century, these threads wove in and out of each other w
 
 The term "Americana" started gaining traction in the 1990s, partly out of necessity. The country music industry had gone pop — big production, big hair, big crossover hits. Meanwhile, a whole generation of artists was making music rooted in the old traditions but uninterested in Nashville's commercial machinery. They needed a name, a shelf in the record store, a radio format. "Americana" was the word that stuck.
 
-But the music itself is much older than the label. When I listen to Townes Van Zandt play *Waiting Around to Die* — just his voice and a guitar, telling a story so honest it hurts — that's Americana, decades before anyone used the word. When Neil Young plugs in and lets *Cortez the Killer* unspool for seven minutes of ragged, searching electric guitar, that's Americana too. The name is new. The tradition is ancient.
+But the music itself is much older than the label. When I listen to Townes Van Zandt play *Waitin' Around to Die* — just his voice and a guitar, telling a story so honest it hurts — that's Americana, decades before anyone used the word. When Neil Young plugs in and lets *Cortez the Killer* unspool for seven minutes of ragged, searching electric guitar, that's Americana too. The name is new. The tradition is ancient.
 
 ## Folk vs. Americana vs. Country
 
@@ -86,7 +86,7 @@ I think the best definition of Americana I've ever heard isn't a definition at a
 
 That's what I'm after. Not novelty. Not trendiness. Music that sounds like it's been waiting in the ground, and you just happened to dig in the right spot. Music that carries the old songs forward without embalming them. Music that sounds like it belongs to a place — to the hills and the rust and the rivers.
 
-If you go through [my catalogue](/music/), you'll hear twenty years of trying to get closer to that. From the early recordings on [*Den Of Thieves*](/music/den-of-thieves/) — raw, searching, a songwriter testing the edges — through *Of The Sun* and *Blackout Asylum*, all the way to *A Whisper Of Ruin* and whatever comes next. The songs change. The sound evolves. But the orientation stays the same: toward roots, toward honesty, toward the kind of song that sounds like it was always there, waiting to be found.
+If you go through [my catalogue](/music/), you'll hear twenty years of trying to get closer to that. From the early recordings on [*The Waking Hours*](/music/the-waking-hours/), raw and searching, a songwriter testing the edges, through *Of The Sun* and [*Den Of Thieves*](/music/den-of-thieves/), to *A Whisper Of Ruin*, *Blackout Asylum* and whatever comes next. The songs change. The sound evolves. But the orientation stays the same: toward roots, toward honesty, toward the kind of song that sounds like it was always there, waiting to be found.
 
 Americana isn't a genre so much as a conversation. Between the old and the new. Between the land and the people on it. Between the song you learned from a record and the one you wrote at 2am because you couldn't sleep. It's the music that happens when you stop performing and start listening — to the tradition, to the room, to whatever's been growing quietly in the soil beneath your feet.
 

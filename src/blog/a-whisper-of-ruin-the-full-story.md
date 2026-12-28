@@ -4,17 +4,17 @@ date: 2026-02-21
 excerpt: "Fifteen tracks. Nearly three years. San Francisco sessions, multiple musicians, and the kind of songs that only come when you stop trying to force them. This is the full story behind A Whisper Of Ruin — Deluxe Edition."
 description: "The complete story behind Jay Trainer's A Whisper Of Ruin — Deluxe Edition: how fifteen San Francisco-recorded tracks were shaped by loss, collaboration, and the decision to expand a finished album into something bigger."
 featureImage: "https://f4.bcbits.com/img/a2678004455_10.jpg"
-tldr: "A Whisper Of Ruin started as a finished album and became something larger — fifteen tracks spanning San Francisco studio recordings, live captures, acoustic reworkings, and three songs that refused to wait. All music was written by Jay Trainer, recorded in San Francisco, and performed by multiple musicians."
+tldr: "A Whisper Of Ruin started as a finished album and became something larger — fifteen tracks spanning San Francisco studio recordings, live captures, acoustic reworkings, and three songs that refused to wait. Every song but one Hendrix cover was written by Jay Trainer, recorded in San Francisco, and performed by multiple musicians."
 keywords: ["A Whisper Of Ruin", "Jay Trainer album", "folk album story", "deluxe edition", "San Francisco recording", "Americana album"]
 ---
 
-*A Whisper Of Ruin — Deluxe Edition* is fifteen tracks, nearly three years of living, and the closest thing I have to a definitive record. It is an album about loss that doesn't drown in it, about place and distance and what follows you across a continent. The music was written by me, recorded in San Francisco, and brought to life by multiple musicians. And it became — over time, through accident and stubbornness — something bigger than I ever planned.
+*A Whisper Of Ruin — Deluxe Edition* is fifteen tracks, nearly three years of living, and the closest thing I have to a definitive record. It is an album about loss that doesn't drown in it, about place and distance and what follows you across a continent. The songs were written by me (one Hendrix cover aside), recorded in San Francisco, and brought to life by multiple musicians. And it became — over time, through accident and stubbornness — something bigger than I ever planned.
 
 This is the full story. Not the short version. The whole thing.
 
 ## What This Album Is
 
-At its simplest, *A Whisper Of Ruin — Deluxe Edition* is a collection of fifteen songs released in 2019. It includes original San Francisco studio recordings, two live cuts from the same era, acoustic reworkings of earlier tracks, and three songs that didn't exist when the original album was finished. All of the music was written by me, recorded in San Francisco, and performed by multiple musicians.
+At its simplest, *A Whisper Of Ruin — Deluxe Edition* is a collection of fifteen songs released in 2019. It includes original San Francisco studio recordings, two live cuts from the same era, acoustic reworkings of earlier tracks, and three songs that didn't exist when the original album was finished. Every song except *Voodoo Chile* was written by me, recorded in San Francisco, and performed by multiple musicians.
 
 But that description doesn't really tell you what it is.
 
@@ -26,7 +26,7 @@ You can [listen to the full album here](/music/a-whisper-of-ruin-deluxe/). But i
 
 The honest answer is that I don't know exactly when it started. Songs don't announce their beginnings. They accumulate. A phrase here, a chord progression there, a feeling that won't leave you alone at two in the morning. By the time you realize you're writing an album, you're already halfway through it.
 
-What I do know is that the seeds were old. Some of the songs on this record — *Better To Breathe*, *Fractured*, *By Cover Of A Great Lie* — existed in earlier forms going back years. *Better To Breathe* first appeared on *Of The Sun* in 2010. *Fractured* has been with me since the earliest sessions. These weren't new songs. They were songs that had been living with me, changing shape as I changed, waiting for the version of themselves that would finally feel right.
+What I do know is that the seeds were old. Some of the songs on this record — *Better To Breathe*, *Fractured*, *By Cover Of A Great Lie* — existed in earlier forms going back years. *Better To Breathe* first appeared on *Of The Sun* in 2008. *Fractured* has been with me since the earliest sessions. These weren't new songs. They were songs that had been living with me, changing shape as I changed, waiting for the version of themselves that would finally feel right.
 
 The new material — *The Southern Winds*, *Lovely In Black*, *Everything We Never Said*, *While The World Burns Down* — came during a period when I wasn't trying to write an album at all. I was just playing. Sitting with the Martin, usually late, running through chord patterns and humming until something caught. When it caught, I'd follow it. When it didn't, I'd go to bed. There was no agenda. No concept. Just the guitar, the city, and whatever wanted to come through.
 
@@ -66,7 +66,7 @@ It's track four on the record, and I think its placement matters. By that point,
 
 If *A Whisper Of Ruin* has a center of gravity, it's *Better To Breathe*. Not because it's the best song — I don't think about the songs that way — but because it's the one that everything else orbits around.
 
-I first wrote *Better To Breathe* years before this album existed. The earliest version appeared on *Of The Sun* in 2010, and a different acoustic take showed up on *Den Of Thieves* in 2015. By the time I was building *A Whisper Of Ruin*, the song had been with me for nearly a decade. It had grown up alongside me. It had absorbed everything that had happened in those years — the losses, the changes, the slow accumulation of experience that turns a young man's song into something with weight.
+I first wrote *Better To Breathe* years before this album existed. The earliest version appeared on *Of The Sun* in 2008, and a different acoustic take showed up on *Den Of Thieves* in 2015. By the time I was building *A Whisper Of Ruin*, the song had been with me for nearly a decade. It had grown up alongside me. It had absorbed everything that had happened in those years — the losses, the changes, the slow accumulation of experience that turns a young man's song into something with weight.
 
 The version on this album is the one I'd been working toward all along, even though I didn't know it at the time. It's fuller than the early recordings. More patient. It breathes — which is the whole point, isn't it? The title is an instruction, a reminder: it is better to breathe. To slow down. To let the moment have its full duration instead of rushing through to the next thing.
 
@@ -104,11 +104,11 @@ I've written in more detail about [how the deluxe sessions unfolded](/blog/recor
 
 ## The Live Cuts
 
-*Voodoo Chile (Live)* and *Of The Sun (Live)* were recorded during the San Francisco era, and they're on this album because they captured something I couldn't manufacture in the studio.
+*Voodoo Child (Live)* and *Of The Sun (Live)* were recorded during the San Francisco era, and they're on this album because they captured something I couldn't manufacture in the studio.
 
-*Voodoo Chile* is a Hendrix song, obviously. I've been playing my own arrangement of it for years — it showed up as far back as *The Waking Hours* in 2006. The live version on this record is over six minutes of controlled chaos. It's looser, rougher, more dangerous than anything else on the album. You can hear the room — the venue, the audience, the particular electricity that only exists when you're playing for people and everything could fall apart at any moment but doesn't. It's track two, right after the quiet opening of *The Southern Winds*, and that juxtaposition is deliberate. I wanted the listener off-balance early.
+*Voodoo Child (Slight Return)* is a Hendrix song, obviously. I've been playing my own arrangement of it for years — it showed up as far back as *The Waking Hours* in 2006. The live version on this record is over six minutes of controlled chaos. It's looser, rougher, more dangerous than anything else on the album. You can hear the room — the venue, the audience, the particular electricity that only exists when you're playing for people and everything could fall apart at any moment but doesn't. It's track two, right after the quiet opening of *The Southern Winds*, and that juxtaposition is deliberate. I wanted the listener off-balance early.
 
-*Of The Sun (Live)* comes near the end of the record, and it serves a different purpose. It's a homecoming. The song originally appeared on the 2010 album of the same name, and hearing it performed live — with all the years of playing it folded into the performance — gives it a gravity that the studio version doesn't have. It's a song about endurance, about the light that keeps coming whether you're ready for it or not, and the live version sounds like someone who has actually endured something. Not performing endurance, but embodying it.
+*Of The Sun (Live)* comes near the end of the record, and it serves a different purpose. It's a homecoming. The song originally appeared on the 2008 album of the same name, and hearing it performed live — with all the years of playing it folded into the performance — gives it a gravity that the studio version doesn't have. It's a song about endurance, about the light that keeps coming whether you're ready for it or not, and the live version sounds like someone who has actually endured something. Not performing endurance, but embodying it.
 
 I'm glad these recordings exist. They're imperfect. You can hear every seam. But they're real in a way that nothing recorded alone in a room can ever fully be. Music needs witnesses sometimes.
 

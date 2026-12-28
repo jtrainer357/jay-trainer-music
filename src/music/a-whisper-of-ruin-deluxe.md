@@ -13,4 +13,4 @@ Fifteen tracks shaped by loss, rootedness, and the strange beauty that grows in 
 
 ## Credits
 
-All music written by Jay Trainer. Recorded in San Francisco, California, and performed by multiple musicians. Cover photography by J. Trainer.
+All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California, and performed by multiple musicians. Cover photography by J. Trainer.
