@@ -726,7 +726,7 @@ Default rule: any TK not answered below is CUT. When you cut a TK, rewrite or de
 - Studio (neighborhood, setup, details, what the space is): CUT everywhere. "I record and produce in Pittsburgh" is fine; do not name or describe a space.
 - Pittsburgh venues played since moving back: CUT. Do not claim any local shows played.
 - Upcoming shows / dates: CUT. Replace with a plain pointer: get on the mailing list (the signup box at the bottom of every page) or follow on Instagram for show dates. No dates, no venues.
-- What's next: NEW SINGLES, no date or title. Use wording like "New singles are on the way" / "I'm working on new singles here."
+- What's next: NEW SINGLES, no date or title. Use wording like "New singles are on the way" / "I'm working on new singles here." **Superseded 2026-12-28:** Only So Far can now be named in public (see "Jay's On The Record answers" below). Release date stays unannounced until Jay sets it.
 - Why I came home: "It was time." (short, no further explanation)
 - Local players / current lineup / other local bands, studios or nights: CUT.
 - What I play these days: both, loud and quiet, electric and acoustic, depending on the song.
@@ -775,3 +775,15 @@ Default rule: any TK not answered below is CUT. When you cut a TK, rewrite or de
 ### Kept
 - The About/home pull quote ("Perhaps you've had a similar experience...") is Jay's. Keep it.
 - Closers inviting Pittsburgh players and bookers to get in touch are fine as plain CTAs; point them to the contact page. Do not use "come say hello" phrasing.
+
+## Jay's On The Record answers (2026-12-28)
+
+Source: `briar-patch-records-vault/press/On The Record.md`, answered by Jay 2026-12-28.
+
+- Only So Far: can be named in public now. Written and recorded in Pittsburgh. Written, played, produced, mixed and mastered by Jay Trainer. Let the song speak for itself: never explain its meaning; describe the sound only.
+- Artist name: **Jay Trainer** on everything from now on. "Jay Trainer Band" stays only on the old releases.
+- Where from: "born and raised in Pittsburgh". No neighborhood.
+- Why San Francisco in 2000: "I went where the music was." Keep it short.
+- Between the 2023 singles and now: "the quiet years" and "I stepped away for a while" are true and OK to say.
+- Pittsburgh music influences: leave out.
+- Off the record: not answered. Default: family and the day job stay out of everything public.
