@@ -1,16 +1,18 @@
 ---
-title: "A Whisper Of Ruin — Deluxe Edition"
+title: "A Whisper Of Ruin (Deluxe Edition)"
 slug: a-whisper-of-ruin-deluxe
 ---
 
 ## Liner Notes
 
-This record started the way most things in my life start — without a plan, without permission, at an hour when most people are asleep. What became *A Whisper of Ruin* was never meant to be an album. It was a collection of dispatches from a year that broke open and rebuilt itself.
+A Whisper Of Ruin came out in 2019 as the Deluxe Edition, the only edition there is, with fifteen tracks. It gathers recordings from about 2008 to 2019, all from my years in San Francisco.
 
-The deluxe edition grew out of necessity. Three more songs appeared after the original release — songs that belonged with the others but arrived late, the way certain truths do. Live recordings from the same San Francisco era captured something the studio versions couldn't: the room, the audience, the moment.
+Some of these songs had been with me a long time. Better To Breathe first appeared on Of The Sun in 2008, and it's here twice: the original 2008 recording, and an acoustic version. While The World Burns Down goes back to 2010. Lovely In Black and Last December Dance go back to 2012.
 
-Fifteen tracks shaped by loss, rootedness, and the strange beauty that grows in the cracks. The expanded edition — featuring live cuts, acoustic reworkings, and three new chapters — was written and recorded in San Francisco, with multiple musicians bringing Jay Trainer's songs to life.
+The second track is our live version of Jimi Hendrix's Voodoo Child (Slight Return), a little over six minutes long. Of The Sun is here live too, and Fractured gets an acoustic take under three minutes. The Southern Winds opens the record, and Her Mind, a San Francisco studio session, closes it.
+
+I moved home to Pittsburgh not long after this came out. New songs are being written and recorded here, so join the mailing list to hear them.
 
 ## Credits
 
-All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California, and performed by multiple musicians. Cover photography by J. Trainer.
+All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California. Produced by Jay Trainer, performed by the Jay Trainer Band.

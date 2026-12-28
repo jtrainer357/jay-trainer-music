@@ -3,6 +3,10 @@ title: "Lifeline"
 slug: lifeline
 ---
 
-A stripped-back reimagining of Citizen Cope's meditation on resilience and the long walk home. Recorded live in one take — just the voice, the guitar, and the room.
+Here's our cover of Lifeline, written by Clarence Greenwood, who records as Citizen Cope. He's one of our favorite artists. We released it on September 7, 2023.
 
-Some songs don't need to be complicated. *Lifeline* is one of them. The original already said everything that needed to be said. This version just says it more quietly.
+For new music and Pittsburgh shows, join the mailing list.
+
+## Credits
+
+*Lifeline* written by Clarence Greenwood (Citizen Cope). Produced and mixed by Jay Trainer.

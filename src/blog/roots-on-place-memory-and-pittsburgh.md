@@ -1,38 +1,38 @@
 ---
-title: "Roots — On Place, Memory, and Why Pittsburgh Matters"
+title: "Coming Home to Pittsburgh"
 date: 2026-01-08
-excerpt: "Every song I've ever written is somehow about the same thing: where you come from, and what it costs you to leave, and what it means to stay."
-description: "Why Pittsburgh shapes every song — on place, memory, slow growth, and making music in a city that doesn't care if you're an artist."
+excerpt: "I was born and raised in Pittsburgh, spent twenty years playing in San Francisco, and now I'm home writing, recording and producing here."
+description: "Pittsburgh guitarist and songwriter Jay Trainer on coming home after twenty years in San Francisco, and making new music here."
 featureImage: "/assets/images/blog/bench-in-mist.jpg"
-keywords: ["Pittsburgh music", "place-based songwriting", "Pittsburgh singer-songwriter", "folk music Pittsburgh", "music and place"]
+keywords: ["Pittsburgh guitarist", "Pittsburgh songwriter", "Pittsburgh music", "Pittsburgh blues rock", "Briar Patch Records", "Jay Trainer"]
 ---
 
-Every song I've ever written is somehow about the same thing: where you come from, and what it costs you to leave, and what it means to stay.
+I was born and raised in Pittsburgh, and I'm back. I write, record and produce here now. It took me a while to get to that sentence, about twenty years and a whole lot of Bay Area club nights.
 
-## The City That Shaped the Sound
+## Leaving
 
-Pittsburgh isn't a music city the way Nashville or Austin is. Nobody comes here to make it. But maybe that's why the music that comes out of here sounds the way it does — unhurried, unpolished, rooted in something real.
+I grew up here on blues, soul and late '60s and '70s rock. I played in bands through college, then gigged nonstop up and down the East Coast. In 2000 I pulled up stakes and moved to San Francisco.
 
-The rivers, the bridges, the hills that hide entire neighborhoods from each other — all of it shows up in the music. The geography of this place is the geography of the songs. Winding. Layered. Revealing itself slowly.
+Out there I played loud, guitar-driven rock: blues-rock, psychedelia, fuzz and wah-wah, songs that could stretch out. The guitar players I was listed next to in just about every bio were Jimi Hendrix, Jeff Beck, the Allman Brothers, Led Zeppelin and Chris Whitley.
 
-## Why I Stayed
+We played the Red Devil Lounge, Cafe Du Nord, Brick & Mortar Music Hall, El Rio and the Starry Plough over in Berkeley. Along the way I shared bills with the North Mississippi Allstars, Dickey Betts and Cowboy Mouth. Justin Achziger played drums with me for a few years there, and Mike Roney and Matt Yates played bass.
 
-I did leave. I spent twenty years on the West Coast, long enough to build a life there and long enough to understand what it couldn't give back to me. The songs kept carrying Pittsburgh in them anyway — the fog, the rivers, the hills, the stubbornness of the place.
+The records got made out there too, starting with The Waking Hours in 2006, which we cut mostly live in the studio in San Francisco. Of The Sun came out in November 2008, and we threw the release party at CELLspace in the Mission. Den Of Thieves followed in February 2015, with Kira Federer singing the duet with me on My Wide Open Eyes. I'm proud of those records, and I'm grateful to the Bay Area players who made them with me.
 
-Years ago I made my way back because Pittsburgh felt less like a destination than a fact about who I am. Not a brand, not a scene, not a strategic move. Home. Bedrock. The place where the songs made the most sense.
+## Coming Back
 
-There's a freedom in staying where nobody's watching. You don't have to perform the act of being an artist. You can just make the work. In Pittsburgh, nobody cares if you're a songwriter. They care if you're a good neighbor. That keeps you honest.
+I moved home around 2019 or 2020. It was time.
 
-## The Old Trees
+A kid from Pittsburgh made that San Francisco catalogue, and I took this place with me when I left. Now I get to work here, with eight releases behind me and new songs ahead.
 
-There's a line I keep coming back to in my writing — about old trees. It's not really about trees. It's about the kind of growth that happens slowly, invisibly, over decades. The kind of growth that doesn't announce itself. You just look up one day and realize something massive has been built, quietly, in the background.
+An old bio said I could move "from a quiet, almost jazzy timbre to a booming thunder at any given moment." These days I play both, loud and quiet, electric and acoustic, depending on the song.
 
-That's how I think about this body of work. Not as a career, not as a catalogue, but as something that's been growing for twenty years — slowly, with deep roots, shaped by weather and time and the particular soil of this place.
+## What Being Back Means for the Work
 
-## What Place Teaches You
+Writing, recording and producing now happen in Pittsburgh. I produced Den Of Thieves in San Francisco, and I'm doing that job here at home. The releases come out on my own label, Briar Patch Records, now based in Pittsburgh.
 
-Place teaches you patience. It teaches you that not everything needs to be new. It teaches you that the old songs — the really old ones, the ones that have been around for generations — they sound the way they do because they grew out of a specific place, a specific set of conditions.
+What I want next is to be part of the music scene here. That means playing out, meeting players and putting new records into Pittsburgh ears first.
 
-I want my songs to sound like that. Like they could only have come from here. Like they've been waiting in the hills and the river valleys and the fog, waiting for someone to find them and write them down.
+## What's Next
 
-Pittsburgh isn't a backdrop. It's a collaborator. And every song I've ever written is a conversation with this place.
+New singles are on the way, and I'm making them here. If you're in Pittsburgh, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/) for show dates and new songs. If you play, book shows or run a night around town, [get in touch](/contact/).

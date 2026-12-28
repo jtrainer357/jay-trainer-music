@@ -3,6 +3,10 @@ title: "Last Days Of Summer"
 slug: last-days-of-summer
 ---
 
-An anthem for the fading warmth. Written during the last golden weeks of August, when the light starts to change and the air carries a hint of something ending.
+Last Days Of Summer is a classic rock track with guitar solos, from the Jay Trainer Band. We put it out on June 6, 2023, while we were in the studio working on a new album.
 
-This was the first track recorded with the full Jay Trainer Band. There's a warmth to this one that comes from playing with people who know the songs as well as you do — maybe better.
+I'm in Pittsburgh now. Join the mailing list to hear what comes next.
+
+## Credits
+
+Performed by the Jay Trainer Band. Produced and mixed by Jay Trainer.

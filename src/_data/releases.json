@@ -1,6 +1,6 @@
 [
   {
-    "title": "A Whisper Of Ruin — Deluxe Edition",
+    "title": "A Whisper Of Ruin (Deluxe Edition)",
     "shortTitle": "A Whisper Of Ruin",
     "slug": "a-whisper-of-ruin-deluxe",
     "type": "album",
@@ -8,7 +8,7 @@
     "featured": true,
     "coverArt": "https://f4.bcbits.com/img/a2678004455_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/a-whisper-of-ruin-deluxe-edition",
-    "description": "Fifteen tracks shaped by loss, rootedness, and the strange beauty that grows in the cracks. Written and recorded in San Francisco, performed by multiple musicians, and expanded with live cuts, acoustic reworkings, and three new chapters.",
+    "description": "Fifteen tracks from Pittsburgh guitarist and songwriter Jay Trainer, recorded in San Francisco from about 2008 to 2019. Includes a live take on Jimi Hendrix's Voodoo Child (Slight Return) and acoustic versions of Fractured and Better To Breathe.",
     "price": "$7.99",
     "stripePrice": "price_1TbO6SEOkdyXiRRFhVGZEkVw",
     "tracks": [
@@ -28,7 +28,7 @@
       { "title": "Of The Sun (Live)", "duration": "5:29", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/14-of-the-sun-live.mp3" },
       { "title": "Her Mind", "duration": "3:29", "audioFile": "", "previewFile": "/assets/audio/previews/a-whisper-of-ruin-deluxe/15-her-mind.mp3" }
     ],
-    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA, and performed by multiple musicians."
+    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA. Produced by Jay Trainer, performed by the Jay Trainer Band."
   },
   {
     "title": "Lifeline",
@@ -39,14 +39,14 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a0410840504_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/track/lifeline",
-    "description": "A stripped-back reimagining of Citizen Cope's meditation on resilience and the long walk home. Recorded live in one take.",
+    "description": "Pittsburgh guitarist and songwriter Jay Trainer's cover of Lifeline by Citizen Cope, released in 2023.",
     "subtitle": "Citizen Cope cover",
     "price": "$1+",
     "stripePrice": "price_1TbO6SEOkdyXiRRFsyady6W5",
     "tracks": [
       { "title": "Lifeline", "duration": "3:48", "audioFile": "", "previewFile": "/assets/audio/previews/lifeline/01-lifeline.mp3" }
     ],
-    "credits": "Written by Clarence Greenwood (Citizen Cope). Performed and produced by Jay Trainer."
+    "credits": "Written by Clarence Greenwood (Citizen Cope). Produced and mixed by Jay Trainer."
   },
   {
     "title": "Last Days Of Summer",
@@ -57,14 +57,14 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a3749898734_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/track/last-days-of-summer",
-    "description": "An anthem for the fading warmth. Written during the last golden weeks of August, performed by the Jay Trainer Band.",
+    "description": "A classic rock track with guitar solos from the Jay Trainer Band, released in 2023.",
     "subtitle": "Jay Trainer Band",
     "price": "Free",
     "stripePrice": "",
     "tracks": [
       { "title": "Last Days Of Summer", "duration": "3:43", "audioFile": "", "previewFile": "/assets/audio/previews/last-days-of-summer/01-last-days-of-summer.mp3" }
     ],
-    "credits": "Written by Jay Trainer. Performed by the Jay Trainer Band."
+    "credits": "Performed by the Jay Trainer Band. Produced and mixed by Jay Trainer."
   },
   {
     "title": "The Southern Winds",
@@ -75,14 +75,14 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a2207728085_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/track/the-southern-winds-east-coast-mix",
-    "description": "The East Coast Mix — a reimagined version of the album opener, built from the ground up with new arrangements and wider horizons.",
+    "description": "A reworked 2023 mix of The Southern Winds, the opening song on A Whisper Of Ruin (Deluxe Edition).",
     "subtitle": "East Coast Mix",
     "price": "$1+",
     "stripePrice": "price_1TbO6TEOkdyXiRRFiPb2qm8V",
     "tracks": [
       { "title": "The Southern Winds (East Coast Mix)", "duration": "3:30", "audioFile": "", "previewFile": "/assets/audio/previews/the-southern-winds/01-the-southern-winds-east-coast-mix.mp3" }
     ],
-    "credits": "Written and produced by Jay Trainer."
+    "credits": "Produced and mixed by Jay Trainer."
   },
   {
     "title": "Blackout Asylum",
@@ -93,7 +93,7 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a1192705323_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/blackout-asylum-remastered",
-    "description": "Five tracks remastered from the original sessions. Stripped to the bone and rebuilt with new clarity. Songs about clearing out, starting over, and what remains.",
+    "description": "Five guitar tracks by Pittsburgh's Jay Trainer, including Born Under A Bad Sign (Booker T. Jones and William Bell). Originally recorded in 2018 and remastered in Pittsburgh in 2021.",
     "subtitle": "Remastered",
     "price": "Free",
     "stripePrice": "",
@@ -104,7 +104,7 @@
       { "title": "Same As A Poor Man", "duration": "4:52", "audioFile": "", "previewFile": "/assets/audio/previews/blackout-asylum/04-same-as-a-poor-man.mp3" },
       { "title": "Of What Is Soon To Come", "duration": "5:54", "audioFile": "", "previewFile": "/assets/audio/previews/blackout-asylum/05-of-what-is-soon-to-come.mp3" }
     ],
-    "credits": "Music written by Jay Trainer except Born Under A Bad Sign (Booker T. Jones and William Bell). Guitar performed by Jay Trainer. Originally recorded 2018. Remastered in 2021."
+    "credits": "Music written by Jay Trainer except Born Under A Bad Sign (Booker T. Jones and William Bell). Guitar performed by Jay Trainer. Originally recorded 2018. Remastered 2021 in Pittsburgh, PA."
   },
   {
     "title": "Den Of Thieves",
@@ -115,7 +115,7 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a4111662609_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/den-of-thieves",
-    "description": "Six tracks spanning wide-eyed originals, reworked classics, and a blistering live closer. Written and recorded in San Francisco, performed by multiple musicians, and rooted in Jay Trainer's stride-hitting songwriting.",
+    "description": "Six tracks produced by Jay Trainer in San Francisco, with Kira Federer on the duet My Wide Open Eyes and a live Tiny Chinese to close. Covers Run Baby Run (Sheryl Crow, Bill Bottrell and David Baerwald) and Imagine (John Lennon and Yoko Ono).",
     "price": "$5.99",
     "stripePrice": "price_1TbO6TEOkdyXiRRFd9tfOf08",
     "tracks": [
@@ -137,7 +137,7 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a2614064826_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/of-the-sun",
-    "description": "Ten tracks of folk-rooted songwriting — long, slow-burning pieces that stretch and breathe. Recorded in San Francisco, with songs about witnessing, breathing, and the sun that keeps rising whether you're ready or not.",
+    "description": "Ten songs recorded in San Francisco with Bay Area musicians and engineers, released on CD in November 2008. Includes Better To Breathe and Gregg Allman's It's Not My Cross to Bear.",
     "price": "Free",
     "stripePrice": "",
     "tracks": [
@@ -163,7 +163,7 @@
     "featured": false,
     "coverArt": "https://f4.bcbits.com/img/a4283944023_10.jpg",
     "bandcampUrl": "https://jaytrainer.bandcamp.com/album/the-waking-hours",
-    "description": "Nine tracks from the earliest San Francisco sessions — where it all began. Studio recordings beside raw, unpolished live cuts, performed by multiple musicians around mostly original songs by Jay Trainer.",
+    "description": "Jay Trainer's 2006 debut, recorded in San Francisco mostly live in the studio. Nine tracks of blues-based power trio rock, closing with a live Voodoo Child (Slight Return) (Jimi Hendrix).",
     "price": "$10.99",
     "stripePrice": "price_1TbO6UEOkdyXiRRFJ6W28sZQ",
     "tracks": [
@@ -177,6 +177,6 @@
       { "title": "Tiny Chinese (Live)", "duration": "7:22", "audioFile": "", "previewFile": "/assets/audio/previews/the-waking-hours/08-tiny-chinese-live.mp3" },
       { "title": "Voodoo Child (Live)", "duration": "6:25", "audioFile": "", "previewFile": "/assets/audio/previews/the-waking-hours/09-voodoo-child-live.mp3" }
     ],
-    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA, and performed by multiple musicians."
+    "credits": "All songs written by Jay Trainer except Voodoo Child (Slight Return) (Jimi Hendrix). Recorded in San Francisco, CA."
   }
 ]

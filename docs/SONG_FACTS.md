@@ -73,7 +73,7 @@ Every page on the site (album pages, `src/_data/releases.json`, blog posts, Abou
 
 What the records say so far, and what only you can answer.
 
-1. **Where you're from and when you moved:** "Originally from Pittsburgh, PA... gig[ged] non-stop up and down the east coast, from his college days until pulling up stakes to establish himself in San Francisco in **2000**" [src: 2008 jaytrainer.com bio]. Bandcamp lists Pittsburgh by 2021, which fits "twenty years on the West Coast". **Still needed:** the year you moved back, and where you were in 2013 (the band was "back in San Francisco" that June). **DECIDED (Jay, 2026-12-27):** moved back to Pittsburgh in 2019 or 2020.
+1. **Where you're from and when you moved:** "Originally from Pittsburgh, PA... gig[ged] non-stop up and down the east coast, from his college days until pulling up stakes to establish himself in San Francisco in **2000**" [src: 2008 jaytrainer.com bio]. Bandcamp lists Pittsburgh by 2021, which fits "twenty years on the West Coast". **Still needed:** the year you moved back, and where you were in 2013 (the band was "back in San Francisco" that June). **DECIDED (Jay, 2026-12-27):** moved back to Pittsburgh in 2019 or 2020. **Now (Jay, 2026-12-27):** born and raised in Pittsburgh; lives, writes, records and produces in Pittsburgh today. All marketing focuses on the local Pittsburgh scene.
 2. **The genre story.** Every source from 2007 to 2019 describes a **blues-rock, psychedelic, jam, power-trio** act: "thick, prolific guitar riffs", "funk, rock, blues, and psychedelia", "fuzz and wah-wah", "power-rocker". The influences listed in every old bio are Hendrix, Led Zeppelin, the Allman Brothers, Jeff Beck, Jeff Buckley, Ben Harper, Chris Whitley, Joe Bonamassa (and, in 2008, Black Sabbath and Jane's Addiction). The current site sells a quiet folk and Americana songwriter influenced by Townes Van Zandt, Dylan and Gregory Alan Isakov. **Decide which artist the site is about.** Chris Whitley is the only influence both versions share. **DECIDED (Jay, 2026-12-27):** the site tells the true arc. A Pittsburgh kid spends 20 years playing loud, guitar-driven rock in San Francisco, then comes home and gets quieter. Both sounds belong to the story.
 3. **What A Whisper Of Ruin really is.** It collects recordings from about 2008 to 2019. *While The World Burns Down* was first released in 2010 (EP), and *Lovely In Black*, *Last December Dance* and *Maybe Off To Wonder* were on The Crescent Moon in 2012. The Deluxe *Better To Breathe* is very likely the 2008 Of The Sun recording itself: same 3:49 length, and Apple dates that track to 2010 rather than 2019. Was there ever a non-deluxe release? None was found.
 4. **The "three new chapters" on the Deluxe:** which three songs are they?
@@ -619,7 +619,7 @@ Versions are pulled from `src/_data/releases.json`, plus the songs that only app
 - **Recorded where / when (per version):** 
 - **Who played (per version):** 
 - **The true story in one or two sentences:** 
-- **Site currently says (reconcile):** "Recorded live in one take"
+- **Site currently says (reconcile):** One-take claim removed; Jay says it was not a one-take recording (2026-12-27). Produced and mixed by Jay
 
 ### Last Days Of Summer
 
@@ -716,3 +716,62 @@ Versions are pulled from `src/_data/releases.json`, plus the songs that only app
 - **Who played (per version):** 
 - **The true story in one or two sentences:** 
 - **Site currently says (reconcile):** 
+
+
+## Jay's answers to the rewrite TKs (2026-12-27)
+
+Default rule: any TK not answered below is CUT. When you cut a TK, rewrite or delete the surrounding sentence so the paragraph reads naturally. Delete sentences or headings that only existed to set up the TK. Never leave a dangling setup ("Here's what happened:" with nothing after it).
+
+### Pittsburgh now
+- Studio (neighborhood, setup, details, what the space is): CUT everywhere. "I record and produce in Pittsburgh" is fine; do not name or describe a space.
+- Pittsburgh venues played since moving back: CUT. Do not claim any local shows played.
+- Upcoming shows / dates: CUT. Replace with a plain pointer: get on the mailing list (the signup box at the bottom of every page) or follow on Instagram for show dates. No dates, no venues.
+- What's next: NEW SINGLES, no date or title. Use wording like "New singles are on the way" / "I'm working on new singles here."
+- Why I came home: "It was time." (short, no further explanation)
+- Local players / current lineup / other local bands, studios or nights: CUT.
+- What I play these days: both, loud and quiet, electric and acoustic, depending on the song.
+- What's different about writing and recording back home: CUT.
+
+### Old Pittsburgh essay claims
+- Learned to play live on Carson Street / South Side: FALSE, cut.
+- Lawrenceville shows: CUT.
+- Wrote songs on Pittsburgh bridges since moving back: TRUE, keep it general: "I've written a few songs out on the bridges since I got back." No song or bridge named.
+- Old trees lyric: CUT.
+
+### Five Songs post
+- Origin anecdotes (Townes on a friend's floor at 19 or 20; Whitley burned CD / Fort Pitt Bridge; father's On The Beach at 16; the living room story): all CUT. Do not replace with any other when/where-I-first-heard story.
+- The song that "first landed at 22": TRUE, keep "at 22".
+- Fractured took something from Chris Whitley: TRUE. Say it owes something to Whitley, with no invented specifics. If the "was Whitley on my mind for this record" TK needs more than that, cut it.
+- Lovely In Black is a two-voice song: TRUE.
+- Everything We Never Said was written in about twenty minutes: TRUE (use this everywhere it comes up; drop the "cut down" version).
+- Why By Cover Of A Great Lie got longer: CUT.
+
+### Writing Songs Late at Night post
+- All TRUE: I write late at night; I keep a guitar by the bed; rough ideas go on phone voice memos; I play it back the next morning to see if it holds up.
+- Usual time of night, and a named example song: CUT.
+
+### A Whisper Of Ruin (Deluxe Edition)
+- No standard edition ever existed; it was always the Deluxe Edition. Reason for doing a Deluxe: CUT.
+- Better To Breathe (track 10, 3:49) IS the 2008 Of The Sun recording.
+- Produced by Jay Trainer; played by the Jay Trainer Band. No other names.
+- Her Mind (the closer) was a San Francisco studio session. When written / who played / why it closes: CUT.
+- Track-by-track players, which tracks were live, venues/dates of live takes, song meanings, whether Kira is on it, why tracks got longer, cover photo credit: CUT.
+- The stated reason Voodoo Child sits at track 2: CUT (Jay did not approve it). The fact that it is track 2 can stay.
+
+### Credits
+- The Waking Hours players / studio / live-track details: CUT (keep "cut mostly live in the studio in San Francisco").
+- Of The Sun players / engineers / studio: CUT (keep "Bay Area musicians and engineers").
+- Blackout Asylum: remaster changes, gear, other players, who remastered: CUT (keep "remastered in Pittsburgh").
+- Den Of Thieves: where/when Tiny Chinese was recorded, studio story: CUT.
+- 2023 singles (The Southern Winds East Coast Mix, Last Days Of Summer, Lifeline): Jay PRODUCED AND MIXED all three. What changed in the East Coast Mix: CUT. Last Days Of Summer band names, recording place, songwriter, new-album status: CUT (it is credited to the Jay Trainer Band). Lifeline was NOT a one-take live recording: remove that claim. Why I picked Lifeline: Bandcamp's sourced line is fine ("written by one of our favorite artists, Citizen Cope"); otherwise cut.
+
+### Gear post
+- Keep brands only (Martin, Gibson, etc.). Cut every "exact model" TK and the Sunset Studios TK, plus any sentence that only exists for them.
+- CUT the line "I'd rather keep that with a small mistake in it than glue together something tidy." (Jay did not approve it.)
+
+### Label
+- Name origin / founding year / city: CUT. Use "my own label, Briar Patch Records, now based in Pittsburgh."
+
+### Kept
+- The About/home pull quote ("Perhaps you've had a similar experience...") is Jay's. Keep it.
+- Closers inviting Pittsburgh players and bookers to get in touch are fine as plain CTAs; point them to the contact page. Do not use "come say hello" phrasing.

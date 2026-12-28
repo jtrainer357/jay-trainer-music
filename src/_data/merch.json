@@ -1,6 +1,6 @@
 [
   {
-    "name": "Blackout Asylum — Poster",
+    "name": "Blackout Asylum Poster",
     "slug": "blackout-asylum-poster",
     "detail": "12\" x 18\"",
     "price": "$14.99",
@@ -10,7 +10,7 @@
     "type": "physical"
   },
   {
-    "name": "Jay Trainer — T-Shirt",
+    "name": "Jay Trainer T-Shirt",
     "slug": "jay-trainer-tshirt",
     "detail": "Grey, Black, or White",
     "price": "$16.99",
@@ -24,7 +24,7 @@
   {
     "name": "Full Digital Discography",
     "slug": "full-digital-discography",
-    "detail": "All 7 releases · 35% off",
+    "detail": "All 8 releases · 35% off",
     "price": "$99",
     "stripePrice": "price_1TbO6VEOkdyXiRRFQIt1Naie",
     "image": "/assets/images/full-discography-covers.jpg",

@@ -3,6 +3,10 @@ title: "The Southern Winds"
 slug: the-southern-winds
 ---
 
-The East Coast Mix — a reimagined version of the album opener, built from the ground up with new arrangements and wider horizons.
+This is the East Coast Mix of The Southern Winds, a reworked mix of the song that opens A Whisper Of Ruin (Deluxe Edition). It came out on February 20, 2023, and runs three and a half minutes.
 
-*The Southern Winds* was the first track written for *A Whisper of Ruin*, and this remix gave it room to breathe in a different way. The same bones, different weather.
+I'm back on this side of the country, writing and recording in Pittsburgh. Join the mailing list for what's next.
+
+## Credits
+
+Produced and mixed by Jay Trainer.

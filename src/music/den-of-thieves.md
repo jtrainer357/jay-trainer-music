@@ -5,10 +5,16 @@ slug: den-of-thieves
 
 ## Liner Notes
 
-Six tracks spanning wide-eyed originals, reworked classics, and a blistering live closer. The sound of a songwriter finding his stride and refusing to stay still.
+Den Of Thieves came out on February 28, 2015. I produced it in San Francisco.
 
-*Den of Thieves* was the record where everything clicked. Written and recorded in San Francisco, the songwriting became more confident, the arrangements more ambitious, and the performances more alive. From the opening bars of *My Wide Open Eyes* to the seven-minute live epic *Tiny Chinese*, this is the work of someone who's stopped asking permission and started making the music he was always meant to make.
+It's six tracks. Kira Federer sings the duet with me on My Wide Open Eyes, which opens the record. There are two covers: Run Baby Run, written by Sheryl Crow, Bill Bottrell and David Baerwald, and Imagine, by John Lennon and Yoko Ono.
+
+Two of my songs from earlier records come back. Better To Breathe, first on Of The Sun, is done acoustic here. Ever More is also from Of The Sun, and this version runs 4:42, more than a minute longer.
+
+We close with Tiny Chinese, live, all seven minutes and 22 seconds of it, with Matt Yates on bass and Justin Achziger on drums.
+
+I'm back home in Pittsburgh, where the next records are being made. Join the mailing list to hear about new music and shows.
 
 ## Credits
 
-All songs written by Jay Trainer except *Run Baby Run* (Sheryl Crow, Bill Bottrell and David Baerwald) and *Imagine* (John Lennon and Yoko Ono). Recorded in San Francisco, California. Duet vocals on *My Wide Open Eyes* by Kira Federer. Bass on *Tiny Chinese (Live)* by Matt Yates, drums by Justin Achziger. Produced by Jay Trainer. 2015.
+All songs written by Jay Trainer except *Run Baby Run* (Sheryl Crow, Bill Bottrell and David Baerwald) and *Imagine* (John Lennon and Yoko Ono). Duet vocals on *My Wide Open Eyes*: Kira Federer. Bass on *Tiny Chinese (Live)*: Matt Yates. Drums on *Tiny Chinese (Live)*: Justin Achziger. Recorded in San Francisco, California. Produced by Jay Trainer. 2015.

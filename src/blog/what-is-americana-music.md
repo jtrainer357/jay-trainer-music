@@ -1,93 +1,59 @@
 ---
-title: "What Is Americana Music? A Singer-Songwriter's Field Guide"
+title: "What Is Americana Music? A Blues-Rock Guitar Player's Take"
 date: 2026-05-20
-excerpt: "Americana isn't a genre so much as a conversation — between folk and blues, country and rock, the old songs and the ones being written right now in living rooms and barns across the country."
-description: "What is Americana music? A working singer-songwriter's answer — tracing the genre from its folk and blues roots through country rock to the living rooms and stages where it lives today."
+excerpt: "I came up on blues, soul and loud '70s rock. Here's where that meets Americana, and why a Hendrix and Allman Brothers kid ends up in the same tent."
+description: "Pittsburgh guitarist and songwriter Jay Trainer on what Americana music is, and where blues-rock and rock and roll fit into it."
 featureImage: "/assets/images/blog/americana-guitar.jpg"
-tldr: "Americana is the broad, living tradition where folk, blues, country, and rock meet — defined less by sound than by a commitment to storytelling, authenticity, and roots. It's the music that happens when you stop chasing trends and start listening to the land."
-keywords: ["what is Americana music", "Americana genre", "folk vs Americana", "roots music", "singer-songwriter genre", "Americana artists"]
+tldr: "Americana is a wide tent for American music built on country, folk, blues, R&B and rock and roll. Blues-rock belongs in it because it draws on the same old songs, just louder."
+keywords: ["what is Americana music", "Americana genre", "blues-rock and Americana", "Pittsburgh guitarist", "Pittsburgh songwriter", "Americana artists"]
 ---
 
-Someone asks me what kind of music I make and I never know what to say. I usually land on "folk" because it's short and most people have a rough idea of what it means. But it's not quite right. The songs pull from too many places — blues, country, rock and roll, the old Appalachian stuff, the coffeehouse singer-songwriter tradition. There's no clean label for it. And then someone will hear a track like *The Southern Winds* or *Fractured* and say, "Oh, that's Americana," and I'll think: yeah. That's probably the closest we're going to get.
+I was born and raised in Pittsburgh on blues, soul and late-'60s and '70s rock. My heroes are guitar players like Jimi Hendrix and the Allman Brothers, and I spent twenty years playing loud in San Francisco clubs. So when the word "Americana" comes up next to my songs, I get why someone might raise an eyebrow. I think it fits, and here's how I see it.
 
-So what is Americana music? Let me try to answer that honestly, as someone who's been making it for twenty years without always knowing what to call it.
+## The short answer
 
-## The Short Answer
+Americana is a wide tent for American music that builds on older American styles. The Americana Music Association, founded in 1999, describes it roughly that way, with country, folk, blues, R&B and rock and roll all in the mix.
 
-Americana is the broad, living tradition where folk, blues, country, gospel, and rock converge — defined less by a particular sound than by a commitment to roots, storytelling, and authenticity. It's music that draws from the deep well of American musical heritage while remaining open to the present. Think of it as a river system: the tributaries are folk, blues, country, bluegrass, soul, and rock. Americana is what you get when those waters meet.
+That covers a lot of ground, on purpose. You can have a fiddle and an upright bass, or a full drum kit and a cranked amp. What ties it together is that you can hear where the music learned to talk.
 
-The Americana Music Association, which has been trying to formalize this thing since 1999, defines it as "American roots music based on the traditions of country, folk, blues, rhythm and blues, rock and roll, and other culturally relevant sounds." That's about as precise as anyone's managed, and it's still wonderfully vague. I think the vagueness is the point. Americana isn't a set of rules. It's a disposition. A way of approaching music that says: the past matters, the story matters, the song matters more than the production.
+## Where it came from
 
-If you're hearing acoustic guitars alongside electric ones, pedal steel next to harmonica, lyrics that read like short fiction or back-porch confessions — you're probably in Americana territory. But you might also hear a full drum kit, a distorted guitar solo, or a gospel choir. The borders are porous by design.
+The pieces are far older than the name. Spirituals and work songs from enslaved people in the South, ballads carried over from the British Isles into Appalachia, the Delta blues, early country. They traded with each other constantly. Hank Williams sang plenty of blues in a cowboy hat.
 
-## Where It Comes From
+The name caught on in the 1990s. Mainstream country had gone big and glossy, and a lot of artists working from the older styles needed a radio format and a shelf in the record store. "Americana" got the job.
 
-Every American genre has roots in the same soil. The work songs and spirituals of enslaved people in the South. The ballads carried over from the British Isles and planted in the Appalachian hills. The blues that grew up in the Mississippi Delta. The country music that came out of the same hollers and churches, just a few valleys over.
+## Folk, country and Americana
 
-For most of the twentieth century, these threads wove in and out of each other without anyone needing to name the weave. Woody Guthrie was folk but also country. Robert Johnson was blues but also the foundation of rock and roll. Hank Williams sang country songs that were really blues songs wearing cowboy hats. Nobody worried about the taxonomy. They were all just playing American music.
+Folk, to me, is songs passed hand to hand, usually acoustic, with the words out front. Think Pete Seeger or early Bob Dylan.
 
-The term "Americana" started gaining traction in the 1990s, partly out of necessity. The country music industry had gone pop — big production, big hair, big crossover hits. Meanwhile, a whole generation of artists was making music rooted in the old traditions but uninterested in Nashville's commercial machinery. They needed a name, a shelf in the record store, a radio format. "Americana" was the word that stuck.
+Country came out of much the same place and built an industry around itself, with its own sound and its own stars. Merle Haggard and Loretta Lynn are the kind I mean.
 
-But the music itself is much older than the label. When I listen to Townes Van Zandt play *Waitin' Around to Die* — just his voice and a guitar, telling a story so honest it hurts — that's Americana, decades before anyone used the word. When Neil Young plugs in and lets *Cortez the Killer* unspool for seven minutes of ragged, searching electric guitar, that's Americana too. The name is new. The tradition is ancient.
+Americana borrows from both and lets blues, gospel and rock in the door. A set can go from a fingerpicked ballad to a stomping electric number without anybody asking for their money back. Townes Van Zandt playing *Waitin' Around to Die* fits. So does Neil Young and Crazy Horse stretching out *Cortez the Killer* for more than seven minutes.
 
-## Folk vs. Americana vs. Country
+## Where blues-rock comes in
 
-This is where people get tangled up, and I understand why. The Venn diagram has a lot of overlap. But here's how I think about it, not as an academic but as someone who lives inside these songs.
+This is the part I care about. The Allman Brothers put Blind Willie McTell's *Statesboro Blues* at the front of *At Fillmore East* in 1971 and played it with two drummers and a slide guitar turned way up. Hendrix took the blues about as far out as it could go on *Voodoo Child (Slight Return)*. To my ears that's the same music my folk-leaning friends love, with more volume.
 
-**Folk** is the oldest circle. It's the tradition of songs passed down, reworked, and shared — music that belongs to communities rather than individuals. In the modern sense, it usually means acoustic, voice-forward, narrative-driven. Think Pete Seeger, Joan Baez, early Bob Dylan. Folk tends toward the spare. It trusts the song to carry itself without much production.
+Chris Whitley is another one. He sang in a high, keening voice over a National resonator guitar, and *Living With The Law* sits right between blues, rock and songwriting.
 
-**Country** grew out of the same roots but built an industry around them. It has its own history, its own conventions — the twang, the steel guitar, the particular storytelling traditions of heartbreak, honky-tonks, and hard living. Country can be folk's rowdier, more commercial sibling. At its best, it's Merle Haggard or Loretta Lynn — working-class poetry with a backbeat. At its worst, it's whatever's playing in a truck commercial.
+I got to share bills with the North Mississippi Allstars and with Dickey Betts of the Allman Brothers. Either name makes sense at a blues-rock show or an Americana festival.
 
-**Americana** is the space where all of this meets and mingles. It's folk with the blues stirred in. It's country without the pop sheen. It's rock and roll that remembers where it came from. An Americana artist might play a set that moves from a fingerpicked ballad to a stomping electric number to an old murder ballad from the 1800s, and none of it feels out of place.
+## Where my records land
 
-The way I see it: folk is an ingredient. Country is an ingredient. Blues, gospel, rock — all ingredients. Americana is the meal. And like any good meal, it depends on who's cooking and what they grew up eating.
+I've recorded Hendrix's *Voodoo Child (Slight Return)* live, more than once. [*Of The Sun*](/music/of-the-sun/), from 2008, has our take on Gregg Allman's *It's Not My Cross To Bear*, which runs close to eight minutes. It also has *Fractured* and *The Evening Wore On*. [*Den Of Thieves*](/music/den-of-thieves/), from 2015, has an acoustic *Better To Breathe* and Kira Federer singing *My Wide Open Eyes* with me. On *Blackout Asylum* there's *Born Under A Bad Sign*, by Booker T. Jones and William Bell.
 
-When I was putting together [*Of The Sun*](/music/of-the-sun/), I wasn't thinking about genre. I was thinking about breath — about songs that stretch and breathe and let you sit inside them. Some of those tracks are clearly folk. *Fractured* is almost a blues song in disguise. *The Evening Wore On* drifts into something spacious and atmospheric that doesn't fit neatly anywhere. Americana gave me permission to let all of that coexist on the same record.
+Those records, along with [*The Waking Hours*](/music/the-waking-hours/) and [*A Whisper Of Ruin*](/music/a-whisper-of-ruin-deluxe/), were made in San Francisco with Bay Area players. A radio station out there, KALW, called me a "power-rocker" in 2013, and I won't argue. The quieter songs came from the same guy with the same influences.
 
-## The Sound of Americana
+## Who to listen to
 
-If Americana doesn't have a single sound, it does have textures you start to recognize. An aesthetic, maybe. A set of instincts.
+Start with Emmylou Harris and Lucinda Williams. Then try Gillian Welch for the spare side and the Drive-By Truckers for the loud side (their *Southern Rock Opera* is a good door in for a rock fan). Wilco is in there too.
 
-**Acoustic instruments front and center.** Guitar, banjo, mandolin, fiddle, dobro, harmonica, upright bass. Even when the electric instruments show up, the acoustic ones tend to anchor the sound.
+Among newer names, Tyler Childers writes about eastern Kentucky in close detail, and Sierra Ferrell sounds like she walked in from a 1940s roadhouse. Charley Crockett and Waxahatchee are worth your time.
 
-**Vocals that prioritize character over perfection.** This is a big one. In Americana, a voice doesn't need to be technically flawless. It needs to be believable. Think of Townes Van Zandt's voice — weathered, unsteady, completely convincing. Or Chris Whitley, whose voice sounded like it had been dragged through gravel and barbed wire, and was more beautiful for it. You're not listening for polish. You're listening for truth.
+They don't sound much alike, which is the fun of it. If you like one and can't stand another, you're still doing it right.
 
-**Lyrics that tell stories or reveal interior landscapes.** Americana inherits the folk tradition of narrative songwriting, but it's not limited to story-songs. It can be impressionistic, imagistic, even abstract — as long as it feels rooted in lived experience. Gregory Alan Isakov writes lyrics that function like landscape paintings: you don't always know the story, but you can feel the weather.
+## Where I'd file it
 
-**Production that serves the song rather than the other way around.** This doesn't mean lo-fi or sparse, necessarily. It means the choices — the reverb, the arrangement, the instrumentation — exist to support what the song is trying to say, not to dress it up for commercial radio.
+Some of it, sure. I'd call myself a rock and blues-rock player and a songwriter, and Americana is a neighborhood where those get along fine. If the word helps you find the music, use it!
 
-When I recorded [*A Whisper Of Ruin*](/music/a-whisper-of-ruin-deluxe/), the songs belonged to the San Francisco years: written there, recorded there, and performed by multiple musicians. That's an Americana production decision too, even if I didn't think of it that way at the time: let the people and the place into the recording. Let the imperfections stay. Let the song sound like the life around it.
-
-## Who's Making It Now
-
-Americana has always been a big tent, and the artists under it are wildly varied. That's the best thing about the genre — it's capacious enough to hold multitudes.
-
-The elder statesmen are still here. Neil Young is still out there, ragged and relentless. Emmylou Harris redefined what Americana could sound like across five decades. Lucinda Williams writes songs that feel like novels compressed into four minutes.
-
-The middle generation — the ones who came up in the 1990s and 2000s — built the infrastructure. Ryan Adams, Gillian Welch, the Drive-By Truckers, Wilco. They proved that roots music could be adventurous, literary, electrically charged.
-
-And now there's a wave of artists pushing the boundaries further. Tyler Childers, who sings about eastern Kentucky with a specificity and tenderness that would make Townes proud. Sierra Ferrell, who sounds like she walked out of a 1940s roadhouse and into the present. Waxahatchee, who moved from indie rock toward country and Americana and found something deeply personal in the process. S.G. Goodman, Charley Crockett, Adia Victoria, Hailey Whitters — all making music that honors the roots while reaching toward something new.
-
-What connects them isn't sound. Tyler Childers doesn't sound like Waxahatchee doesn't sound like the Drive-By Truckers. What connects them is an orientation — toward honesty, toward craft, toward the old songs and the stories they carry.
-
-## Why It Matters
-
-There's a reason Americana has grown from a niche radio format into one of the most vital spaces in contemporary music. People are hungry for something that feels real.
-
-We live in an age of algorithmic music — songs engineered for playlists, optimized for the first fifteen seconds, designed to be background noise. Americana pushes back against that. Not with nostalgia, not with some backward-looking fantasy of a simpler time, but with an insistence that music can still be handmade, personal, rooted in place and story and the particular grain of a human voice.
-
-That matters to me as a listener. It matters more to me as a maker.
-
-When I sit down with the Martin and a half-finished lyric at midnight, I'm not thinking about genre. I'm thinking about the song — what it needs, what it's trying to say, whether it's honest enough to deserve to exist. But the tradition I'm working in gives me permission to follow the song wherever it goes. If *Better To Breathe* wants to be a quiet, aching folk ballad, it can be that. If *Wide Open Eyes* wants to build into something bigger and more electrically alive, it can do that too. Americana doesn't ask you to choose one sound. It asks you to be truthful.
-
-## The Music That Stays
-
-I think the best definition of Americana I've ever heard isn't a definition at all. It's something a friend said to me years ago, after a show at a small bar in Lawrenceville — one of those Pittsburgh neighborhoods tucked between a hill and a river, easy to miss if you don't know to look. He said, "That's the kind of music that sounds like it was always there."
-
-That's what I'm after. Not novelty. Not trendiness. Music that sounds like it's been waiting in the ground, and you just happened to dig in the right spot. Music that carries the old songs forward without embalming them. Music that sounds like it belongs to a place — to the hills and the rust and the rivers.
-
-If you go through [my catalogue](/music/), you'll hear twenty years of trying to get closer to that. From the early recordings on [*The Waking Hours*](/music/the-waking-hours/), raw and searching, a songwriter testing the edges, through *Of The Sun* and [*Den Of Thieves*](/music/den-of-thieves/), to *A Whisper Of Ruin*, *Blackout Asylum* and whatever comes next. The songs change. The sound evolves. But the orientation stays the same: toward roots, toward honesty, toward the kind of song that sounds like it was always there, waiting to be found.
-
-Americana isn't a genre so much as a conversation. Between the old and the new. Between the land and the people on it. Between the song you learned from a record and the one you wrote at 2am because you couldn't sleep. It's the music that happens when you stop performing and start listening — to the tradition, to the room, to whatever's been growing quietly in the soil beneath your feet.
-
-That's the best answer I've got. And like most good answers, it's really just an invitation to go listen for yourself.
+I'm back home in Pittsburgh now, writing and recording here, and I'm working on new singles. You can hear everything so far in [my catalogue](/music/). For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

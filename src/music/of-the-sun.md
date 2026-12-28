@@ -5,12 +5,14 @@ slug: of-the-sun
 
 ## Liner Notes
 
-Ten tracks of folk-rooted songwriting — long, slow-burning pieces that stretch and breathe. Recorded in San Francisco, with songs about witnessing, breathing, and the sun that keeps rising whether you're ready or not.
+Of The Sun came out on CD in November 2008. We threw the release party on November 22 at CELLspace in the Mission, sponsored by ArtfulChange.org. I made the record in San Francisco with a group of Bay Area musicians and engineers.
 
-*Of The Sun* is the most expansive record in the catalogue. Seven-minute epics sit beside three-minute folk songs. The production is warmer, the arrangements more layered, the ambition wider. It sounds like a songwriter who's found his voice and isn't afraid to let it stretch.
+There are ten songs. Better To Breathe and By Cover Of A Great Lie start here, and both turned up again on A Whisper Of Ruin. Fractured got its first studio recording for this album, after a live version on The Waking Hours.
 
-This is where *Better To Breathe* and *By Cover of a Great Lie* first appeared, and where *Fractured* got its first studio recording (a live version came out on *The Waking Hours*). These songs became touchstones for everything that followed.
+The longest track is our version of Gregg Allman's It's Not My Cross To Bear, from the Allman Brothers Band, at 7:44. I had a blast recording it with some of the best musicians the Bay Area had to offer. The Evening Wore On and Soulful Rights, Soulful Days both run past six minutes too.
+
+These days I'm writing and recording in Pittsburgh. Get on the mailing list for new music and shows here.
 
 ## Credits
 
-Music written by Jay Trainer except *It's Not My Cross to Bear* (Gregg Allman). Recorded in San Francisco, California. 2008.
+Music written by Jay Trainer except *It's Not My Cross to Bear* (Gregg Allman). Recorded in San Francisco, California. CD released November 2008.

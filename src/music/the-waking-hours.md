@@ -5,12 +5,14 @@ slug: the-waking-hours
 
 ## Liner Notes
 
-Nine tracks from the earliest San Francisco sessions — where it all began. Studio recordings beside raw, unpolished live cuts. The sound of a songwriter awake and testing the edges.
+This is my first album. It came out on November 9, 2006, on Briar Patch Records, six years after I left Pittsburgh for San Francisco. We cut it in San Francisco, mostly live in the studio.
 
-*The Waking Hours* is the foundation. You can hear the ambition outpacing the experience, and that's part of what makes it special. Written and recorded in San Francisco, the album pairs early studio work with live recordings that capture the energy of those first shows, while tracks like *Maybe Off to Wonder* and *Tinseltown* hint at the songwriter who would emerge in later records.
+CD Baby called it "power trio, blues-based rock," and that's a fair description. There are nine songs here, running from Tinseltown at four and a half minutes to Tiny Chinese (Live) at well over seven. Tiny Chinese shows up twice, once as a studio cut and once live. The last track is our live take on Jimi Hendrix's Voodoo Child (Slight Return), more than six minutes of it.
 
-This is where *Tiny Chinese*, *Fractured*, and *Voodoo Child* first appeared in their live forms — recordings that would follow Jay Trainer through every album that came after.
+Fractured is here in a live version. I went on to record it in the studio for Of The Sun and again acoustic for A Whisper Of Ruin.
+
+I'm home in Pittsburgh now, writing and recording the next records. Join the mailing list to hear them first.
 
 ## Credits
 
-All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California, and performed by multiple musicians. 2006.
+All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California. Released 2006 on Briar Patch Records.

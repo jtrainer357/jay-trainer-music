@@ -1,145 +1,85 @@
 ---
 title: "A Whisper Of Ruin: The Full Story Behind the Album"
 date: 2026-02-21
-excerpt: "Fifteen tracks. Nearly three years. San Francisco sessions, multiple musicians, and the kind of songs that only come when you stop trying to force them. This is the full story behind A Whisper Of Ruin — Deluxe Edition."
-description: "The complete story behind Jay Trainer's A Whisper Of Ruin — Deluxe Edition: how fifteen San Francisco-recorded tracks were shaped by loss, collaboration, and the decision to expand a finished album into something bigger."
+excerpt: "Fifteen tracks, recorded in San Francisco between about 2008 and 2019. Here's what's on A Whisper Of Ruin, where some of these songs turned up before, and what I'd still change."
+description: "Pittsburgh guitarist and songwriter Jay Trainer goes through A Whisper Of Ruin, Deluxe Edition: fifteen tracks recorded in San Francisco and released in 2019."
 featureImage: "https://f4.bcbits.com/img/a2678004455_10.jpg"
-tldr: "A Whisper Of Ruin started as a finished album and became something larger — fifteen tracks spanning San Francisco studio recordings, live captures, acoustic reworkings, and three songs that refused to wait. Every song but one Hendrix cover was written by Jay Trainer, recorded in San Francisco, and performed by multiple musicians."
-keywords: ["A Whisper Of Ruin", "Jay Trainer album", "folk album story", "deluxe edition", "San Francisco recording", "Americana album"]
+tldr: "A Whisper Of Ruin (Deluxe Edition) came out in 2019. Its fifteen tracks collect San Francisco recordings from about 2008 to 2019, including live cuts, acoustic takes and one Jimi Hendrix cover. Jay Trainer now lives and records back home in Pittsburgh."
+keywords: ["A Whisper Of Ruin", "Jay Trainer album", "Pittsburgh guitarist", "Pittsburgh songwriter", "blues rock", "deluxe edition"]
 ---
 
-*A Whisper Of Ruin — Deluxe Edition* is fifteen tracks, nearly three years of living, and the closest thing I have to a definitive record. It is an album about loss that doesn't drown in it, about place and distance and what follows you across a continent. The songs were written by me (one Hendrix cover aside), recorded in San Francisco, and brought to life by multiple musicians. And it became — over time, through accident and stubbornness — something bigger than I ever planned.
+*A Whisper Of Ruin, Deluxe Edition* is fifteen tracks that came out in 2019. I recorded them in San Francisco between about 2008 and 2019, so it covers a big stretch of the twenty years I spent out there before I came home to Pittsburgh.
 
-This is the full story. Not the short version. The whole thing.
+You can [listen to the full album here](/music/a-whisper-of-ruin-deluxe/). This is the longer version of where it came from, song by song in places.
 
-## What This Album Is
+## Where it comes from
 
-At its simplest, *A Whisper Of Ruin — Deluxe Edition* is a collection of fifteen songs released in 2019. It includes original San Francisco studio recordings, two live cuts from the same era, acoustic reworkings of earlier tracks, and three songs that didn't exist when the original album was finished. Every song except *Voodoo Chile* was written by me, recorded in San Francisco, and performed by multiple musicians.
+I was born and raised in Pittsburgh, played in bands through college and gigged up and down the East Coast. In 2000 I moved to San Francisco. The 2008 end of this record lines up with *Of The Sun*. We threw the release party for that one on November 22, 2008 at CELLspace in the Mission, sponsored by ArtfulChange.org.
 
-But that description doesn't really tell you what it is.
+The other end is 2019. The album showed up on Apple that April and on Bandcamp that July, and I moved home to Pittsburgh in 2019 or 2020. In between there were a lot of Bay Area stages: the Starry Plough in Berkeley, El Rio, Brick & Mortar Music Hall, Cafe Du Nord, the Red Devil Lounge. Over those years I shared bills with the North Mississippi Allstars, Dickey Betts and Cowboy Mouth, among others.
 
-What it is — what it became — is a document. Not a snapshot. A document, the way a long letter is a document: layered, messy in places, revised, honest in ways that only become clear after you've read the whole thing. The deluxe edition isn't a cash grab or a marketing exercise. It's what happened when a finished album refused to stay finished, when songs kept arriving after the deadline had passed, when live performances revealed things that the studio versions had been hiding.
+When KALW's Crosscurrents featured us in March 2013, they called me a "power-rocker" and brought up my "uninhibited, free-form live shows."
 
-You can [listen to the full album here](/music/a-whisper-of-ruin-deluxe/). But if you want to know where it came from — why it sounds the way it sounds, why it's sequenced the way it is, why certain songs almost didn't survive — that's what this is for.
+## What's on it
 
-## How It Started
+There are studio recordings, two live cuts, two acoustic takes and a Jimi Hendrix song. Some of these songs had been out before in other forms, a few of them more than once. If you've followed me since the San Francisco days, you're going to recognize things.
 
-The honest answer is that I don't know exactly when it started. Songs don't announce their beginnings. They accumulate. A phrase here, a chord progression there, a feeling that won't leave you alone at two in the morning. By the time you realize you're writing an album, you're already halfway through it.
+I produced it, and the Jay Trainer Band played it. That's the name the band's website had it under in 2019.
 
-What I do know is that the seeds were old. Some of the songs on this record — *Better To Breathe*, *Fractured*, *By Cover Of A Great Lie* — existed in earlier forms going back years. *Better To Breathe* first appeared on *Of The Sun* in 2008. *Fractured* has been with me since the earliest sessions. These weren't new songs. They were songs that had been living with me, changing shape as I changed, waiting for the version of themselves that would finally feel right.
+The way I liked to work then was to cut things mostly live in the studio and keep the first take when we could get it.
 
-The new material — *The Southern Winds*, *Lovely In Black*, *Everything We Never Said*, *While The World Burns Down* — came during a period when I wasn't trying to write an album at all. I was just playing. Sitting with the Martin, usually late, running through chord patterns and humming until something caught. When it caught, I'd follow it. When it didn't, I'd go to bed. There was no agenda. No concept. Just the guitar, the city, and whatever wanted to come through.
-
-That's how most of my best work happens. Not through discipline or ambition, but through a kind of patient surrender. You show up, you sit with the instrument, and you wait. Sometimes nothing comes. Sometimes everything does.
-
-## The Original Sessions
-
-I've written about [the deluxe sessions](/blog/recording-by-firelight/) before, but it's worth saying again here, because the setting and the musicians are as much a part of this album as any of the songs.
-
-*A Whisper Of Ruin* belongs to San Francisco. The songs were written and recorded there, and the record carries the sound of multiple musicians listening to each other in real time. When players are locked in around a song, the room plays back. It adds something. A resonance, a breath, a quality that I couldn't have made alone.
-
-Most of the original sessions followed that principle. Keep the song alive. Let the musicians breathe. Let the takes carry the friction and warmth of people making decisions together instead of sanding every edge flat. I wanted the recordings to feel present, not overly polished.
-
-The philosophy was simple: get it in one take if you can. Don't overproduce. Don't layer things that don't need to be layered. If the song can't survive as a voice and a guitar, it's not finished yet. Go back and rewrite it until it can.
-
-That philosophy shaped everything. You can hear the imperfections — a slightly rushed transition, a breath taken a beat too early, the moment when the band leans into a change and finds it together. I left all of it. Those aren't flaws. They're proof that human beings were in the room, playing something that mattered.
+I've written about [the deluxe sessions](/blog/recording-by-firelight/) separately, so I'll stick to the record as a whole here.
 
 ## The Southern Winds
 
-*The Southern Winds* opens the album, and it opens it the way I wanted the whole record to feel: like stepping outside on a night when the air is moving. There's a restlessness to it, a sense of something approaching that you can't quite name.
+*The Southern Winds* opens the album and runs three and a half minutes. It came around again in February 2023 as *The Southern Winds (East Coast Mix)*, released on its own. I produced and mixed that one.
 
-I wrote it during a stretch of warm autumn nights in San Francisco, when the air had that strange coastal restlessness and the season couldn't decide what it wanted to be. It felt disorienting, like the city had shifted on its axis. I picked up the guitar and started chasing that feeling.
+## Voodoo Child
 
-The song is about thresholds. About standing in the space between where you've been and where you're going, and not being able to see either one clearly. It's the right way to begin a record that is, at its heart, about transition.
+*Voodoo Child (Slight Return)* is Hendrix's song, and it's track two, right after *The Southern Winds*. I've been playing it for a long time. A live version is on *The Waking Hours* from 2006. The one here is a different take, a little over six minutes, recorded live during the San Francisco years.
 
-Years later, I went back and re-recorded it as *The Southern Winds (East Coast Mix)* — a reimagined version with wider arrangements. But the original, the one that opens this album, is still the one that feels truest. Just the guitar, the voice, and the room.
+If you're listening on Apple or Spotify, you may see an older running order. The Bandcamp order is the one I go by.
 
-## Lovely In Black
+## Songs you may have heard before
 
-*Lovely In Black* almost didn't make the album. I recorded it three separate times and threw away every version. The song kept resisting me. It had a melody I loved — one of those melodies that arrives fully formed and won't let you change a note of it — but the lyrics wouldn't settle. They kept shifting, saying too much, trying too hard.
+*While The World Burns Down* (track three) goes back to at least 2010, when an earlier version was released. Another one followed in 2012. The take on this album is 4:26. Old bios of mine sometimes call it *As The World Burns Down*.
 
-The version that survived was the last attempt, and it only happened because I stopped trying to make the song do what I wanted and started letting it do what it needed. I sat down one night with no plan, played the opening chord, and just sang. What came out was darker than what I'd been writing, more direct, less metaphorical. A song about someone specific, though I'll leave the specifics alone.
+*Lovely In Black* sits at track four. An earlier version came out in 2012 at about three and a half minutes, and this one runs 4:43.
 
-It's track four on the record, and I think its placement matters. By that point, the album has established its sound — the warmth, the room, the gentle pacing — and *Lovely In Black* cuts through that warmth like a cold draft. It needed to be there. The album needed that disruption.
+*Last December Dance* is the same story, with an earlier version from 2012. It's track nine here.
+
+*Wide Open Eyes* was on *Den Of Thieves* in 2015 as *My Wide Open Eyes*, where Kira Federer sings the duet with me.
+
+*By Cover Of A Great Lie* started on *Of The Sun* in 2008 at 4:15. On this record it stretches to almost six minutes.
 
 ## Better To Breathe
 
-If *A Whisper Of Ruin* has a center of gravity, it's *Better To Breathe*. Not because it's the best song — I don't think about the songs that way — but because it's the one that everything else orbits around.
+*Better To Breathe* first came out on *Of The Sun* in November 2008. An acoustic version showed up on *Den Of Thieves* in 2015, and it shows up twice here: the original 2008 *Of The Sun* recording at track ten, still 3:49, and an acoustic take at track thirteen.
 
-I first wrote *Better To Breathe* years before this album existed. The earliest version appeared on *Of The Sun* in 2008, and a different acoustic take showed up on *Den Of Thieves* in 2015. By the time I was building *A Whisper Of Ruin*, the song had been with me for nearly a decade. It had grown up alongside me. It had absorbed everything that had happened in those years — the losses, the changes, the slow accumulation of experience that turns a young man's song into something with weight.
+## Alibi, Everything We Never Said and Blackout Asylum
 
-The version on this album is the one I'd been working toward all along, even though I didn't know it at the time. It's fuller than the early recordings. More patient. It breathes — which is the whole point, isn't it? The title is an instruction, a reminder: it is better to breathe. To slow down. To let the moment have its full duration instead of rushing through to the next thing.
+*Alibi* is track five, at 3:39.
 
-When this version came together, I remember knowing — even while it was happening — that this was the version. After all those years, all those attempts, this was what the song had been trying to become.
+*Everything We Never Said* runs just over five minutes, one of the longer tracks on the album. I wrote it in about twenty minutes.
 
-The acoustic reworking — *Better To Breathe (Acoustic)*, track thirteen — came later, during the deluxe sessions. It strips the song back even further, to just the Martin and the voice, barely above a whisper. It's the same song and it's a completely different song. That's what I love about it. That's what I love about music — the way a song can be the same words, the same melody, and mean something entirely different depending on how you play it.
+*Blackout Asylum (Part 1)* is track eight. The name turns up again on [the *Blackout Asylum* EP](/music/blackout-asylum/), remastered and released in 2021.
 
-## Everything We Never Said
+## Live, acoustic and the closer
 
-This one is exactly what the title says. It's about the conversations that don't happen. The things you carry around for years because you never found the right moment, or the right words, or the courage.
+*Of The Sun (Live)* comes in at track fourteen. The studio version is the title track of the 2008 record and runs 4:37, and the live one goes to 5:29.
 
-I wrote it during a long grey stretch in San Francisco, the kind where the fog settles in and makes every street feel half-remembered. I was thinking about someone I'd lost, not to death but to silence. The slow erosion of a relationship that ends not with a fight but with a gradual, mutual withdrawal into quiet.
+*Fractured (Acoustic)* is another old one. There's a live *Fractured* on *The Waking Hours* and a studio cut on *Of The Sun* that runs a little over five minutes. The acoustic take here is just under three.
 
-At over five minutes, it's one of the longer tracks on the record. I needed the length. The song needed room to unfold, to circle back on itself the way those unspoken conversations do in your mind — always returning to the same point, never quite resolving. The repetition in the structure is deliberate. It mirrors the way regret works: you go over the same ground again and again, looking for the exit that isn't there.
+*Her Mind* closes the album. It was a San Francisco studio session.
 
-I recorded it late one night after a long silence — I'd gone weeks without writing anything, which usually means something is building. I sat down, and the whole song came out in about twenty minutes. I barely changed a word afterward. Sometimes the songs that take the longest to arrive are the ones that come out the fastest, because they've been writing themselves in the background for months.
+I've written up [how the deluxe sessions unfolded](/blog/recording-by-firelight/) if you want more on those last few.
 
-## Blackout Asylum (Part 1)
+## What I think of it now
 
-*Blackout Asylum (Part 1)* is the bridge between the first half of the album and the second. It's the hinge point, the place where the record pivots from looking outward to looking inward.
+It's not a perfect album. It's too long in places and too quiet in others, and the sequencing, which I agonized over, probably still isn't right.
 
-The title connects to [the *Blackout Asylum* EP](/music/blackout-asylum/), which I released as a remastered collection in 2021, but Part 1 here is its own thing — a compressed, almost claustrophobic track that deals with the experience of going dark. Not depression exactly, though that's part of it. More like the necessary withdrawal that precedes any real change. The blackout before the new signal comes through.
+It does have a lot of me in it. You get the loud live playing and the acoustic takes on one record, plus songs I'd been carrying since at least 2008. If you asked me where to start, I'd hand you this one.
 
-At three minutes and fifty-two seconds, it's tight. No wasted space. The guitar pattern is relentless and circular, and the vocal sits right on top of it, close and unadorned. I wanted it to feel like being inside someone's head — the walls close, the air still, the world reduced to the smallest possible room.
+If you haven't heard it, [the album is here](/music/a-whisper-of-ruin-deluxe/), and if you want the records that came before and after, [start here](/music/).
 
-## The Deluxe Expansion
-
-When the original album was finished and released, I thought I was done. I wasn't.
-
-Over the months that followed, three things happened. First, I kept playing the songs live, and the live performances started revealing dimensions that the studio recordings hadn't captured. Second, I went back into the room and started re-recording certain tracks acoustically, stripping them to the bone, and discovering that the bones were sometimes more beautiful than the full body. Third, new songs arrived — uninvited, unplanned, insistent.
-
-The deluxe edition wasn't a business decision. It was an artistic one. These songs belonged together. The live cuts, the acoustic reworkings, the new material — they weren't bonus tracks. They were the rest of the story. The album as originally released was a complete statement, but it wasn't the complete statement. There was more to say.
-
-I've written in more detail about [how the deluxe sessions unfolded](/blog/recording-by-firelight/). The short version is: same body of songs, same San Francisco-rooted recordings, same philosophy. Record it honestly. Don't overthink it. Trust the song to know what it needs.
-
-## The Live Cuts
-
-*Voodoo Child (Live)* and *Of The Sun (Live)* were recorded during the San Francisco era, and they're on this album because they captured something I couldn't manufacture in the studio.
-
-*Voodoo Child (Slight Return)* is a Hendrix song, obviously. I've been playing my own arrangement of it for years — it showed up as far back as *The Waking Hours* in 2006. The live version on this record is over six minutes of controlled chaos. It's looser, rougher, more dangerous than anything else on the album. You can hear the room — the venue, the audience, the particular electricity that only exists when you're playing for people and everything could fall apart at any moment but doesn't. It's track two, right after the quiet opening of *The Southern Winds*, and that juxtaposition is deliberate. I wanted the listener off-balance early.
-
-*Of The Sun (Live)* comes near the end of the record, and it serves a different purpose. It's a homecoming. The song originally appeared on the 2008 album of the same name, and hearing it performed live — with all the years of playing it folded into the performance — gives it a gravity that the studio version doesn't have. It's a song about endurance, about the light that keeps coming whether you're ready for it or not, and the live version sounds like someone who has actually endured something. Not performing endurance, but embodying it.
-
-I'm glad these recordings exist. They're imperfect. You can hear every seam. But they're real in a way that nothing recorded alone in a room can ever fully be. Music needs witnesses sometimes.
-
-## The Acoustic Reworkings
-
-*Fractured (Acoustic)* and *Better To Breathe (Acoustic)* are the two acoustic reworkings on the deluxe edition, and they both do the same thing: they take songs that existed in fuller arrangements and reduce them to their essential elements. Voice and guitar. Nothing else.
-
-*Fractured* has been with me since the very beginning — there's a live version on *The Waking Hours*, a studio version on *Of The Sun*. By the time I recorded the acoustic version for this album, I'd been living with the song for over a decade. What surprised me was how much the song had changed without my changing a single note. The melody was the same. The words were the same. But the meaning had deepened, the way a familiar landscape deepens when you've walked it enough times to notice things you missed the first hundred times through.
-
-The acoustic take is under three minutes. It's the shortest version of *Fractured* I've ever recorded, and it's the most honest. There's nowhere to hide when it's just you and the guitar. Every hesitation, every breath, every slight imperfection in the vocal — it's all there. I think that's why it works. It sounds like a person, not a production.
-
-## Her Mind
-
-*Her Mind* closes the album, and it's the last song I wrote for it. It didn't exist when the original record was finished. It didn't exist when I started the deluxe sessions. It arrived late, the way the most important things often do, and once it arrived, I knew it was the ending.
-
-I won't say too much about what the song is about, because I think it speaks for itself. But I will say this: it's the most quiet song on the record, and it was the hardest to write. Not technically — technically it's simple, almost fragile. But emotionally, it required going somewhere I'd been avoiding. There are songs you write because you want to, and there are songs you write because you have to. *Her Mind* was the latter.
-
-It's three minutes and twenty-nine seconds. It's just the guitar and the voice and the room. The song came out in one take, start to finish, and I knew I wouldn't need to do it again.
-
-Putting it last was the only possible choice. After fourteen tracks of building and deconstructing and rebuilding, *Her Mind* is the exhale. It's what's left when everything else has been said. It closes the door quietly, the way you leave a room where someone is sleeping.
-
-## What It Became
-
-It's been years now since *A Whisper Of Ruin — Deluxe Edition* was finished, and I think I finally have enough distance to see it clearly.
-
-It's not a perfect album. I don't believe in perfect albums. It's too long in places, too quiet in others, and the sequencing — which I agonized over — probably still isn't exactly right. But it's honest. It's the most complete thing I've made. If someone came to me and said, "I've never heard your music — where do I start?" — this is the record I'd hand them. Not because it's the best entry point, but because it contains everything. The studio work and the live work. The old songs and the new songs. The full arrangements and the stripped-back bones. The fire and the ash.
-
-I think about this album the way I think about cities that change you — as a place I know so well that I'm still discovering things about it. Every time I listen back, I hear something I'd forgotten, or something I didn't notice the first time. A phrase that lands differently now. A pause that means more than it used to. The songs keep changing because I keep changing, and the recordings — frozen in time as they are — somehow change with me.
-
-The Martin still sounds like home. The songs, I think, are still doing what they've always done: waiting for someone to sit down, listen, and hear what they need to hear.
-
-If you haven't heard it yet, [the album is here](/music/a-whisper-of-ruin-deluxe/). And if you want to hear everything else — the records that came before and after, the full arc of this music — [start here](/music/).
-
-Thanks for reading. Thanks for listening. It means more than you know.
+I'm back in Pittsburgh now, writing, recording and producing here, and I'm working on new singles. For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

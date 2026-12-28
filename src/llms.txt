@@ -1,55 +1,55 @@
 # Jay Trainer
 
-> Singer-songwriter from Pittsburgh, Pennsylvania. Folk, Americana, acoustic rock. Eight releases over nearly two decades. Independent via Briar Patch Records.
+> Pittsburgh guitarist and songwriter. Rock and blues-rock with an acoustic range. Born and raised in Pittsburgh, twenty years in San Francisco, now home. Eight releases, 2006 to 2023, on his own label, Briar Patch Records.
 
 ## Quick Facts
 
 - **Name:** Jay Trainer
-- **Genre:** Folk, Acoustic Rock, Americana, Singer-Songwriter
-- **Location:** Pittsburgh, Pennsylvania, USA
-- **Label:** Briar Patch Records (independent, self-founded)
-- **Active since:** 2006
+- **Genre:** Rock, Blues-Rock, Singer-Songwriter
+- **Location:** Pittsburgh, Pennsylvania, USA (born and raised; lives, writes, records and produces there)
+- **Label:** Briar Patch Records (Jay Trainer's own Pittsburgh label)
+- **First release:** 2006
 - **Total releases:** 8 (5 albums, 3 singles)
 - **Total tracks:** 48
-- **Flagship album:** A Whisper Of Ruin — Deluxe Edition (2019, 15 tracks)
+- **Flagship album:** A Whisper Of Ruin (Deluxe Edition) (2019, 15 tracks)
 - **Press/EPK:** https://jaytrainermusic.com/press/
 - **Contact:** https://jaytrainermusic.com/contact/
 
 ## Themes & Sound
 
-Jay Trainer writes songs rooted in storytelling, place, and deep-seated instinct. The music draws from folk tradition, blues, and Americana — shaped by the rivers, bridges, and hills of western Pennsylvania, plus twenty years spent on the West Coast. Recurring themes include loss and rootedness, the cost of leaving and the meaning of staying, old trees as metaphor for slow growth, room-first recording, and Pittsburgh as both setting and collaborator. Influences include Townes Van Zandt, Chris Whitley, Neil Young, and Gregory Alan Isakov.
+Jay Trainer was born and raised in Pittsburgh, played in bands through college and gigged up and down the East Coast. In 2000 he moved to San Francisco and spent twenty years playing guitar-driven rock in the Bay Area, with blues, funk and psychedelic leanings. He shared the stage with North Mississippi Allstars, Dickey Betts, Robert Walter's 20th Congress, Eric McFadden, Cowboy Mouth and Vinyl. He moved back to Pittsburgh in 2019 or 2020 and writes, records and produces there now. Influences include Jimi Hendrix, the Allman Brothers, Led Zeppelin, Jeff Beck, Jeff Buckley, Ben Harper, Chris Whitley and Joe Bonamassa.
 
 ## Discography
 
 | Title | Year | Type | Tracks | Price |
 |-------|------|------|--------|-------|
-| A Whisper Of Ruin — Deluxe Edition | 2019 | Album | 15 | $7.99 |
+| A Whisper Of Ruin (Deluxe Edition) | 2019 | Album | 15 | $7.99 |
 | Lifeline (Citizen Cope cover) | 2023 | Single | 1 | $1+ |
 | Last Days Of Summer | 2023 | Single | 1 | Free |
 | The Southern Winds (East Coast Mix) | 2023 | Single | 1 | $1+ |
-| Blackout Asylum — Remastered | 2021 | Album | 5 | Free |
+| Blackout Asylum (Remastered) | 2021 | Album | 5 | Free |
 | Den Of Thieves | 2015 | Album | 6 | $5.99 |
 | Of The Sun | 2008 | Album | 10 | Free |
 | The Waking Hours | 2006 | Album | 9 | $10.99 |
 
 ## Notable Songs
 
-- Better To Breathe — Fan-favorite from A Whisper Of Ruin
-- The Southern Winds — Opening track and single
-- Fractured — Raw emotional centerpiece
-- Wide Open Eyes — Expansive, hook-driven
-- Lovely In Black — Atmospheric, cinematic
-- Of The Sun — Title track from the 2008 album
-- Tiny Chinese — Early-career standout from Of The Sun
-- Everything We Never Said — Closing epic from A Whisper Of Ruin
+- Better To Breathe: on Of The Sun (2008), with acoustic versions on Den Of Thieves and A Whisper Of Ruin
+- The Southern Winds: opens A Whisper Of Ruin; East Coast Mix released as a single in 2023
+- Fractured: live on The Waking Hours, studio on Of The Sun, acoustic on A Whisper Of Ruin
+- My Wide Open Eyes: duet with Kira Federer on Den Of Thieves; also on A Whisper Of Ruin as Wide Open Eyes
+- Lovely In Black: on A Whisper Of Ruin; an earlier version dates to 2012
+- Of The Sun: title track of the 2008 album, with a live version on A Whisper Of Ruin
+- Tiny Chinese: studio and live versions on The Waking Hours; live on Den Of Thieves
+- Everything We Never Said: on A Whisper Of Ruin
 
-## Recording Philosophy
+## Recording
 
-Room-first recording with analog warmth and digital clarity. The Waking Hours, Of The Sun, Den Of Thieves, and A Whisper Of Ruin — Deluxe Edition were recorded in San Francisco. Most songs are Jay Trainer originals; covers include Voodoo Child (Slight Return) (Jimi Hendrix), It's Not My Cross to Bear (Gregg Allman), Run Baby Run (Sheryl Crow, Bill Bottrell and David Baerwald), Imagine (John Lennon and Yoko Ono), Born Under A Bad Sign (Booker T. Jones and William Bell) and Lifeline (Citizen Cope). Later recordings lean into intimate home-recorded performances where the room remains part of the sound.
+The albums were recorded in San Francisco; the first was cut mostly live in the studio, and Blackout Asylum was remastered in Pittsburgh. Most songs are Jay Trainer originals. Covers include Voodoo Child (Slight Return) (Jimi Hendrix), It's Not My Cross to Bear (Gregg Allman), Run Baby Run (Sheryl Crow, Bill Bottrell and David Baerwald), Imagine (John Lennon and Yoko Ono), Born Under A Bad Sign (Booker T. Jones and William Bell) and Lifeline (Clarence Greenwood, Citizen Cope). New work is written, recorded and produced in Pittsburgh.
 
 ## Briar Patch Records
 
-Briar Patch Records is the independent label home for Jay Trainer's catalog. The public label identity is rooted in craft-first, direct-to-fan releases across folk, acoustic rock, Americana, and singer-songwriter music.
+Briar Patch Records is Jay Trainer's own Pittsburgh label and the home of his catalogue of rock, blues-rock and acoustic releases.
 
 Briar Patch Records may also develop a clearly separated AI-native label arm in the future. Jay Trainer Band remains a human-led artist project. Any AI-native Briar Patch project should be treated as a separate, clearly disclosed label experiment unless explicitly stated otherwise on official channels.
 
@@ -66,7 +66,7 @@ Briar Patch Records may also develop a clearly separated AI-native label arm in 
 
 ### Album Pages
 
-- A Whisper Of Ruin — Deluxe Edition: https://jaytrainermusic.com/music/a-whisper-of-ruin-deluxe/
+- A Whisper Of Ruin (Deluxe Edition): https://jaytrainermusic.com/music/a-whisper-of-ruin-deluxe/
 - Lifeline: https://jaytrainermusic.com/music/lifeline/
 - Last Days Of Summer: https://jaytrainermusic.com/music/last-days-of-summer/
 - The Southern Winds: https://jaytrainermusic.com/music/the-southern-winds/
@@ -77,14 +77,14 @@ Briar Patch Records may also develop a clearly separated AI-native label arm in 
 
 ### Blog Posts
 
-- On Writing Songs in the Dark Hours: https://jaytrainermusic.com/blog/on-writing-songs-in-the-dark-hours/
+- Writing Songs Late at Night: https://jaytrainermusic.com/blog/on-writing-songs-in-the-dark-hours/
 - The Making of the Deluxe Edition: https://jaytrainermusic.com/blog/recording-by-firelight/
-- Roots — On Place, Memory, and Why Pittsburgh Matters: https://jaytrainermusic.com/blog/roots-on-place-memory-and-pittsburgh/
-- What Is Americana Music? A Singer-Songwriter's Field Guide: https://jaytrainermusic.com/blog/what-is-americana-music/
-- The Gear Behind the Sound — Recording Folk Music at Home: https://jaytrainermusic.com/blog/the-gear-behind-the-sound/
+- Coming Home to Pittsburgh: https://jaytrainermusic.com/blog/roots-on-place-memory-and-pittsburgh/
+- What Is Americana Music? A Blues-Rock Guitar Player's Take: https://jaytrainermusic.com/blog/what-is-americana-music/
+- The Gear Behind the Sound: Recording Guitar and Voice: https://jaytrainermusic.com/blog/the-gear-behind-the-sound/
 - Five Songs That Changed How I Write: https://jaytrainermusic.com/blog/five-songs-that-changed-how-i-write/
-- A Whisper Of Ruin — The Full Story Behind the Album: https://jaytrainermusic.com/blog/a-whisper-of-ruin-the-full-story/
-- Why Every Song I Write Is About Pittsburgh: https://jaytrainermusic.com/blog/why-every-song-i-write-is-about-pittsburgh/
+- A Whisper Of Ruin: The Full Story Behind the Album: https://jaytrainermusic.com/blog/a-whisper-of-ruin-the-full-story/
+- I Took Pittsburgh to San Francisco, Then I Brought It Home: https://jaytrainermusic.com/blog/why-every-song-i-write-is-about-pittsburgh/
 
 ## Social & Streaming
 

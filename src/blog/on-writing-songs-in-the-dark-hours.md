@@ -1,32 +1,32 @@
 ---
-title: "On Writing Songs in the Dark Hours"
+title: "Writing Songs Late at Night"
 date: 2026-03-07
-excerpt: "There is something about 2am that strips away the performance of creativity and leaves only the thing itself — the compulsion, the phrase, the chord that won't let you sleep."
-description: "A songwriter's reflection on why the best songs come at 2am — on vulnerability, discipline, and trusting what you can't see in the dark."
+excerpt: "What I try to do with a song idea that shows up late, and what I check again in the morning."
+description: "Pittsburgh guitarist and songwriter Jay Trainer on writing songs late at night, from the first rough recording to playing it loud."
 featureImage: "/assets/images/blog/night-forest.jpg"
-keywords: ["songwriting process", "writing songs at night", "creative process music", "folk songwriting", "singer-songwriter blog"]
+keywords: ["Pittsburgh songwriter", "songwriting process", "writing songs at night", "Jay Trainer", "Briar Patch Records"]
 ---
 
-There is something about 2am that strips away the performance of creativity and leaves only the thing itself — the compulsion, the phrase, the chord that won't let you sleep.
+I write late at night, and it's a good time to start a song. The phone has mostly quit and nobody needs an answer from me until tomorrow. I can play the same four bars over and over without feeling like I should be doing something else.
 
-I've written most of my best work in the dark hours. Not because I'm some romantic about sleeplessness — I'm not — but because the world gets quiet enough that you can finally hear what you've been carrying around all day.
+## Catch it first
 
-## The Room Changes at Night
+When an idea shows up, the first job is to get it down before it goes. I keep a guitar by the bed, and rough ideas go into a voice memo on my phone. It can have wrong words and a hummed line where the second verse should be. I can fix that later, as long as I've still got the melody.
 
-During the day, a room is a room. Four walls, a window, a guitar in the corner. But at night, it becomes something else entirely. The shadows shift. The sounds from outside — a car, a dog, the wind — become part of the composition before you've even started.
+## Check it in the morning
 
-There's a vulnerability in writing at night that I think shows up in the music. You can hear it in tracks like *Everything We Never Said* or *Fractured*. Those songs weren't written by someone performing the act of songwriting. They were written by someone who couldn't do anything else.
+Everything sounds better at midnight, so I don't trust the first verdict. The next morning I play it back cold to see if it holds up. A line that seemed huge may turn out to be filler. A throwaway riff may turn out to be the whole song. What I'm listening for is whether I want to hear it again.
 
-## The Discipline of Showing Up
+Some ideas need more than one morning. Several of my songs have had more than one life. *Fractured* shows up live on *The Waking Hours* (2006), in the studio on *Of The Sun* (2008) and acoustic on the deluxe *A Whisper Of Ruin* (2019). *Lovely In Black* and *Last December Dance* had earlier versions before they landed on that deluxe record too.
 
-People talk about inspiration like it's a lightning bolt. It's not. It's more like a river. It's always flowing — you just have to sit by it long enough to hear it.
+## Play it loud
 
-I keep a guitar by my bed. Not because I'm disciplined, but because I'm afraid of losing the thing before I can catch it. The melody that wakes you up at 3am won't wait until morning. It'll be gone by then, replaced by coffee and email and the performance of being awake.
+A song that starts quietly at night doesn't have to stay that way. I came up on Hendrix and the Allman Brothers, and in twenty years of San Francisco clubs the Jay Trainer Band played loud, with plenty of guitar. Playing a new one with a drummer tells me things I'd never find out alone: where it drags and whether the ending works.
 
-## What the Dark Teaches You
+Songs I put out with the band include *Last Days Of Summer* (2023), a classic rock track with guitar solos.
 
-The dark teaches you to trust what you can't see. A chord progression you'd second-guess in daylight sounds inevitable at midnight. A lyric that feels too honest at noon feels necessary at 2am.
+The other direction happens too. Some songs are best with one acoustic guitar, and the job then is to leave them alone.
 
-I think that's why so much of this music sounds the way it does — like it was made in the space between waking and sleeping. Because it was.
+## Back home
 
-The dark hours aren't a time of day. They're a state of mind. And if you're lucky, they give you something worth keeping.
+I moved to San Francisco in 2000, made my records there and came home to Pittsburgh around 2019 or 2020. This is where I write, record and produce now, and the next songs are being made here. Some of them may well start after everyone else has gone to bed. Sign up below to hear them first and to find out where I'm playing in Pittsburgh.
