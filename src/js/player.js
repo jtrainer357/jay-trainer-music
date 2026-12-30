@@ -11,6 +11,10 @@
   const audio = new Audio();
   audio.preload = 'metadata';
 
+  // Never play over the home hero video: tell it when music starts, stop when its sound comes on.
+  audio.addEventListener('play', () => document.dispatchEvent(new Event('site-audio-play')));
+  document.addEventListener('hero-video-sound', () => audio.pause());
+
   // DOM refs
   const playBtn = document.getElementById('playBtn');
   const prevBtn = document.getElementById('prevBtn');

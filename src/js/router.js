@@ -97,6 +97,9 @@
       });
     });
 
+    // Home hero video
+    if (window.initHeroVideo) window.initHeroVideo();
+
     // Update active nav link
     const currentPath = location.pathname;
     document.querySelectorAll('.nav-links a').forEach(link => {

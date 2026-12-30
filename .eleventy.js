@@ -12,6 +12,10 @@ module.exports = function (eleventyConfig) {
     "src/assets/images/favicon.ico": "favicon.ico",
     "src/assets/images/apple-touch-icon.png": "apple-touch-icon.png",
   });
+  // Local preview only: serve hero videos from disk (production uses R2)
+  if (process.env.LOCAL_MEDIA_DIR) {
+    eleventyConfig.addPassthroughCopy({ [process.env.LOCAL_MEDIA_DIR]: "media" });
+  }
   eleventyConfig.addPassthroughCopy("src/llms.txt");
   eleventyConfig.addPassthroughCopy("src/_headers");
   eleventyConfig.addPassthroughCopy({

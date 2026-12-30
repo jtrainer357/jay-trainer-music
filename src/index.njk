@@ -5,8 +5,16 @@ description: "Pittsburgh guitarist and songwriter Jay Trainer plays rock and blu
 ---
 
 <!-- HERO -->
-<section class="hero" id="home">
+<section class="hero{% if heroVideos.length %} hero--video{% endif %}" id="home">
   <div class="hero-bg"></div>
+  {%- if heroVideos.length %}
+  <video class="hero-video" muted playsinline preload="metadata" aria-hidden="true"
+         poster="{{ heroVideos[0].poster }}" data-videos="{{ heroVideos | dump | escape }}"></video>
+  <div class="hero-video-controls">
+    <button type="button" class="hero-video-btn" data-hero="sound" aria-pressed="false">Sound on</button>
+    <button type="button" class="hero-video-btn" data-hero="pause" aria-pressed="false">Pause</button>
+  </div>
+  {%- endif %}
   <div class="hero-overlay"></div>
   <div class="hero-distress" aria-hidden="true"></div>
   <div class="hero-content">
