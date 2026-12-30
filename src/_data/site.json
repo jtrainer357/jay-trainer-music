@@ -12,6 +12,7 @@
   "ogImageWidth": 1200,
   "ogImageHeight": 630,
   "keywords": ["Jay Trainer", "Pittsburgh music", "Pittsburgh guitarist", "Pittsburgh rock", "Pittsburgh singer-songwriter", "blues rock", "singer-songwriter", "acoustic rock", "Briar Patch Records", "Jay Trainer press kit"],
+  "heroVideo": true,
   "media": {
     "decorative": {
       "listingHeader": "/assets/images/steel-texture.png",

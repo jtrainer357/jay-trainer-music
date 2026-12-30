@@ -241,7 +241,7 @@
         this.add({
           name: btn.dataset.name,
           priceId: btn.dataset.price,
-          displayPrice: btn.dataset.displayPrice || btn.textContent.replace('Add To Cart — ', '').trim(),
+          displayPrice: btn.dataset.displayPrice || btn.textContent.replace(/[^$0-9.]/g, ''),
           image: btn.dataset.image,
           type: btn.dataset.type,
           format: activeFormat,

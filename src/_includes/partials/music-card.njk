@@ -3,7 +3,7 @@
   <a href="/music/{{ r.slug }}/">
     <img src="{{ r.coverArt }}" alt="{{ r.title }}" class="card-cover" loading="lazy">
   </a>
-  <div class="card-type">{{ r.type | capitalize }} — {{ r.year }}</div>
+  <div class="card-type">{{ r.type | capitalize }} · {{ r.year }}</div>
   <a href="/music/{{ r.slug }}/" class="card-title-link">
     <div class="card-title">{{ r.shortTitle }}</div>
   </a>

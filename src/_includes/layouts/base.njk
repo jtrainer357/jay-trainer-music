@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ pageTitle or title }}{% if title != site.title %} — {{ site.title }}{% endif %}</title>
+<title>{{ pageTitle or title }}{% if title != site.title and page.url != "/" %} | {{ site.title }}{% endif %}</title>
 
 {%- set metaDesc = description or excerpt or site.description -%}
 {%- set metaKeywords = keywords or site.keywords -%}
@@ -61,9 +61,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Styles -->
-<link rel="stylesheet" href="/css/styles.css">
-<link rel="stylesheet" href="/css/player.css">
-<link rel="stylesheet" href="/css/cart.css">
+<link rel="stylesheet" href="/css/styles.css?v={{ build }}">
+<link rel="stylesheet" href="/css/player.css?v={{ build }}">
+<link rel="stylesheet" href="/css/cart.css?v={{ build }}">
 
 <!-- Structured Data -->
 {% include "partials/structured-data.njk" %}
@@ -102,10 +102,11 @@
 </script>
 {% include "partials/cart-drawer.njk" %}
 
-<script src="/js/router.js" defer></script>
-<script src="/js/main.js" defer></script>
-<script src="/js/player.js" defer></script>
-<script src="/js/cart.js" defer></script>
-<script src="/js/newsletter.js" defer></script>
+<script src="/js/router.js?v={{ build }}" defer></script>
+<script src="/js/main.js?v={{ build }}" defer></script>
+<script src="/js/player.js?v={{ build }}" defer></script>
+<script src="/js/cart.js?v={{ build }}" defer></script>
+<script src="/js/newsletter.js?v={{ build }}" defer></script>
+<script src="/js/hero-video.js?v={{ build }}" defer></script>
 </body>
 </html>
