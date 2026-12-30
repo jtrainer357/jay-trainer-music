@@ -1,32 +1,111 @@
 ---
 layout: layouts/base.njk
 title: Briar Patch Records
-description: "Briar Patch Records is guitarist and songwriter Jay Trainer's own Pittsburgh record label, home to his rock, blues-rock and acoustic releases."
+description: "Briar Patch Records is guitarist and songwriter Jay Trainer's own record label, now based in Pittsburgh. Eight releases, 2006 to 2023, and new music made here."
 permalink: /label/
-heroLabel: The Label
-heroTitle: "Briar Patch <em>Records</em>"
 ---
+{% set where = {
+  "the-waking-hours": "Recorded in San Francisco",
+  "of-the-sun": "Recorded in San Francisco",
+  "den-of-thieves": "Recorded in San Francisco",
+  "blackout-asylum": "Remastered in Pittsburgh"
+} %}
 
-<div class="listing-header">
-  <img src="{{ site.media.decorative.listingHeader }}" alt="" class="listing-header-bg" loading="eager">
-  <div class="section-label">The Label</div>
-  <h1 class="section-title">Briar Patch <em>Records</em></h1>
-  <div class="divider"></div>
-</div>
-
-<div class="label-content">
-  <p>Briar Patch Records is Jay Trainer's own independent record label, now based in Pittsburgh, Pennsylvania. It puts out his records.</p>
-
-  <div class="about-quote">
-    "think of him as a proud torchbearer, carrying the legacy into the future" (Jim Allen)
+<section class="bpr-hero">
+  <div class="bpr-hero-text">
+    <div class="bpr-eyebrow">Independent label &middot; Pittsburgh, PA</div>
+    <h1 class="bpr-wordmark">Briar Patch <em>Records</em></h1>
+    <p class="bpr-lede">Jay Trainer's own label, now based in Pittsburgh. Every record he has made lives here.</p>
+    <div class="bpr-actions">
+      <a href="/music/" class="btn-primary">Browse the catalogue</a>
+      <a href="/contact/" class="btn-secondary">Get in touch</a>
+    </div>
   </div>
+  <figure class="bpr-print">
+    <img src="/assets/images/label/studio-2012-guitar.jpg" alt="Jay Trainer playing electric guitar in the studio, black and white" width="595" height="425" loading="eager">
+    <figcaption>In the studio, July 2012</figcaption>
+  </figure>
+</section>
 
-  <p>The catalogue starts with <em>The Waking Hours</em> (2006), cut in San Francisco, and includes <em>A Whisper Of Ruin (Deluxe Edition)</em> from 2019.</p>
-
-  <p>The label is currently home to Jay Trainer's complete catalogue: eight releases from 2006 to 2023, spanning rock, blues-rock and acoustic songs. New recordings are being made in Pittsburgh.</p>
-
-  <h3 class="label-heading">Explore the Catalogue</h3>
-  <p>Every album, single and live recording on Briar Patch Records is available to stream and download.</p>
-  <a href="/music/" class="btn-primary btn-inline">Browse All Releases</a>
-  <a href="/press/" class="btn-outline-dark btn-inline btn-mt-sm">Open Press Kit</a>
+<div class="bpr-stats" role="list">
+  <div class="bpr-stat" role="listitem"><strong>8</strong><span>releases</span></div>
+  <div class="bpr-stat" role="listitem"><strong>2006&ndash;2023</strong><span>the catalogue so far</span></div>
+  <div class="bpr-stat" role="listitem"><strong>20</strong><span>years in San Francisco</span></div>
+  <div class="bpr-stat" role="listitem"><strong>Pittsburgh</strong><span>where the new music is made</span></div>
 </div>
+
+<section class="bpr-note">
+  <div class="bpr-note-inner">
+    <div class="bpr-eyebrow bpr-eyebrow-dark">A note from Jay</div>
+    <p>I was born and raised in Pittsburgh. In 2000 I went where the music was, and spent about twenty years in San Francisco making records and playing clubs like the Red Devil Lounge, Cafe Du Nord and the Starry Plough.</p>
+    <p>Briar Patch Records is my own label. It holds every record I've made, from <em>The Waking Hours</em> in 2006 to the singles in 2023.</p>
+    <p>Around 2019 or 2020 I came home. It was time. After those 2023 singles I stepped away for a while.</p>
+    <p><em>Only So Far</em> was written and recorded here in Pittsburgh. I wrote it, played it, produced it, mixed it and mastered it myself.</p>
+    <p class="bpr-sign">Jay</p>
+  </div>
+</section>
+
+<section class="bpr-studio" aria-labelledby="bpr-studio-title">
+  <div class="bpr-section-head">
+    <div class="bpr-eyebrow">From the archive</div>
+    <h2 id="bpr-studio-title" class="bpr-h2">In the <em>studio</em></h2>
+  </div>
+  <div class="bpr-contact-sheet">
+    <img src="/assets/images/label/studio-2012-smile.jpg" alt="Jay Trainer smiling with his guitar in the studio" width="595" height="744" loading="lazy">
+    <img src="/assets/images/label/studio-2012-console.jpg" alt="A mixing console in the control room" width="595" height="396" loading="lazy">
+    <img src="/assets/images/label/studio-2012-standing.jpg" alt="Jay Trainer standing with an electric guitar under the studio lights" width="595" height="894" loading="lazy">
+    <img src="/assets/images/label/studio-2012-sheet.jpg" alt="A handwritten song sheet on the studio floor" width="595" height="744" loading="lazy">
+    <img src="/assets/images/label/studio-2012-lookup.jpg" alt="Jay Trainer playing guitar, looking up" width="595" height="833" loading="lazy">
+  </div>
+  <p class="bpr-credit">July 2012. Photos by Mike Rosati.</p>
+</section>
+
+<section class="bpr-catalogue" aria-labelledby="bpr-cat-title">
+  <div class="bpr-section-head">
+    <div class="bpr-eyebrow bpr-eyebrow-dark">The catalogue</div>
+    <h2 id="bpr-cat-title" class="bpr-h2 bpr-h2-dark">Eight records, <em>in order</em></h2>
+  </div>
+  <ol class="bpr-shelf">
+    {% for r in releases | sort(false, false, "year") %}
+    <li class="bpr-record">
+      <a href="/music/{{ r.slug }}/">
+        <img src="{{ r.coverArt }}" alt="{{ r.title }} cover" loading="lazy" width="600" height="600">
+        <span class="bpr-year">{{ r.year }}</span>
+        <span class="bpr-title">{{ r.shortTitle or r.title }}</span>
+        <span class="bpr-meta">{{ r.type | capitalize }}{% if where[r.slug] %} &middot; {{ where[r.slug] }}{% endif %}</span>
+      </a>
+    </li>
+    {% endfor %}
+    <li class="bpr-record bpr-record-next">
+      <div class="osf-cover">
+        <img src="/assets/images/hero-bg.jpg" alt="Jay Trainer playing an acoustic guitar by a fireplace" loading="lazy" width="1184" height="864">
+        <span class="osf-cover-title" aria-hidden="true">Only So Far</span>
+      </div>
+      <span class="bpr-year">Next</span>
+      <span class="bpr-title">Only So Far</span>
+      <span class="bpr-meta">Single &middot; Written and recorded in Pittsburgh</span>
+    </li>
+  </ol>
+  <p class="bpr-thanks">With thanks to everyone who played on these records, including Kira Federer, Matt Yates and Justin Achziger on <em>Den Of Thieves</em>.</p>
+</section>
+
+<section class="bpr-press">
+  <blockquote class="bpr-quote">
+    <p>&ldquo;think of him as a proud torchbearer, carrying the legacy into the future&rdquo;</p>
+    <cite>Jim Allen</cite>
+  </blockquote>
+  <blockquote class="bpr-quote">
+    <p>&ldquo;power-rocker Jay Trainer of San Francisco&rdquo;</p>
+    <cite>KALW 91.7 Crosscurrents, 2013</cite>
+  </blockquote>
+  <p class="bpr-bills">Shared bills with North Mississippi Allstars, Dickey Betts, Robert Walter's 20th Congress, Eric McFadden, Cowboy Mouth and Vinyl.</p>
+</section>
+
+<section class="bpr-cta">
+  <h2 class="bpr-h2">Radio, press and <em>playlists</em></h2>
+  <p>Everything for radio and press is in the press kit. For airplay, reviews or a playlist spot, write to Jay directly. Pittsburgh players and bookers, say hello too.</p>
+  <div class="bpr-actions">
+    <a href="/press/" class="btn-primary">Open the press kit</a>
+    <a href="/contact/" class="btn-secondary">Contact Jay</a>
+  </div>
+</section>

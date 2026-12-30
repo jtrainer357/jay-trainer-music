@@ -3143,3 +3143,265 @@
     text-transform: uppercase;
     color: var(--coffee);
   }
+
+  /* ─── BRIAR PATCH RECORDS (label page) ─── */
+  .bpr-eyebrow {
+    font-size: var(--font-size-sm);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--warm-tan);
+    margin-bottom: var(--space-4xl);
+  }
+  .bpr-eyebrow-dark { color: var(--coffee); }
+  .bpr-h2 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: var(--font-size-feature-heading);
+    line-height: 1.1;
+    color: var(--cream);
+    margin: 0;
+  }
+  .bpr-h2 em, .bpr-wordmark em { font-style: italic; color: var(--warm-tan); }
+  .bpr-h2-dark { color: var(--ink); }
+  .bpr-h2-dark em { color: var(--coffee); }
+  .bpr-section-head { max-width: 1100px; margin: 0 auto var(--space-9xl); }
+  .bpr-actions { display: flex; flex-wrap: wrap; gap: var(--space-2xl); }
+
+  .bpr-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-12xl);
+    align-items: center;
+    padding: calc(61px + var(--space-14xl)) var(--page-gutter) var(--space-14xl);
+    background:
+      radial-gradient(ellipse at 75% 40%, rgba(201, 170, 128, 0.10), transparent 60%),
+      var(--midnight);
+    color: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+  .bpr-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--media-hero-filter) center / cover;
+    mix-blend-mode: screen;
+    opacity: 0.06;
+    pointer-events: none;
+  }
+  .bpr-wordmark {
+    font-family: var(--font-heading);
+    font-weight: 300;
+    font-size: var(--font-size-label-hero);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    margin: 0 0 var(--space-8xl);
+  }
+  .bpr-wordmark em { display: block; }
+  .bpr-lede {
+    font-size: var(--font-size-title-lg);
+    line-height: 1.6;
+    color: var(--cream-a75);
+    max-width: 32em;
+    margin: 0 0 var(--space-9xl);
+  }
+  .bpr-print {
+    margin: 0;
+    justify-self: center;
+    background: var(--paper);
+    padding: var(--space-2xl) var(--space-2xl) var(--space-9xl);
+    transform: rotate(2deg);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
+    max-width: 460px;
+    position: relative;
+    z-index: 1;
+  }
+  .bpr-print img { display: block; width: 100%; height: auto; filter: contrast(1.05); }
+  .bpr-print figcaption {
+    position: absolute;
+    left: 0; right: 0; bottom: var(--space-2xl);
+    text-align: center;
+    font-family: 'Quentin', var(--font-accent);
+    font-size: var(--font-size-title-2xl);
+    color: var(--charcoal);
+  }
+
+  .bpr-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--ink);
+    border-top: 1px solid var(--tan-a20);
+    border-bottom: 1px solid var(--tan-a20);
+  }
+  .bpr-stat {
+    padding: var(--space-9xl) var(--space-6xl);
+    text-align: center;
+    border-left: 1px solid var(--tan-a15);
+    color: var(--cream-a75);
+  }
+  .bpr-stat:first-child { border-left: 0; }
+  .bpr-stat strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: var(--font-size-heading-md);
+    color: var(--cream);
+    margin-bottom: var(--space-md);
+  }
+  .bpr-stat span { font-size: var(--font-size-sm); letter-spacing: 0.12em; text-transform: uppercase; }
+
+  .bpr-note { background: var(--paper); padding: var(--space-14xl) var(--page-gutter); }
+  .bpr-note-inner { max-width: 640px; margin: 0 auto; }
+  .bpr-note p {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-title-xl);
+    line-height: 1.75;
+    color: var(--ink);
+    margin: 0 0 var(--space-5xl);
+  }
+  .bpr-note p:first-of-type::first-letter {
+    float: left;
+    font-size: var(--font-size-dropcap);
+    line-height: 0.85;
+    padding: 6px 10px 0 0;
+    color: var(--coffee);
+  }
+  .bpr-note .bpr-sign {
+    font-family: 'Quentin', var(--font-accent);
+    font-size: var(--font-size-script-xl);
+    color: var(--coffee);
+    margin-top: var(--space-7xl);
+  }
+
+  .bpr-studio { background: var(--midnight); padding: var(--space-14xl) var(--page-gutter); }
+  .bpr-contact-sheet {
+    max-width: 1100px;
+    margin: 0 auto;
+    columns: 3 260px;
+    column-gap: var(--space-2xl);
+  }
+  .bpr-contact-sheet img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: var(--space-2xl);
+    break-inside: avoid;
+    filter: grayscale(1) contrast(1.05);
+    border: 6px solid var(--cream-a8);
+  }
+  .bpr-credit {
+    max-width: 1100px;
+    margin: var(--space-5xl) auto 0;
+    font-size: var(--font-size-sm);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cream-a50);
+  }
+
+  .bpr-catalogue { background: var(--light-fog); padding: var(--space-14xl) var(--page-gutter); }
+  .bpr-shelf {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--space-9xl) var(--space-6xl);
+  }
+  .bpr-record a { display: block; color: inherit; text-decoration: none; }
+  .bpr-record img, .bpr-record .osf-cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    box-shadow: 0 10px 24px var(--ink-a30);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: var(--space-3xl);
+  }
+  .bpr-record .osf-cover img { box-shadow: none; margin: 0; height: 100%; object-position: 100% 50%; }
+  .bpr-record a:hover img { transform: translateY(-4px); box-shadow: 0 16px 32px var(--ink-a30); }
+  .bpr-year {
+    display: block;
+    font-size: var(--font-size-sm);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--coffee);
+  }
+  .bpr-title {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: var(--font-size-title-lg);
+    color: var(--ink);
+    margin: var(--space-sm) 0;
+  }
+  .bpr-meta { display: block; font-size: var(--font-size-base-sm); color: var(--coffee-dark); }
+  .bpr-record-next .osf-cover-title { font-size: var(--font-size-title-xl); }
+  .bpr-thanks {
+    max-width: 1100px;
+    margin: var(--space-12xl) auto 0;
+    font-size: var(--font-size-body);
+    color: var(--coffee-dark);
+  }
+
+  .bpr-press {
+    background: var(--ink);
+    padding: var(--space-14xl) var(--page-gutter);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12xl);
+    color: var(--cream);
+  }
+  .bpr-quote { margin: 0; border-left: 2px solid var(--warm-tan); padding-left: var(--space-7xl); }
+  .bpr-quote p {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: var(--font-size-heading-md);
+    line-height: 1.35;
+    margin: 0 0 var(--space-3xl);
+  }
+  .bpr-quote cite {
+    font-style: normal;
+    font-size: var(--font-size-sm);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--warm-tan);
+  }
+  .bpr-bills {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding-top: var(--space-9xl);
+    border-top: 1px solid var(--tan-a15);
+    color: var(--cream-a75);
+    font-size: var(--font-size-body);
+  }
+
+  .bpr-cta {
+    background: var(--midnight);
+    padding: var(--space-14xl) var(--page-gutter);
+    text-align: center;
+  }
+  .bpr-cta p {
+    color: var(--cream-a75);
+    max-width: 36em;
+    margin: var(--space-5xl) auto var(--space-8xl);
+    line-height: 1.7;
+  }
+  .bpr-cta .bpr-actions { justify-content: center; }
+
+  @media (max-width: 900px) {
+    .bpr-hero {
+      grid-template-columns: 1fr;
+      gap: var(--space-11xl);
+      padding: calc(61px + var(--space-11xl)) var(--page-gutter-mobile) var(--space-12xl);
+    }
+    .bpr-print { max-width: 340px; }
+    .bpr-stats { grid-template-columns: 1fr 1fr; }
+    .bpr-stat:nth-child(3) { border-left: 0; }
+    .bpr-stat:nth-child(n+3) { border-top: 1px solid var(--tan-a15); }
+    .bpr-note, .bpr-studio, .bpr-catalogue, .bpr-press, .bpr-cta {
+      padding: var(--space-12xl) var(--page-gutter-mobile);
+    }
+    .bpr-press { grid-template-columns: 1fr; gap: var(--space-9xl); }
+    .bpr-shelf { grid-template-columns: 1fr 1fr; gap: var(--space-7xl) var(--space-2xl); }
+    .bpr-contact-sheet { columns: 2; }
+  }
