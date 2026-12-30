@@ -2938,10 +2938,10 @@
     box-shadow: 0 20px 50px var(--shadow-a15);
   }
 
-  /* Cover: old home photo, Jay pushed to the left, title lower right in worn type */
+  /* Cover: old home photo, Jay pushed to the left, title lower right in worn script */
   @font-face {
-    font-family: 'Special Elite';
-    src: url('/assets/fonts/SpecialElite.woff2') format('woff2');
+    font-family: 'Quentin';
+    src: url('/assets/fonts/Quentin.woff2') format('woff2');
     font-display: swap;
   }
 
@@ -2951,12 +2951,16 @@
     position: absolute;
     right: 6%;
     bottom: 5%;
-    font-family: 'Special Elite', var(--font-accent);
-    font-size: clamp(0.95rem, 1.8vw, 1.3rem);
-    letter-spacing: 0.04em;
-    line-height: 1;
+    font-family: 'Quentin', var(--font-accent);
+    font-size: clamp(1.3rem, 2.6vw, 1.9rem);
+    line-height: 1.2;
     color: var(--cream);
-    opacity: 0.88;
+    opacity: 0.9;
+    /* worn look: grunge texture, never below 55% so it stays readable */
+    -webkit-mask: linear-gradient(rgb(255 255 255 / 0.55) 0 0), var(--media-hero-filter) 30% 40% / 220px;
+    -webkit-mask-composite: source-over;
+    mask: linear-gradient(rgb(255 255 255 / 0.55) 0 0) luminance, var(--media-hero-filter) 30% 40% / 220px luminance;
+    mask-composite: add;
     pointer-events: none;
   }
 
