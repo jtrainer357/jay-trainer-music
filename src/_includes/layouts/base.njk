@@ -81,12 +81,14 @@
 {% endblock %}
 </main>
 
-<!-- NEWSLETTER (above footer, every page) -->
+<!-- NEWSLETTER (above footer; pages with their own signup set hideNewsletter) -->
+{% if not hideNewsletter %}
 <section class="newsletter-prefooter">
   <div class="newsletter-prefooter-inner">
     {% include "partials/newsletter-signup.njk" %}
   </div>
 </section>
+{% endif %}
 
 <div class="footer-crease" aria-hidden="true">
   <img src="{{ site.media.decorative.paperCrease }}" alt="">
