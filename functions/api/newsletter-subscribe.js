@@ -18,11 +18,16 @@ export async function onRequestPost({ request, env }) {
     }
 
     // Route to a specific Kit form when requested (e.g. a lead magnet with its own
-    // incentive email). Falls back to the default newsletter form.
+    // incentive email). No form named = the default newsletter form. A named form
+    // that isn't configured is an error, never a silent signup to the wrong list.
     const FORM_MAP = {
       "only-so-far": env.CONVERTKIT_ONLYSOFAR_FORM_ID,
     };
-    const formId = (form && FORM_MAP[form]) || env.CONVERTKIT_FORM_ID;
+    const formId = form ? FORM_MAP[form] : env.CONVERTKIT_FORM_ID;
+    if (!formId) {
+      console.error("No Kit form configured for", form);
+      return json({ error: "Newsletter service not configured" }, 500);
+    }
 
     const response = await fetch(
       `https://api.convertkit.com/v3/forms/${formId}/subscribe`,
