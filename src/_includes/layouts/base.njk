@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ pageTitle or title }}{% if title != site.title %} — {{ site.title }}{% endif %}</title>
+<title>{{ pageTitle or title }}{% if title != site.title %} | {{ site.title }}{% endif %}</title>
 
 {%- set metaDesc = description or excerpt or site.description -%}
 {%- set metaKeywords = keywords or site.keywords -%}

@@ -8,7 +8,7 @@ layout: layouts/base.njk
     <img src="{{ release.coverArt }}" alt="{{ release.title }}" loading="lazy">
   </div>
   <div class="album-hero-info">
-    <div class="section-label">{{ release.type | capitalize }} — {{ release.year }}</div>
+    <div class="section-label">{{ release.type | capitalize }} · {{ release.year }}</div>
     <h1 class="section-title">{{ release.title }}</h1>
     <div class="divider"></div>
     <p class="album-description">{{ release.description }}</p>
@@ -48,7 +48,7 @@ layout: layouts/base.njk
               data-display-price="{{ release.price }}"
               data-image="{{ release.coverArt }}"
               data-type="music">
-        Add To Cart — {{ release.price }}
+        Add To Cart ({{ release.price }})
       </button>
       {% else %}
       <a href="/music/" class="btn-secondary">Explore Official Catalog</a>
