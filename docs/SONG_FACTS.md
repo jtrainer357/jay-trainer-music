@@ -792,6 +792,6 @@ Source: `briar-patch-records-vault/press/On The Record.md`, answered by Jay 2026
 
 - Written by Jay Trainer alone. Jay owns and controls the recording outright; no one else needs to approve.
 - The 2023 original is already on streaming services (this supersedes the Bandcamp note "released exclusively on our band's website"). So the remix is a new version, not a first streaming release.
-- The remix is a new mix of the original 2023 multitracks, no new parts and no AI-generated audio, remixed in Pittsburgh by Jay. "Remixed in Pittsburgh" is OK to say.
+- The remix is a new mix of the original 2023 multitracks, no new parts and no AI-generated audio, remixed in Pittsburgh by Jay. Jay confirmed again 2026-12-28: "It's all original." Never mention drums or any drum change in copy. "Remixed in Pittsburgh" is OK to say.
 - The remix is credited to **Jay Trainer**. Target release Fri Jun 18, 2027 (fallback Fri Aug 20), streaming plus video.
 
