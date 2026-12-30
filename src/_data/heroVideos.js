@@ -4,7 +4,7 @@
 // For a local preview, LOCAL_MEDIA_DIR serves them from disk at /media.
 const site = require("./site.json");
 
-const R2_BASE = ""; // public R2 URL, filled in once R2 is on
+const R2_BASE = "https://media.jaytrainermusic.com"; // R2 bucket jay-trainer-music-media
 const base = process.env.LOCAL_MEDIA_DIR ? "/media" : R2_BASE;
 
 const videos = [
