@@ -1,0 +1,47 @@
+---
+layout: layouts/base.njk
+title: Only So Far — Jay Trainer
+description: "A new song from Jay Trainer. Put your name down and hear the raw version of 'Only So Far' first."
+permalink: /only-so-far/
+---
+
+<!-- HERO -->
+<div class="listing-header">
+  <img src="{{ site.media.decorative.listingHeader }}" alt="" class="listing-header-bg" loading="eager">
+  <div class="section-label">Something new</div>
+  <h1 class="section-title"><em>Only So Far</em></h1>
+  <div class="divider"></div>
+</div>
+
+<!-- LEAD MAGNET -->
+<section class="page-content" style="max-width: 640px; margin: 0 auto;">
+  <div class="about-text">
+    <p>I stepped away for a while.</p>
+    <p>This is the song that brought me back — written in the quiet years, just now finished. Before it's anywhere else, I want to send you the raw version: one guitar, one voice, straight to tape.</p>
+    <p class="about-quote">You'll know who it's for.</p>
+    <p>Put your name down and it's yours.</p>
+  </div>
+
+  <!-- SIGNUP (lead magnet — routes to its own Kit form so the track auto-delivers) -->
+  <div class="newsletter-block">
+    <div class="newsletter-inner">
+      <form class="newsletter-form" id="onlySoFarForm"
+            data-action="/api/newsletter-subscribe"
+            data-form="only-so-far"
+            data-success="Check your inbox — the raw take is on its way.">
+        <div class="newsletter-fields">
+          <input type="text" name="firstName" placeholder="First name" class="newsletter-input" required>
+          <input type="email" name="email" placeholder="Email address" class="newsletter-input" required>
+          <button type="submit" class="newsletter-btn btn-primary">Send me the song</button>
+        </div>
+        <div class="newsletter-status" id="onlySoFarStatus"></div>
+        <p class="newsletter-text" style="margin-top: 0.75rem; font-size: 0.85rem;">The raw recording, plus first listen on everything that follows. No noise — just music. Leave anytime.</p>
+      </form>
+    </div>
+  </div>
+
+  {# AUDIO PLACEHOLDER — when the raw acoustic-to-tape "Only So Far" file exists,
+     it is delivered via the Kit incentive email on this form (see Phase-0 runbook).
+     A 30–60s teaser clip can later be embedded here. Do not hardcode a public
+     download link — the track is the gated reward for signing up. #}
+</section>
