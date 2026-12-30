@@ -3149,10 +3149,10 @@
     font-size: var(--font-size-sm);
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: var(--warm-tan);
+    color: #9a9a9a;
     margin-bottom: var(--space-4xl);
   }
-  .bpr-eyebrow-dark { color: var(--coffee); }
+  .bpr-eyebrow-dark { color: #6e6e6e; }
   .bpr-h2 {
     font-family: var(--font-heading);
     font-weight: 400;
@@ -3161,11 +3161,16 @@
     color: var(--cream);
     margin: 0;
   }
-  .bpr-h2 em, .bpr-wordmark em { font-style: italic; color: var(--warm-tan); }
+  .bpr-h2 em, .bpr-wordmark em { font-style: italic; color: #a6a6a6; }
   .bpr-h2-dark { color: var(--ink); }
-  .bpr-h2-dark em { color: var(--coffee); }
+  .bpr-h2-dark em { color: #6e6e6e; }
   .bpr-section-head { max-width: 1100px; margin: 0 auto var(--space-9xl); }
   .bpr-actions { display: flex; flex-wrap: wrap; gap: var(--space-2xl); }
+  .bpr-actions .btn-primary { background: #f2f2f2; color: #111; }
+  .bpr-actions .btn-primary:hover { background: #fff; color: #000; }
+  .bpr-actions .btn-secondary { border-color: #8a8a8a; color: #fff; }
+  .bpr-actions .btn-secondary:hover { background: #fff; border-color: #fff; color: #000; }
+  .bpr-mark { display: block; width: 150px; height: auto; margin-bottom: var(--space-8xl); }
 
   .bpr-hero {
     display: grid;
@@ -3209,12 +3214,13 @@
     background: var(--paper);
     padding: var(--space-2xl) var(--space-2xl) var(--space-9xl);
     transform: rotate(2deg);
+    border-radius: 14px;
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
     max-width: 460px;
     position: relative;
     z-index: 1;
   }
-  .bpr-print img { display: block; width: 100%; height: auto; filter: contrast(1.05); }
+  .bpr-print img { display: block; width: 100%; height: auto; filter: contrast(1.05); border-radius: 8px; }
   .bpr-print figcaption {
     position: absolute;
     left: 0; right: 0; bottom: var(--space-2xl);
@@ -3239,12 +3245,12 @@
     font-size: var(--font-size-dropcap);
     line-height: 0.85;
     padding: 6px 10px 0 0;
-    color: var(--coffee);
+    color: var(--ink);
   }
   .bpr-note .bpr-sign {
     font-family: 'Quentin', var(--font-accent);
     font-size: var(--font-size-script-xl);
-    color: var(--coffee);
+    color: var(--ink);
     margin-top: var(--space-7xl);
   }
 
@@ -3265,7 +3271,7 @@
     height: 100%;
     object-fit: cover;
     filter: grayscale(1) contrast(1.05);
-    border: 6px solid var(--cream-a8);
+    border-radius: 10px;
   }
   .bpr-credit {
     max-width: 1100px;
@@ -3296,6 +3302,8 @@
     box-shadow: 0 10px 24px var(--ink-a30);
     transition: transform 0.3s, box-shadow 0.3s;
     margin-bottom: var(--space-3xl);
+    border-radius: 8px;
+    overflow: hidden;
   }
   .bpr-record .osf-cover img { box-shadow: none; margin: 0; height: 100%; object-position: 100% 50%; }
   .bpr-record a:hover img { transform: translateY(-4px); box-shadow: 0 16px 32px var(--ink-a30); }
@@ -3304,7 +3312,7 @@
     font-size: var(--font-size-sm);
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: var(--coffee);
+    color: #6e6e6e;
   }
   .bpr-title {
     display: block;
@@ -3330,7 +3338,7 @@
     gap: var(--space-12xl);
     color: var(--cream);
   }
-  .bpr-quote { margin: 0; border-left: 2px solid var(--warm-tan); padding-left: var(--space-7xl); }
+  .bpr-quote { margin: 0; border-left: 2px solid #6e6e6e; padding-left: var(--space-7xl); }
   .bpr-quote p {
     font-family: var(--font-heading);
     font-style: italic;
@@ -3343,13 +3351,13 @@
     font-size: var(--font-size-sm);
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--warm-tan);
+    color: #9a9a9a;
   }
   .bpr-bills {
     grid-column: 1 / -1;
     margin: 0;
     padding-top: var(--space-9xl);
-    border-top: 1px solid var(--tan-a15);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
     color: var(--cream-a75);
     font-size: var(--font-size-body);
   }
