@@ -4,7 +4,7 @@ date: 2026-02-07
 excerpt: "For twenty years I played and recorded 2,500 miles from where I grew up. Pittsburgh came along the whole way, and now I'm making music here again."
 description: "Pittsburgh guitarist and songwriter Jay Trainer on twenty years of records in San Francisco and making new music back home."
 featureImage: "/assets/images/blog/pittsburgh-bridge-bw.jpg"
-tldr: "I was born and raised in Pittsburgh, moved to San Francisco in 2000, and spent twenty years playing Bay Area clubs and making records there. I came home around 2019 or 2020, and the new music is being made in Pittsburgh."
+tldr: "I was born and raised in Pittsburgh, moved to San Francisco in 2000, and spent twenty years playing Bay Area clubs and making records there. I came home in 2020, and the new music is being made in Pittsburgh."
 keywords: ["Pittsburgh music scene", "Pittsburgh singer-songwriter", "Pittsburgh guitarist", "Pittsburgh blues rock", "Pittsburgh songwriter", "Briar Patch Records"]
 ---
 
@@ -32,7 +32,7 @@ Then came [*A Whisper Of Ruin (Deluxe Edition)*](/music/a-whisper-of-ruin-deluxe
 
 ## Home Again
 
-I came back around 2019 or 2020. It was time.
+I came back in 2020. It was time.
 
 I'm not going to pretend the San Francisco songs were written on a Pittsburgh riverbank. Those records belong to the years and the players out there. Pittsburgh gets credit for the person who showed up to make them, and now it gets the new work too.
 

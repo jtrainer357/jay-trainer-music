@@ -21,7 +21,7 @@ The records got made out there too, starting with The Waking Hours in 2006, whic
 
 ## Coming Back
 
-I moved home around 2019 or 2020. It was time.
+I moved home in 2020. It was time.
 
 A kid from Pittsburgh made that San Francisco catalogue, and I took this place with me when I left. Now I get to work here, with eight releases behind me and new songs ahead.
 

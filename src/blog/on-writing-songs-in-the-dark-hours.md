@@ -29,4 +29,4 @@ The other direction happens too. Some songs are best with one acoustic guitar, a
 
 ## Back home
 
-I moved to San Francisco in 2000, made my records there and came home to Pittsburgh around 2019 or 2020. This is where I write, record and produce now, and the next songs are being made here. Some of them may well start after everyone else has gone to bed. Sign up below to hear them first and to find out where I'm playing in Pittsburgh.
+I moved to San Francisco in 2000, made my records there and came home to Pittsburgh in 2020. This is where I write, record and produce now, and the next songs are being made here. Some of them may well start after everyone else has gone to bed. Sign up below to hear them first and to find out where I'm playing in Pittsburgh.

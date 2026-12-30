@@ -10,7 +10,7 @@ It sits next to [`SONG_FACTS.md`](SONG_FACTS.md). **This guide covers how it sou
 
 There's one story, and every page tells a piece of it.
 
-> Jay Trainer was born and raised in Pittsburgh, on blues, soul and late-'60s and '70s rock. He played in bands through college, then gigged up and down the East Coast. In 2000 he moved to San Francisco, and for twenty years he played loud, guitar-driven rock in Bay Area clubs: the Red Devil Lounge, Cafe Du Nord, Brick & Mortar, El Rio, the Starry Plough. He made those records with Bay Area players, mostly live in the studio, first take when he could get it. Around 2019 or 2020 he came home. Today he lives, writes, records and produces in Pittsburgh, and that's where the next records are being made.
+> Jay Trainer was born and raised in Pittsburgh, on blues, soul and late-'60s and '70s rock. He played in bands through college, then gigged up and down the East Coast. In 2000 he moved to San Francisco, and for twenty years he played loud, guitar-driven rock in Bay Area clubs: the Red Devil Lounge, Cafe Du Nord, Brick & Mortar, El Rio, the Starry Plough. He made those records with Bay Area players, mostly live in the studio, first take when he could get it. In 2020 he came home. Today he lives, writes, records and produces in Pittsburgh, and that's where the next records are being made.
 
 What follows from that:
 

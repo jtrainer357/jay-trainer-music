@@ -16,7 +16,7 @@ You can [listen to the full album here](/music/a-whisper-of-ruin-deluxe/). This 
 
 I was born and raised in Pittsburgh, played in bands through college and gigged up and down the East Coast. In 2000 I moved to San Francisco. The 2008 end of this record lines up with *Of The Sun*. We threw the release party for that one on November 22, 2008 at CELLspace in the Mission, sponsored by ArtfulChange.org.
 
-The other end is 2019. The album showed up on Apple that April and on Bandcamp that July, and I moved home to Pittsburgh in 2019 or 2020. In between there were a lot of Bay Area stages: the Starry Plough in Berkeley, El Rio, Brick & Mortar Music Hall, Cafe Du Nord, the Red Devil Lounge. Over those years I shared bills with the North Mississippi Allstars, Dickey Betts and Cowboy Mouth, among others.
+The other end is 2019. The album showed up on Apple that April and on Bandcamp that July, and I moved home to Pittsburgh in 2020. In between there were a lot of Bay Area stages: the Starry Plough in Berkeley, El Rio, Brick & Mortar Music Hall, Cafe Du Nord, the Red Devil Lounge. Over those years I shared bills with the North Mississippi Allstars, Dickey Betts and Cowboy Mouth, among others.
 
 When KALW's Crosscurrents featured us in March 2013, they called me a "power-rocker" and brought up my "uninhibited, free-form live shows."
 
