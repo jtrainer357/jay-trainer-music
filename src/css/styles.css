@@ -3179,7 +3179,7 @@
     grid-template-columns: 1.4fr 1fr;
     gap: var(--space-12xl);
     align-items: center;
-    padding: calc(61px + var(--space-14xl)) var(--page-gutter) var(--space-14xl);
+    padding: calc(61px + var(--space-14xl)) var(--space-13xl) var(--space-14xl);
     background: #000;
     color: var(--cream);
     position: relative;
