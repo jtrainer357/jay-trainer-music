@@ -90,9 +90,11 @@
 </section>
 {% endif %}
 
+{% if not hideFooterCrease %}
 <div class="footer-crease" aria-hidden="true">
   <img src="{{ site.media.decorative.paperCrease }}" alt="">
 </div>
+{% endif %}
 {% include "partials/footer.njk" %}
 {% include "partials/player.njk" %}
 

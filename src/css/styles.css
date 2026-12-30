@@ -3170,7 +3170,9 @@
   .bpr-actions .btn-primary:hover { background: #fff; color: #000; }
   .bpr-actions .btn-secondary { border-color: #8a8a8a; color: #fff; }
   .bpr-actions .btn-secondary:hover { background: #fff; border-color: #fff; color: #000; }
-  .bpr-mark { display: block; width: 150px; height: auto; margin-bottom: var(--space-8xl); }
+  .bpr-brand { display: flex; align-items: center; gap: var(--space-8xl); margin-bottom: var(--space-8xl); }
+  .bpr-brand .bpr-wordmark { margin: 0; }
+  .bpr-mark { display: block; flex: none; width: clamp(96px, 13vw, 200px); height: auto; }
 
   .bpr-hero {
     display: grid;
@@ -3254,7 +3256,7 @@
     margin-top: var(--space-7xl);
   }
 
-  .bpr-studio { background: var(--midnight); padding: var(--space-14xl) var(--page-gutter); }
+  .bpr-studio { background: #181818; padding: var(--space-14xl) var(--page-gutter); }
   .bpr-contact-sheet {
     max-width: 1100px;
     margin: 0 auto;
@@ -3363,7 +3365,7 @@
   }
 
   .bpr-cta {
-    background: var(--midnight);
+    background: linear-gradient(#000 55%, var(--ink));
     padding: var(--space-14xl) var(--page-gutter);
     text-align: center;
   }
@@ -3382,6 +3384,8 @@
       padding: calc(61px + var(--space-11xl)) var(--page-gutter-mobile) var(--space-12xl);
     }
     .bpr-print { max-width: 340px; }
+    .bpr-brand { gap: var(--space-3xl); }
+    .bpr-mark { width: 76px; }
     .bpr-note, .bpr-studio, .bpr-catalogue, .bpr-press, .bpr-cta {
       padding: var(--space-12xl) var(--page-gutter-mobile);
     }
