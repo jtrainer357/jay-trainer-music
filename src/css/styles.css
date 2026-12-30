@@ -3171,12 +3171,12 @@
   .bpr-actions .btn-secondary { border-color: #8a8a8a; color: #fff; }
   .bpr-actions .btn-secondary:hover { background: #fff; border-color: #fff; color: #000; }
   .bpr-brand { display: flex; align-items: center; gap: var(--space-8xl); margin-bottom: var(--space-8xl); }
-  .bpr-brand .bpr-wordmark { margin: 0; }
-  .bpr-mark { display: block; flex: none; width: clamp(96px, 13vw, 200px); height: auto; }
+  .bpr-brand .bpr-wordmark { margin: 0; font-size: clamp(3rem, 6.2vw, 6rem); white-space: nowrap; }
+  .bpr-mark { display: block; flex: none; width: clamp(96px, 11vw, 170px); height: auto; }
 
   .bpr-hero {
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: 1.4fr 1fr;
     gap: var(--space-12xl);
     align-items: center;
     padding: calc(61px + var(--space-14xl)) var(--page-gutter) var(--space-14xl);
@@ -3386,6 +3386,7 @@
     .bpr-print { max-width: 340px; }
     .bpr-brand { gap: var(--space-3xl); }
     .bpr-mark { width: 76px; }
+    .bpr-brand .bpr-wordmark { white-space: normal; }
     .bpr-note, .bpr-studio, .bpr-catalogue, .bpr-press, .bpr-cta {
       padding: var(--space-12xl) var(--page-gutter-mobile);
     }
