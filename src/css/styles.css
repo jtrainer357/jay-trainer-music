@@ -1588,7 +1588,7 @@
   .footer-crease {
     position: relative;
     z-index: 3;
-    margin-bottom: -77px;
+    margin-bottom: -80px; /* visible part = 160 - 80 = the 80px gap above the footer */
     height: 160px;
     pointer-events: none;
   }
@@ -2317,7 +2317,7 @@
   .newsletter-prefooter {
     background: var(--navy);
     padding: var(--space-0);
-    margin: var(--space-px-8) var(--space-11xl) var(--space-7xl);
+    margin: var(--space-px-8) var(--space-11xl) 0;
     border-radius: var(--radius-2xl);
     position: relative;
     overflow: hidden;
@@ -3377,6 +3377,9 @@
   }
   .bpr-cta .bpr-actions { justify-content: center; }
   body:has(.bpr-cta) footer { background: #000; }
+  body:has(.bpr-cta) .newsletter-prefooter,
+  body:has(.bpr-cta) .footer-crease,
+  body:has(main .osf) .newsletter-prefooter { display: none; }
 
   @media (max-width: 900px) {
     .bpr-hero {

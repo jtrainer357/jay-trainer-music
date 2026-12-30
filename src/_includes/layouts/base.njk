@@ -81,20 +81,17 @@
 {% endblock %}
 </main>
 
-<!-- NEWSLETTER (above footer; pages with their own signup set hideNewsletter) -->
-{% if not hideNewsletter %}
+<!-- NEWSLETTER (above footer). Always rendered: the soft-nav router only swaps <main>,
+     so pages hide it with CSS (body:has(...)) rather than by leaving it out. -->
 <section class="newsletter-prefooter">
   <div class="newsletter-prefooter-inner">
     {% include "partials/newsletter-signup.njk" %}
   </div>
 </section>
-{% endif %}
 
-{% if not hideFooterCrease %}
 <div class="footer-crease" aria-hidden="true">
   <img src="{{ site.media.decorative.paperCrease }}" alt="">
 </div>
-{% endif %}
 {% include "partials/footer.njk" %}
 {% include "partials/player.njk" %}
 
