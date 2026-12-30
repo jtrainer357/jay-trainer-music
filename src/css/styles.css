@@ -3277,15 +3277,18 @@
   .bpr-contact-sheet {
     max-width: 1100px;
     margin: 0 auto;
-    columns: 3 260px;
-    column-gap: var(--space-2xl);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 380px;
+    grid-auto-flow: dense;
+    gap: var(--space-2xl);
   }
+  .bpr-contact-sheet .wide { grid-column: span 2; }
   .bpr-contact-sheet img {
     display: block;
     width: 100%;
-    height: auto;
-    margin-bottom: var(--space-2xl);
-    break-inside: avoid;
+    height: 100%;
+    object-fit: cover;
     filter: grayscale(1) contrast(1.05);
     border: 6px solid var(--cream-a8);
   }
@@ -3312,6 +3315,7 @@
   .bpr-record img, .bpr-record .osf-cover {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 1;
     object-fit: cover;
     box-shadow: 0 10px 24px var(--ink-a30);
@@ -3403,5 +3407,5 @@
     }
     .bpr-press { grid-template-columns: 1fr; gap: var(--space-9xl); }
     .bpr-shelf { grid-template-columns: 1fr 1fr; gap: var(--space-7xl) var(--space-2xl); }
-    .bpr-contact-sheet { columns: 2; }
+    .bpr-contact-sheet { grid-template-columns: 1fr 1fr; grid-auto-rows: 240px; }
   }
