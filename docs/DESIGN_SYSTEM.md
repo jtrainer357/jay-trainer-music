@@ -4,7 +4,7 @@ This site is intentionally styled from a small set of tokens and content data. W
 
 ## Token Sources
 
-Primary design tokens live in `src/css/styles.css` inside `:root`.
+All design tokens live in one file, `src/css/tokens.css`, loaded before every other stylesheet. It also holds the `@font-face` rules. Component CSS (`styles.css`, `player.css`, `cart.css`) references tokens only; `npm run check:tokens` (also run by `npm run build`) fails on any hard-coded value.
 
 - Raw palette: `--white`, `--cream`, `--warm-tan`, `--coffee`, `--bark`, `--ink`, and related alpha values.
 - Semantic colors: `--color-brand-primary`, `--color-action-fill`, `--color-border-subtle`, `--surface-body`, `--text-heading`, `--text-on-dark`, and related tokens.
@@ -12,6 +12,10 @@ Primary design tokens live in `src/css/styles.css` inside `:root`.
 - Spacing: `--space-*`, `--page-gutter`, `--section-padding-*`, `--button-padding`, and component layout tokens.
 - Shape and depth: `--radius-*`, `--shadow-*`, and `--border-*`.
 - Decorative CSS media: `--media-stain`, `--media-hero`, `--media-foxing`, `--media-water-stain`, and related texture tokens.
+- Label page greyscale theme: `--label-*` semantic tokens over the `--grey-*` palette.
+- Motion: `--duration-*`, `--delay-stagger-*`, `--ease-standard`, `--lift-*`, `--zoom-*`.
+- Sizes and layout: `--container-*` (max widths), `--viewport-*`, `--nav-height`, `--hero-*`, `--player-*`, and other component size tokens.
+- Layering and effects: `--z-*`, `--opacity-*`, `--blur-*`, `--filter-*`, `--ratio-*`, `--border-width-*`, `--focus-ring-*`.
 
 Use semantic tokens in component styles when possible. Raw palette tokens should mostly be used inside the token layer or for one-off art-directed details.
 
@@ -85,7 +89,7 @@ Merch imagery lives in `src/_data/merch.json`.
 }
 ```
 
-Decorative CSS-only textures are tokens in `src/css/styles.css`, because they are part of the visual system rather than content.
+Decorative CSS-only textures are tokens in `src/css/tokens.css`, because they are part of the visual system rather than content.
 
 ## Component Style Locations
 
@@ -104,4 +108,5 @@ Decorative CSS-only textures are tokens in `src/css/styles.css`, because they ar
 - Keep content images in JSON data unless the image is purely decorative CSS texture.
 - Keep product/release Stripe IDs in release and merch data. Do not move checkout secrets into frontend code.
 - `@font-face` file URLs and font descriptor values are intentionally literal because they are asset declarations, not UI styling.
-- The `-1px` skip-link margin is intentionally literal for accessibility hiding.
+- Allowed literals in component CSS: `0`, `1` (opacity, z-index, flex), percentages (gradient stops, positions, translate), `fr` units and keyframe stops. Everything else is a token.
+- `site.json` `themeColor` mirrors `--bark` because the browser's `theme-color` meta tag cannot read CSS variables.
