@@ -47,3 +47,27 @@ Suggested profile copy where needed
 2. Verify one player start per actual play session and one outbound streaming click per action across soft navigation. Count confirmed Kit signups separately from form submissions. Keep email addresses out of analytics. Record raw counts and referral sources.
 3. Run the eight searches separately in Google, Bing, ChatGPT Search and Perplexity before publication and 28 days after. Record engine, date, answer presence, Jay mention, factual errors, cited URL and correct destination. Repeat disputed answers. Keep AI citations separate from visits.
 4. After deployment check the rendered markup, then inspect indexing after seven days. If identity is accurate and relevant pages are accessible, stop schema work. If discovery remains weak, prioritize one genuine Pittsburgh performance or recording story with a listening link and relevant local coverage. If traffic arrives without plays, inspect the player path first. Avoid attributing changes to an individual edit from this small sample.
+
+## Day 0 results, 2026-12-31 (after deploying `cc3bd30`)
+
+Run by Claude in a real browser tab, US English, signed out. Scripted Bing requests without a browser return junk results, so do not use them. "Official" is the rank of jaytrainermusic.com among organic results. Google has not recrawled yet: its snippets still show the old title "Jay Trainer: Music".
+
+| # | Search | Google official | Google AI Overview | Bing official | Bing mentions Jay |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Jay Trainer Pittsburgh guitarist official music | #1, #4 | Accurate: Pittsburgh guitarist, Briar Patch Records, links the site | #1, #2 | Yes |
+| 2 | Jay Trainer Only So Far Pittsburgh song | #1, #7 | Says no song "Only So Far" exists (expected: the page is held back until the signup test) | #1, #2 (blog, home) | Yes |
+| 3 | Jay Trainer A Whisper of Ruin track list | #1, #3, #5, #8 | Accurate 15-track list from the site | #1, #2 | Yes |
+| 4 | Jay Trainer press kit booking contact | #1, #2, #3, #7 | Accurate, but repeats the contact page line "A contact form is on the way" | #1 contact, #2 press | Yes |
+| 5 | Pittsburgh independent blues rock guitarists original music | none | No mention | none | No |
+| 6 | Pittsburgh blues rock singer songwriters guitar driven rock | none | No mention | none | No |
+| 7 | independent guitar driven blues rock albums San Francisco live acoustic tracks | none | No mention | none | No |
+| 8 | Pittsburgh guitarists influenced by Jimi Hendrix and Jeff Beck | none | No mention | none | No |
+
+**Score:** name searches 8 of 8 (both engines put the site at #1), discovery searches 0 of 8. No factual errors in any AI answer.
+
+**Not run yet:** Perplexity and ChatGPT both need Jay signed in (Perplexity now asks for sign-in before answering). Rerun all 32 on about 2027-01-28.
+
+**Findings to act on:**
+- The site already wins on Jay's name. The gap is only discovery, as expected. That's Phase 4 (identity) and Phase 7 (press) work, not more on-page SEO.
+- Google's AI tells people asking about booking that "a contact form is on the way" (from `src/contact.njk` line 40). It's accurate, but it's a weak answer for a booker. Decide whether to ship the contact form or change that line.
+- Only So Far is invisible to search until Phase 5 opens the page.
