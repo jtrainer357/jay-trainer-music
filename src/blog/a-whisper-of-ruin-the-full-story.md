@@ -82,4 +82,4 @@ It does have a lot of me in it. You get the loud live playing and the acoustic t
 
 If you haven't heard it, [the album is here](/music/a-whisper-of-ruin-deluxe/), and if you want the records that came before and after, [start here](/music/).
 
-I'm back in Pittsburgh now, writing, recording and producing here, and I'm working on new singles. For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
+I'm back in Pittsburgh now, writing, recording and producing here, and I'm working on new singles. For new music, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

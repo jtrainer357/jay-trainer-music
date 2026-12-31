@@ -31,4 +31,4 @@ Playing live was a big part of what I did out there, in places like Cafe Du Nord
 
 All five are on [the Deluxe Edition](/music/a-whisper-of-ruin-deluxe/), along with the other ten tracks. If you're listening on Apple or Spotify you may get an older running order, and Bandcamp has the one I go by.
 
-These days I write and record in Pittsburgh, and my own label, Briar Patch Records, is now based here too. I'm working on new singles. For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
+These days I write and record in Pittsburgh, and my own label, Briar Patch Records, is now based here too. I'm working on new singles. For new music, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

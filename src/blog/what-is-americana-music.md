@@ -56,4 +56,4 @@ They don't sound much alike, which is the fun of it. If you like one and can't s
 
 Some of it, sure. I'd call myself a rock and blues-rock player and a songwriter, and Americana is a neighborhood where those get along fine. If the word helps you find the music, use it!
 
-I'm back home in Pittsburgh now, writing and recording here, and I'm working on new singles. You can hear everything so far in [my catalogue](/music/). For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
+I'm back home in Pittsburgh now, writing and recording here, and I'm working on new singles. You can hear everything so far in [my catalogue](/music/). For new music, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

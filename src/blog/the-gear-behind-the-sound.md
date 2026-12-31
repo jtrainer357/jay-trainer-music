@@ -54,4 +54,4 @@ Set the vocal so it sits just on top of the guitar. Roll off the rumble with a g
 
 Go easy on compression so the loud parts still feel loud. Check the mix in headphones and in the car before you call it done.
 
-For more on making the Deluxe, read [the Deluxe Edition story](/blog/recording-by-firelight/). Everything else is in [the catalogue](/music/). I'm working on new singles here in Pittsburgh. For show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
+For more on making the Deluxe, read [the Deluxe Edition story](/blog/recording-by-firelight/). Everything else is in [the catalogue](/music/). I'm working on new singles here in Pittsburgh. For new music, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).

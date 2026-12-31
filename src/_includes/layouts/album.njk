@@ -61,7 +61,7 @@ layout: layouts/base.njk
     <div class="album-notes-inner">
       {{ content | safe }}
     </div>
-    {% elif release.credits %}
+    {% elif release.credits and not (content | trim) %}
     <div class="album-credits">
       <p>{{ release.credits }}</p>
     </div>

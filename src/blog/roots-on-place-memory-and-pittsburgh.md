@@ -35,4 +35,4 @@ What I want next is to be part of the music scene here. That means playing out, 
 
 ## What's Next
 
-New singles are on the way, and I'm making them here. If you're in Pittsburgh, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/) for show dates and new songs. If you play, book shows or run a night around town, [get in touch](/contact/).
+New singles are on the way, and I'm making them here. If you're in Pittsburgh, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/) for new songs. If you play, book shows or run a night around town, [get in touch](/contact/).

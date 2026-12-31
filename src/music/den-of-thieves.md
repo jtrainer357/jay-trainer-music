@@ -13,7 +13,7 @@ Two of my songs from earlier records come back. Better To Breathe, first on Of T
 
 We close with Tiny Chinese, live, all seven minutes and 22 seconds of it, with Matt Yates on bass and Justin Achziger on drums.
 
-I'm back home in Pittsburgh, where the next records are being made. Join the mailing list to hear about new music and shows.
+I'm back home in Pittsburgh, where the next records are being made. Join the mailing list to hear about new music.
 
 ## Credits
 

@@ -11,7 +11,7 @@ There are ten songs. Better To Breathe and By Cover Of A Great Lie start here, a
 
 The longest track is our version of Gregg Allman's It's Not My Cross To Bear, from the Allman Brothers Band, at 7:44. I had a blast recording it with some of the best musicians the Bay Area had to offer. The Evening Wore On and Soulful Rights, Soulful Days both run past six minutes too.
 
-These days I'm writing and recording in Pittsburgh. Get on the mailing list for new music and shows here.
+These days I'm writing and recording in Pittsburgh. Get on the mailing list for new music.
 
 ## Credits
 

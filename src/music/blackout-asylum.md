@@ -11,7 +11,7 @@ Four of the pieces are mine: The Clearing, Begun Today, Same As A Poor Man and O
 
 The shortest, The Clearing, is just under four minutes, and Of What Is Soon To Come, the closer, is nearly six. The remaster came out on Bandcamp on October 26, 2021.
 
-I'm still in Pittsburgh, writing and producing here. Join the mailing list for new music and local shows.
+I'm still in Pittsburgh, writing and producing here. Join the mailing list for new music.
 
 ## Credits
 

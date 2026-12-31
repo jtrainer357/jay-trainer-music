@@ -44,4 +44,4 @@ This is where I want my music to be heard now. The plan is to work in the local 
 
 ## What's Next
 
-I'm working on new singles here in Pittsburgh. While you wait, put on the [albums](/music/) from the San Francisco years. For new songs and show dates, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
+I'm working on new singles here in Pittsburgh. While you wait, put on the [albums](/music/) from the San Francisco years. For new songs, get on the mailing list (the signup box at the bottom of every page) or follow me on [Instagram](https://www.instagram.com/jaytrainerband/).
