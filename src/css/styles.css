@@ -833,7 +833,11 @@
     background: transparent;
     position: relative;
     overflow: hidden;
+    padding-top: var(--space-12xl); /* clears the hero crease (80px) without the full section gap */
   }
+  #listen .section-title { margin-bottom: 0; }
+  #listen .divider { margin: var(--space-2xl) 0 var(--space-5xl); }
+  #listen .osf-callout { margin: 0 0 var(--space-7xl); }
 
   #listen::before {
     content: '';
