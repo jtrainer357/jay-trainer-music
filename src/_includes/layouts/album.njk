@@ -2,16 +2,19 @@
 layout: layouts/base.njk
 ---
 {%- set release = releases | findBySlug(slug) -%}
+{%- set isSingle = release.tracks.length <= 1 -%}
+{#- Singles keep their notes beside the cover; albums get a liner notes card below -#}
+{%- set notesBeside = isSingle and (content | trim) -%}
 
-<section class="album-hero">
+<section class="album-hero{% if isSingle %} album-hero--single{% endif %}">
   <div class="album-hero-cover">
-    <img src="{{ release.coverArt }}" alt="{{ release.title }}" loading="lazy">
+    <img src="{{ release.coverArt }}" alt="{{ release.title }}" fetchpriority="high">
   </div>
   <div class="album-hero-info">
     <div class="section-label">{{ release.type | capitalize }} · {{ release.year }}</div>
     <h1 class="section-title">{{ release.title }}</h1>
     <div class="divider"></div>
-    <p class="album-description">{{ release.description }}</p>
+    {% if not notesBeside %}<p class="album-description">{{ release.description }}</p>{% endif %}
 
     {% if release.tracks.length > 1 %}
     <div class="album-tracklist">
@@ -27,16 +30,15 @@ layout: layouts/base.njk
         {% endfor %}
       </ol>
     </div>
-    {% else %}
-    <div class="album-single-play">
+    {% endif %}
+
+    <div class="album-actions">
+      {% if isSingle %}
       <button class="btn-primary album-play-btn" data-release="{{ release.slug }}" data-index="0">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
         Play Track
       </button>
-    </div>
-    {% endif %}
-
-    <div class="album-actions">
+      {% endif %}
       {% if release.stripePrice %}
       <div class="format-selector" id="formatSelector">
         <button class="format-btn active" data-format="mp3" type="button">MP3</button>
@@ -55,7 +57,11 @@ layout: layouts/base.njk
       {% endif %}
     </div>
 
-    {% if release.credits %}
+    {% if notesBeside %}
+    <div class="album-notes-inner">
+      {{ content | safe }}
+    </div>
+    {% elif release.credits %}
     <div class="album-credits">
       <p>{{ release.credits }}</p>
     </div>
@@ -63,8 +69,14 @@ layout: layouts/base.njk
   </div>
 </section>
 
-{% if content | trim %}
-<section class="album-notes">
+{% if not isSingle and (content | trim) %}
+<section class="album-notes{% if release.photo %} album-notes--photo{% endif %}">
+  {% if release.photo %}
+  <figure class="album-notes-photo">
+    <img src="{{ release.photo.src }}" alt="{{ release.photo.alt }}" loading="lazy">
+    {% if release.photo.caption %}<figcaption>{{ release.photo.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
   <div class="album-notes-inner">
     {{ content | safe }}
   </div>

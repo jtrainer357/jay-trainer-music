@@ -285,6 +285,11 @@
     padding-bottom: 96px;
   }
 
+  /* Brand link color everywhere. :where() keeps this at zero specificity,
+     so any component that styles its own links still wins. */
+  :where(a) { color: var(--color-link); text-underline-offset: 0.18em; }
+  :where(a:not([class])):hover { color: var(--color-link-hover); }
+
   /* SUBTLE STAIN TEXTURE */
   .page-stain {
     position: fixed;
@@ -2744,6 +2749,8 @@
     border-top: var(--border-subtle);
   }
 
+  .press-contact p { margin-bottom: var(--space-5xl); }
+
   .contact-actions {
     align-content: start;
   }
@@ -2803,12 +2810,6 @@
     line-height: var(--line-copy);
     color: var(--text-secondary);
     max-width: 560px;
-  }
-
-  .listing-intro a {
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 0.18em;
   }
 
   /* btn-outline variant for light backgrounds */
