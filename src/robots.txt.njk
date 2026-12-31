@@ -9,4 +9,11 @@ Disallow: /cart/success/
 Disallow: /404.html
 Disallow: /bpr/brand-style-guide/
 
+# Opt out of AI model training (search and AI search stay allowed; other training crawlers are blocked at Cloudflare)
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
 Sitemap: {{ site.url }}/sitemap.xml
