@@ -218,4 +218,4 @@ Total hands-on time for Jay: about 2 hours across two sittings.
 
 - 0.1: Jay Trainer Band (Jay, 2026-12-31)
 - 0.2: Search bots only; block GPTBot, ClaudeBot, Google-Extended, CCBot (Jay, 2026-12-31)
-- 3.5:
+- 3.5: No data at verification (Search Console property new on 2026-12-31). Sitemap last read Sep 4, 2024 with 67 old-site URLs; resubmitted.
