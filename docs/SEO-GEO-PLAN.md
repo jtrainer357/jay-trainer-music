@@ -219,3 +219,6 @@ Total hands-on time for Jay: about 2 hours across two sittings.
 - 0.1: Jay Trainer Band (Jay, 2026-12-31)
 - 0.2: Search bots only (Jay, 2026-12-31). Done: all 15 Cloudflare "AI Crawler" bots blocked in AI Crawl Control; Google-Extended and Applebot-Extended disallowed in robots.txt (589a062).
 - 3.5: No data at verification (Search Console property new on 2026-12-31). Sitemap last read Sep 4, 2024 with 67 old-site URLs; resubmitted. Bing: site imported from Search Console on jtrainer@gmail.com, sitemap submitted, search data ready in about 48 hours; AI Performance (Copilot citations) 0 over the last 3 months.
+- 4.1: MusicBrainz done 2026-12-31 under editor jtrainer3. New Person "Jay Trainer" (https://musicbrainz.org/artist/9994c962-414f-4442-bb04-98617ed521ca): area and birthplace Pittsburgh, links to the site, Bandcamp, Spotify, Apple Music. Jay Trainer Band (8d30a7f7-dbff-4e25-8ec9-603a6fb9a662) now lists Jay as eponymous member plus Instagram, YouTube, SoundCloud. All 9 edits auto-accepted. Release import skipped: Bandcamp dates are upload dates (The Waking Hours shows 2015, not 2006), so importing would need each original CD added by hand; Spotify and Apple already carry the discography.
+- 4.2: Wikidata waits for a Wikidata account (anonymous edits publish the IP address).
+- 4.3: MusicBrainz URL added to sameAs, live at c678907.
