@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ pageTitle or title }}{% if title != site.title and page.url != "/" %} | {{ site.title }}{% endif %}</title>
 
-{%- set metaDesc = description or excerpt or site.description -%}
+{%- if tags and "music" in tags -%}
+  {%- set release = releases | findBySlug(slug) -%}
+{%- endif -%}
+{%- set metaDesc = description or excerpt or release.description or site.description -%}
 {%- set metaKeywords = keywords or site.keywords -%}
 {%- set resolvedImage -%}
   {%- if ogImage -%}

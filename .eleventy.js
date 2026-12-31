@@ -68,6 +68,12 @@ module.exports = function (eleventyConfig) {
       .replace(/(^-|-$)/g, "");
   });
 
+  // Track lengths are displayed as m:ss, but structured data uses ISO 8601.
+  eleventyConfig.addFilter("trackDuration", (value) => {
+    const [minutes, seconds] = value.split(":").map(Number);
+    return `PT${minutes}M${seconds}S`;
+  });
+
   // Find release by slug
   eleventyConfig.addFilter("findBySlug", (collection, slug) => {
     return collection.find((item) => item.slug === slug);

@@ -22,7 +22,7 @@
 </script>
 {% endif %}
 
-{# ─── HOMEPAGE: WebSite + MusicGroup + MusicPlaylist ─── #}
+{# ─── HOMEPAGE: WebSite + MusicPlaylist ─── #}
 {% if page.url == "/" %}
 <script type="application/ld+json">
 {
@@ -31,40 +31,15 @@
   "name": "{{ site.title }}",
   "url": "{{ site.url }}",
   "description": "{{ site.description }}",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "{{ site.url }}/music/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MusicGroup",
-  "name": "{{ site.title }}",
-  "url": "{{ site.url }}",
-  "description": "{{ site.description }}",
-  "genre": ["Rock", "Blues Rock", "Singer-Songwriter", "Acoustic Rock"],
-  "foundingLocation": {
-    "@type": "Place",
-    "name": "{{ site.location }}",
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": {{ site.geo.latitude }},
-      "longitude": {{ site.geo.longitude }}
-    }
-  },
-  "image": "{{ site.url }}{{ site.image }}",
-  "sameAs": {{ site.sameAs | dump | safe }}
+  "about": { "@id": "{{ site.url }}/#jay-trainer" }
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MusicPlaylist",
-  "name": "Jay Trainer: Full Discography",
-  "description": "The complete catalogue of Jay Trainer: eight releases from 2006 to 2023 by Pittsburgh guitarist and songwriter Jay Trainer, recorded during his twenty years in San Francisco.",
+  "name": "Jay Trainer: Music",
+  "description": "Eight releases from Pittsburgh guitarist and songwriter Jay Trainer, 2006 to 2023.",
   "url": "{{ site.url }}/music/",
   "numTracks": 48,
   "track": [
@@ -74,7 +49,7 @@
     {
       "@type": "MusicRecording",
       "name": "{{ track.title }}",
-      "duration": "{{ track.duration }}",
+      "duration": "{{ track.duration | trackDuration }}",
       "inAlbum": {
         "@type": "MusicAlbum",
         "name": "{{ release.title }}"
@@ -86,17 +61,18 @@
 </script>
 {% endif %}
 
-{# ─── ABOUT PAGE: Person + FAQPage ─── #}
-{% if page.url == "/about/" %}
+{# ─── Artist identity on home and About ─── #}
+{% if page.url == "/" or page.url == "/about/" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "{{ site.url }}/#jay-trainer",
   "name": "{{ site.author }}",
   "url": "{{ site.url }}",
   "description": "Guitarist and songwriter born and raised in Pittsburgh, Pennsylvania. Twenty years of guitar-driven rock and blues-rock in San Francisco; now writing, recording and producing in Pittsburgh.",
   "jobTitle": "Singer-Songwriter",
-  "knowsAbout": ["Folk Music", "Acoustic Rock", "Songwriting", "Music Production"],
+  "knowsAbout": ["Blues Rock", "Acoustic Rock", "Songwriting", "Music Production"],
   "birthPlace": {
     "@type": "Place",
     "name": "{{ site.location }}"
@@ -149,18 +125,11 @@
   {% if modified %}"dateModified": "{{ modified | isoDate }}",{% endif %}
   "author": {
     "@type": "Person",
+    "@id": "{{ site.url }}/#jay-trainer",
     "name": "{{ site.author }}",
     "url": "{{ site.url }}"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "{{ site.title }}",
-    "url": "{{ site.url }}",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ site.url }}{{ site.image }}"
-    }
-  },
+  "publisher": { "@id": "{{ site.url }}/#jay-trainer" },
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "{{ site.url }}{{ page.url }}"
@@ -182,7 +151,6 @@
 
 {# ─── ALBUM PAGES: MusicAlbum + Offers ─── #}
 {% if tags and "music" in tags %}
-{% set release = releases | findBySlug(slug) %}
 {% if release %}
 <script type="application/ld+json">
 {
@@ -195,18 +163,23 @@
   "datePublished": "{{ release.year }}",
   "image": "{{ release.coverArt }}",
   "genre": ["Rock", "Blues Rock", "Singer-Songwriter", "Acoustic Rock"],
-  "byArtist": {
+  "byArtist": {% if release.artist %}{
     "@type": "MusicGroup",
-    "name": "{{ site.title }}",
-    "sameAs": {{ site.sameAs | dump | safe }}
-  },
+    "@id": "{{ site.url }}/#jay-trainer-band",
+    "name": "{{ release.artist }}",
+    "member": { "@type": "Person", "@id": "{{ site.url }}/#jay-trainer", "name": "{{ site.author }}" }
+  }{% else %}{
+    "@type": "Person",
+    "@id": "{{ site.url }}/#jay-trainer",
+    "name": "{{ site.author }}"
+  }{% endif %},
   "numTracks": {{ release.tracks | length }},
   "track": [
     {% for track in release.tracks %}
     {
       "@type": "MusicRecording",
       "name": "{{ track.title }}",
-      "duration": "{{ track.duration }}",
+      "duration": "{{ track.duration | trackDuration }}",
       "position": {{ loop.index }}
     }{% if not loop.last %},{% endif %}
     {% endfor %}
@@ -257,11 +230,13 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "{{ site.url }}/label/#label",
   "name": "Briar Patch Records",
   "url": "{{ site.url }}/label/",
   "description": "Jay Trainer's independent record label, based in Pittsburgh, Pennsylvania.",
   "founder": {
     "@type": "Person",
+    "@id": "{{ site.url }}/#jay-trainer",
     "name": "{{ site.author }}"
   },
   "location": {
@@ -272,8 +247,7 @@
       "latitude": {{ site.geo.latitude }},
       "longitude": {{ site.geo.longitude }}
     }
-  },
-  "sameAs": {{ site.sameAs | dump | safe }}
+  }
 }
 </script>
 {% endif %}
@@ -288,14 +262,14 @@
   "url": "{{ site.url }}/press/",
   "description": "Electronic press kit for Jay Trainer and Briar Patch Records, including bio, key facts, music links, press angles, and contact paths.",
   "about": {
-    "@type": "MusicGroup",
-    "name": "{{ site.title }}",
-    "genre": ["Rock", "Blues Rock", "Singer-Songwriter", "Acoustic Rock"],
-    "url": "{{ site.url }}/",
-    "sameAs": {{ site.sameAs | dump | safe }}
+    "@type": "Person",
+    "@id": "{{ site.url }}/#jay-trainer",
+    "name": "{{ site.author }}",
+    "url": "{{ site.url }}/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "{{ site.url }}/label/#label",
     "name": "Briar Patch Records",
     "url": "{{ site.url }}/label/"
   }
@@ -314,6 +288,7 @@
   "description": "Contact paths for press, playlist, licensing, booking, and collaboration inquiries.",
   "about": {
     "@type": "Organization",
+    "@id": "{{ site.url }}/label/#label",
     "name": "Briar Patch Records",
     "url": "{{ site.url }}/label/"
   }

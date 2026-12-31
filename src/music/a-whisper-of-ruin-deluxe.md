@@ -13,6 +13,8 @@ The second track is our live version of Jimi Hendrix's Voodoo Child (Slight Retu
 
 I moved home to Pittsburgh not long after this came out. New songs are being written and recorded here, so join the mailing list to hear them.
 
+[Read the story behind A Whisper Of Ruin](/blog/a-whisper-of-ruin-the-full-story/).
+
 ## Credits
 
 All songs written by Jay Trainer except *Voodoo Child (Slight Return)* (Jimi Hendrix). Recorded in San Francisco, California. Produced by Jay Trainer, performed by the Jay Trainer Band.

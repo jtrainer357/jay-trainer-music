@@ -8,8 +8,9 @@
 - **Genre:** Rock, Blues-Rock, Singer-Songwriter
 - **Location:** Pittsburgh, Pennsylvania, USA (born and raised; lives, writes, records and produces there)
 - **Label:** Briar Patch Records (Jay Trainer's own Pittsburgh label)
+- **Band:** Jay Trainer Band (Jay's San Francisco band; credited on A Whisper Of Ruin and Last Days Of Summer)
 - **First release:** 2006
-- **Total releases:** 8 (5 albums, 3 singles)
+- **Releases on this site:** 8 (5 albums, 3 singles)
 - **Total tracks:** 48
 - **Flagship album:** A Whisper Of Ruin (Deluxe Edition) (2019, 15 tracks)
 - **Press/EPK:** https://jaytrainermusic.com/press/
@@ -54,7 +55,7 @@ Briar Patch Records is Jay Trainer's own Pittsburgh label and the home of his ca
 ## Website Pages
 
 - Homepage: https://jaytrainermusic.com/
-- Music (full catalogue): https://jaytrainermusic.com/music/
+- Music (catalogue): https://jaytrainermusic.com/music/
 - About (bio, timeline, FAQ): https://jaytrainermusic.com/about/
 - Journal (blog): https://jaytrainermusic.com/blog/
 - Merch: https://jaytrainermusic.com/merch/
