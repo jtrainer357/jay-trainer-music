@@ -409,9 +409,10 @@
 }
 
 .album-notes-inner h2 {
-  font-family: var(--font-heading);
-  font-size: var(--font-size-heading-md);
-  font-weight: var(--weight-semibold);
+  font-family: var(--subhead-font);
+  font-size: var(--subhead-size);
+  font-weight: var(--subhead-weight);
+  line-height: var(--subhead-line);
   color: var(--text-heading);
   margin-bottom: var(--space-xl);
   margin-top: var(--space-8xl);
@@ -433,7 +434,7 @@
 .album-notes-inner p {
   font-kerning: normal;
   letter-spacing: normal;
-  line-height: normal;
+  line-height: var(--line-copy);
 }
 
 /* More music section */
@@ -446,6 +447,7 @@
 
 /* ─── RESPONSIVE ─── */
 @media (max-width: 900px) {
+  .album-track-btn { min-width: var(--tap-target); min-height: var(--tap-target); }
   .album-hero { grid-template-columns: 1fr; margin: var(--space-12xl) var(--space-5xl) var(--space-5xl); }
   .album-hero-info { padding: var(--space-7xl) var(--space-5xl); }
   .audio-player {

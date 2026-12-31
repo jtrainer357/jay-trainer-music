@@ -129,11 +129,11 @@
   --font-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --font-heading: 'Fraunces', serif;
   --font-accent: 'Jeff Dungan', cursive;
-  --font-size-3xs: 0.6rem;
-  --font-size-2xs: 0.65rem;
-  --font-size-2xs-plus: 0.68rem;
-  --font-size-xs: 0.7rem;
-  --font-size-xs-plus: 0.72rem;
+  --font-size-3xs: 0.75rem;
+  --font-size-2xs: 0.75rem;
+  --font-size-2xs-plus: 0.75rem;
+  --font-size-xs: 0.75rem;
+  --font-size-xs-plus: 0.75rem;
   --font-size-sm: 0.75rem;
   --font-size-ui: 0.78rem;
   --font-size-ui-md: 0.8rem;
@@ -143,8 +143,8 @@
   --font-size-base-compact: 0.87rem;
   --font-size-base-tight: 0.9rem;
   --font-size-body-sm: 0.92rem;
-  --font-size-body: 0.95rem;
-  --font-size-body-lg: 0.97rem;
+  --font-size-body: 1rem;
+  --font-size-body-lg: 1.0625rem;
   --font-size-base: 1rem;
   --font-size-title-sm: 1.05rem;
   --font-size-title-md: 1.1rem;
@@ -183,7 +183,7 @@
   --line-copy-tight: 1.7;
   --line-copy: 1.8;
   --line-copy-loose: 1.85;
-  --line-prose: 1.9;
+  --line-prose: 1.8;
   --tracking-logo: 0.02em;
   --tracking-accent: 0.05em;
   --tracking-tight-caps: normal;
@@ -544,6 +544,17 @@
   --filter-label-photo: grayscale(1) contrast(1.05);
   --filter-desat-dim: saturate(0.7) brightness(0.9);
   --filter-desat-dim-light: saturate(0.7) brightness(0.95);
+
+  /* ═══ SUBHEADS (every in-page section heading) ═══ */
+  --subhead-font: var(--font-heading);
+  --subhead-size: var(--font-size-heading-sm);
+  --subhead-weight: var(--weight-regular);
+  --subhead-line: var(--line-heading);
+  --subhead-color: var(--text-heading);
+
+  /* ═══ TAP TARGETS ═══ */
+  --tap-target: 44px;
+  --tap-target-compact: 24px;
 
   /* ═══ COMPONENT TOKENS ═══ */
   --button-padding: var(--space-button-y) var(--space-button-x);

@@ -321,7 +321,15 @@
     border-radius: var(--radius-full);
     background: var(--cream);
     opacity: var(--opacity-45);
+    position: relative;
     transition: width var(--duration-quick), opacity var(--duration-quick), background var(--duration-quick);
+  }
+
+  /* Invisible hit area so the small dot is easy to tap */
+  .hvc-dot::after {
+    content: '';
+    position: absolute;
+    inset: calc((var(--tap-target-compact) - var(--hero-dot)) / -2);
   }
 
   .hvc-dot:hover,
@@ -1681,9 +1689,10 @@
   }
 
   .post-body h2 {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-heading-sm);
-    font-weight: var(--weight-regular);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin: var(--space-8xl) var(--space-0) var(--space-2xl);
   }
@@ -1743,6 +1752,7 @@
     height: var(--avatar-size);
     border-radius: var(--radius-circle);
     object-fit: cover;
+    object-position: top;
     filter: var(--filter-desat-heavy);
     flex-shrink: 0;
   }
@@ -1959,8 +1969,10 @@
   }
 
   .about-timeline h3 {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin-bottom: var(--space-7xl);
   }
@@ -1996,8 +2008,10 @@
   }
 
   .about-influences h3 {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin-bottom: var(--space-5xl);
   }
@@ -2281,8 +2295,10 @@
   }
 
   .faq-section h3 {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin-bottom: var(--space-5xl);
   }
@@ -2353,8 +2369,10 @@
 
   .press-kit h2,
   .contact-page h2 {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--text-heading);
     margin-bottom: var(--space-2xl);
   }
@@ -2641,7 +2659,7 @@
   .listing-intro {
     font-kerning: normal;
     letter-spacing: normal;
-    line-height: normal;
+    line-height: var(--line-copy);
   }
 
   @media (max-width: 900px) {
@@ -2782,6 +2800,7 @@
   .osf-form .newsletter-status:empty { display: none; }
 
   .osf-fine {
+    line-height: var(--line-readable);
     font-size: var(--font-size-body-sm);
     color: var(--coffee-dark);
   }
@@ -2798,9 +2817,10 @@
   .osf-done:focus { outline: none; }
 
   .osf-done-title {
-    font-family: var(--font-heading);
-    font-weight: var(--weight-regular);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin-bottom: var(--space-md);
   }
@@ -2840,14 +2860,15 @@
   }
 
   .osf-press-title {
-    font-family: var(--font-heading);
-    font-weight: var(--weight-regular);
-    font-size: var(--font-size-heading-sm);
+    font-family: var(--subhead-font);
+    font-size: var(--subhead-size);
+    font-weight: var(--subhead-weight);
+    line-height: var(--subhead-line);
     color: var(--bark);
     margin-bottom: var(--space-md);
   }
 
-  .osf-press p { max-width: var(--container-md); color: var(--coffee-dark); margin-bottom: var(--space-5xl); }
+  .osf-press p { max-width: var(--container-md); color: var(--coffee-dark); margin-bottom: var(--space-5xl); line-height: var(--line-copy); }
 
   .osf-press-links { display: flex; gap: var(--space-2xl); flex-wrap: wrap; }
 
@@ -3068,6 +3089,7 @@
   .bpr-meta { display: block; font-size: var(--font-size-base-sm); color: var(--coffee-dark); }
   .bpr-record-next .osf-cover-title { font-size: var(--font-size-title-xl); }
   .bpr-thanks {
+    line-height: var(--line-copy);
     max-width: var(--container-wide);
     margin: var(--space-12xl) auto 0;
     font-size: var(--font-size-body);
@@ -3098,6 +3120,7 @@
     color: var(--label-cite);
   }
   .bpr-bills {
+    line-height: var(--line-copy);
     grid-column: 1 / -1;
     margin: 0;
     padding-top: var(--space-9xl);

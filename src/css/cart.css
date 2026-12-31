@@ -277,7 +277,7 @@
 .success-text {
   font-kerning: normal;
   letter-spacing: normal;
-  line-height: normal;
+  line-height: var(--line-copy);
 }
 
 /* ─── RESPONSIVE ─── */
