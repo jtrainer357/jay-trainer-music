@@ -218,4 +218,4 @@ Total hands-on time for Jay: about 2 hours across two sittings.
 
 - 0.1: Jay Trainer Band (Jay, 2026-12-31)
 - 0.2: Search bots only (Jay, 2026-12-31). Done: all 15 Cloudflare "AI Crawler" bots blocked in AI Crawl Control; Google-Extended and Applebot-Extended disallowed in robots.txt (589a062).
-- 3.5: No data at verification (Search Console property new on 2026-12-31). Sitemap last read Sep 4, 2024 with 67 old-site URLs; resubmitted.
+- 3.5: No data at verification (Search Console property new on 2026-12-31). Sitemap last read Sep 4, 2024 with 67 old-site URLs; resubmitted. Bing: site imported from Search Console on jtrainer@gmail.com, sitemap submitted, search data ready in about 48 hours; AI Performance (Copilot citations) 0 over the last 3 months.
