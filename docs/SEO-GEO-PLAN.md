@@ -217,5 +217,5 @@ Total hands-on time for Jay: about 2 hours across two sittings.
 ## Decisions log
 
 - 0.1: Jay Trainer Band (Jay, 2026-12-31)
-- 0.2: Search bots only; block GPTBot, ClaudeBot, Google-Extended, CCBot (Jay, 2026-12-31)
+- 0.2: Search bots only (Jay, 2026-12-31). Done: all 15 Cloudflare "AI Crawler" bots blocked in AI Crawl Control; Google-Extended and Applebot-Extended disallowed in robots.txt (589a062).
 - 3.5: No data at verification (Search Console property new on 2026-12-31). Sitemap last read Sep 4, 2024 with 67 old-site URLs; resubmitted.
