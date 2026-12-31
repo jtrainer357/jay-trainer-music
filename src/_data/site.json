@@ -22,11 +22,11 @@
       "default": "/assets/images/hero-bg.jpg"
     },
     "about": {
-      "homePrimary": "/assets/images/about/studio-2012-back.jpg",
-      "homeSecondary": "/assets/images/about/studio-2012-hands.jpg",
-      "pagePrimary": "/assets/images/about/studio-2012-portrait.jpg",
-      "pageSecondary": "/assets/images/about/studio-2012-hands.jpg",
-      "author": "/assets/images/about/studio-2012-portrait.jpg"
+      "homePrimary": "/assets/images/figure-misty-field.jpg",
+      "homeSecondary": "/assets/images/jay-recording.jpg",
+      "pagePrimary": "/assets/images/about.jpg",
+      "pageSecondary": "/assets/images/jay-recording.jpg",
+      "author": "/assets/images/about.jpg"
     },
     "icons": {
       "faviconSvg": "/assets/images/favicon.svg",
