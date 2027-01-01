@@ -256,7 +256,11 @@
         // Drawer line controls
         const qtyBtn = e.target.closest('[data-qty-index]');
         if (qtyBtn) {
-          this.updateQuantity(parseInt(qtyBtn.dataset.qtyIndex, 10), parseInt(qtyBtn.dataset.delta, 10));
+          const { qtyIndex, delta } = qtyBtn.dataset;
+          this.updateQuantity(parseInt(qtyIndex, 10), parseInt(delta, 10));
+          // The list re-renders; keep keyboard focus on the same stepper (or the close button if the line is gone).
+          (document.querySelector(`[data-qty-index="${qtyIndex}"][data-delta="${delta}"]:not([disabled])`)
+            || document.getElementById('cartDrawerClose'))?.focus();
           return;
         }
         const removeBtn = e.target.closest('[data-remove-index]');
