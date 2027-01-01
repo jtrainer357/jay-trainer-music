@@ -28,7 +28,8 @@ export async function onRequestGet({ request, env }) {
     mp3: await signLink({ secret: env.DOWNLOAD_SIGNING_KEY, slug: r.slug, format: 'mp3', sessionId }),
     wav: await signLink({ secret: env.DOWNLOAD_SIGNING_KEY, slug: r.slug, format: 'wav', sessionId }),
   })));
-  return json({ status: 'paid', email: session.customer_details?.email || '', releases });
+  const preferred = /:wav(,|$)/.test(session.metadata?.formats || '') ? 'wav' : 'mp3';
+  return json({ status: 'paid', preferred, releases });
 }
 
 export function onRequest() {

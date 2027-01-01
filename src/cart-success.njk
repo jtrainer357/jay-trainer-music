@@ -10,7 +10,12 @@ permalink: /cart/success/
   <p class="success-text" id="successText">Your order has been received. For physical items, expect a shipping confirmation within a few days.</p>
   <div class="success-downloads" id="successDownloads" hidden>
     <h2 class="success-downloads-title">Your downloads</h2>
-    <p class="success-text">Every release comes as a zip, in MP3 and in full quality WAV. Bookmark this page to download again any time.</p>
+    <p class="success-text">Every release comes as a zip. Pick MP3 or full quality WAV, and bookmark this page to download again any time.</p>
+    <div class="format-switch" id="successFormat">
+      <button class="format-switch-label is-active" data-format="mp3" type="button">MP3</button>
+      <button class="format-switch-track" type="button" role="switch" aria-checked="false" aria-label="Full quality WAV"><span class="format-switch-thumb"></span></button>
+      <button class="format-switch-label" data-format="wav" type="button">WAV</button>
+    </div>
     <ul class="success-download-list" id="successDownloadList"></ul>
   </div>
   <div class="success-actions">

@@ -360,11 +360,24 @@
       list.innerHTML = data.releases.map(r => `
         <li class="success-download">
           <span class="success-download-title">${esc(r.title)}</span>
-          <span class="success-download-links">
-            <a class="btn-primary" href="${esc(r.mp3)}" download>MP3</a>
-            <a class="btn-secondary" href="${esc(r.wav)}" download>WAV</a>
-          </span>
+          <a class="btn-primary" data-title="${esc(r.title)}" data-mp3="${esc(r.mp3)}" data-wav="${esc(r.wav)}" download>Download</a>
         </li>`).join('');
+      // One MP3/WAV toggle for the whole list, starting on the format picked at checkout.
+      const track = box.querySelector('.format-switch-track');
+      const setFormat = format => {
+        track.setAttribute('aria-checked', String(format === 'wav'));
+        box.querySelectorAll('.format-switch-label').forEach(b => b.classList.toggle('is-active', b.dataset.format === format));
+        list.querySelectorAll('a[data-mp3]').forEach(a => {
+          a.href = a.dataset[format];
+          a.setAttribute('aria-label', `Download ${a.dataset.title} (${format.toUpperCase()})`);
+        });
+      };
+      box.querySelector('#successFormat').addEventListener('click', e => {
+        const label = e.target.closest('.format-switch-label');
+        if (label) setFormat(label.dataset.format);
+        else if (e.target.closest('.format-switch-track')) setFormat(track.getAttribute('aria-checked') === 'true' ? 'mp3' : 'wav');
+      });
+      setFormat(data.preferred === 'wav' ? 'wav' : 'mp3');
       box.hidden = false;
     } catch {
       text.textContent = 'Your order went through, but your downloads did not load. Refresh this page, or reach out on the contact page and Jay will sort it out.';

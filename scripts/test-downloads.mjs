@@ -35,6 +35,7 @@ assert.equal((await (await list('cs_test_a1')).json()).status, 'pending');
 session = { payment_status: 'paid', metadata: { formats: `${LIFELINE}:wav` } };
 const data = await (await list('cs_test_a1')).json();
 assert.equal(data.releases.length, 1);
+assert.equal(data.preferred, 'wav'); // the toggle starts on the format picked at checkout
 const { mp3, wav } = data.releases[0];
 assert.match(wav, /f=wav/);
 
