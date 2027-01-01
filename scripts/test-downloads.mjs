@@ -36,6 +36,8 @@ session = { payment_status: 'paid', metadata: { formats: `${LIFELINE}:wav` } };
 const data = await (await list('cs_test_a1')).json();
 assert.equal(data.releases.length, 1);
 assert.equal(data.preferred, 'wav'); // the toggle starts on the format picked at checkout
+assert.deepEqual([data.releases[0].tracks, data.ships], [1, false]);
+assert.ok(data.releases[0].size.wav > data.releases[0].size.mp3);
 const { mp3, wav } = data.releases[0];
 assert.match(wav, /f=wav/);
 

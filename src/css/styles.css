@@ -1473,13 +1473,6 @@
     opacity: var(--opacity-40);
   }
 
-  .footer-motif {
-    font-family: var(--font-accent);
-    font-size: var(--font-size-title-md);
-    color: var(--warm-tan);
-    opacity: var(--opacity-50);
-  }
-
   /* ─── SCROLL REVEAL ─── */
   .reveal {
     opacity: 0;

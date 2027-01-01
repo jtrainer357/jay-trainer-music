@@ -18,6 +18,13 @@ export const releasesForOrder = (formatsMeta = '') => {
     .map(slug => releases.find(r => r.slug === slug));
 };
 
+// Track count and zip sizes (MB) for the download page.
+export const fileStats = slug => {
+  const { formats } = manifest[slug];
+  const mb = files => Math.round(files.reduce((n, f) => n + f.size, 0) / 1e6);
+  return { tracks: formats.mp3.filter(f => !f.name.startsWith('cover')).length, size: { mp3: mb(formats.mp3), wav: mb(formats.wav) } };
+};
+
 const enc = new TextEncoder();
 const hmac = async (secret, message) => {
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);

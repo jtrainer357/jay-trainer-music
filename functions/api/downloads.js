@@ -1,5 +1,5 @@
 // GET /api/downloads?session_id=cs_... -> signed MP3 and WAV links for every release a paid order unlocked.
-import { releasesForOrder, signLink } from '../_lib/downloads.js';
+import { releasesForOrder, signLink, fileStats } from '../_lib/downloads.js';
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -24,12 +24,16 @@ export async function onRequestGet({ request, env }) {
   const releases = await Promise.all(releasesForOrder(session.metadata?.formats).map(async r => ({
     slug: r.slug,
     title: r.title,
+    artist: r.artist || 'Jay Trainer',
+    year: r.year,
     cover: r.coverArt,
+    ...fileStats(r.slug),
     mp3: await signLink({ secret: env.DOWNLOAD_SIGNING_KEY, slug: r.slug, format: 'mp3', sessionId }),
     wav: await signLink({ secret: env.DOWNLOAD_SIGNING_KEY, slug: r.slug, format: 'wav', sessionId }),
   })));
   const preferred = /:wav(,|$)/.test(session.metadata?.formats || '') ? 'wav' : 'mp3';
-  return json({ status: 'paid', preferred, releases });
+  const ships = Boolean(session.collected_information?.shipping_details || session.shipping_details);
+  return json({ status: 'paid', preferred, ships, releases });
 }
 
 export function onRequest() {

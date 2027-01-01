@@ -344,43 +344,52 @@
 
   // Thank-you page: the server checks the order with Stripe and returns fresh signed download links.
   async function loadDownloads(sessionId) {
-    const box = document.getElementById('successDownloads');
-    const list = document.getElementById('successDownloadList');
-    const text = document.getElementById('successText');
-    if (!sessionId || !box || !list) return;
+    const band = document.getElementById('dlBand');
+    if (!sessionId || !band) return;
+    const $ = id => document.getElementById(id);
+    const lede = $('dlLede');
+    const fmtSize = mb => (mb >= 1000 ? `${(mb / 1000).toFixed(1)} GB` : `${mb} MB`);
     try {
       const res = await fetch(`/api/downloads?session_id=${encodeURIComponent(sessionId)}`);
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'failed');
       if (data.status === 'pending') {
-        text.textContent = 'Your payment is still processing. Refresh this page in a minute and your downloads will be here.';
+        lede.textContent = 'Your payment is still processing. Refresh this page in a minute and your downloads will be here.';
         return;
       }
       if (!data.releases.length) return;
+      const list = $('successDownloadList');
       list.innerHTML = data.releases.map(r => `
-        <li class="success-download">
-          <span class="success-download-title">${esc(r.title)}</span>
-          <a class="btn-primary" data-title="${esc(r.title)}" data-mp3="${esc(r.mp3)}" data-wav="${esc(r.wav)}" download>Download</a>
+        <li class="dl-row">
+          <img src="${esc(r.cover)}" alt="" width="88" height="88" loading="lazy">
+          <div><h3>${esc(r.title)}</h3><p>${esc(r.artist)} &middot; ${esc(r.year)} &middot; ${r.tracks} track${r.tracks === 1 ? '' : 's'}</p></div>
+          <span class="dl-size" data-mp3="${fmtSize(r.size.mp3)}" data-wav="${fmtSize(r.size.wav)}"></span>
+          <a class="dl-button" data-title="${esc(r.title)}" data-mp3="${esc(r.mp3)}" data-wav="${esc(r.wav)}" download>Download</a>
         </li>`).join('');
-      // One MP3/WAV toggle for the whole list, starting on the format picked at checkout.
-      const track = box.querySelector('.format-switch-track');
+      // One MP3/WAV switch for the whole list, starting on the format picked at checkout.
+      const track = band.querySelector('.format-switch-track');
       const setFormat = format => {
         track.setAttribute('aria-checked', String(format === 'wav'));
-        box.querySelectorAll('.format-switch-label').forEach(b => b.classList.toggle('is-active', b.dataset.format === format));
-        list.querySelectorAll('a[data-mp3]').forEach(a => {
+        band.querySelectorAll('.format-switch-label').forEach(b => b.classList.toggle('is-active', b.dataset.format === format));
+        list.querySelectorAll('.dl-size').forEach(el => { el.textContent = el.dataset[format]; });
+        list.querySelectorAll('.dl-button').forEach(a => {
           a.href = a.dataset[format];
           a.setAttribute('aria-label', `Download ${a.dataset.title} (${format.toUpperCase()})`);
         });
       };
-      box.querySelector('#successFormat').addEventListener('click', e => {
+      $('successFormat').addEventListener('click', e => {
         const label = e.target.closest('.format-switch-label');
         if (label) setFormat(label.dataset.format);
         else if (e.target.closest('.format-switch-track')) setFormat(track.getAttribute('aria-checked') === 'true' ? 'mp3' : 'wav');
       });
       setFormat(data.preferred === 'wav' ? 'wav' : 'mp3');
-      box.hidden = false;
+      $('dlTitle').innerHTML = 'Your music<br>is ready.';
+      lede.textContent = 'Thank you for supporting independent music from Pittsburgh. Pick a format and grab your records.';
+      $('dlShipNote').hidden = !data.ships;
+      ['successFormat', 'dlNotes', 'successDownloads'].forEach(id => { $(id).hidden = false; });
+      band.classList.add('has-downloads');
     } catch {
-      text.textContent = 'Your order went through, but your downloads did not load. Refresh this page, or reach out on the contact page and Jay will sort it out.';
+      lede.textContent = 'Your order went through, but your downloads did not load. Refresh this page, or reach out on the contact page and Jay will sort it out.';
     }
   }
 

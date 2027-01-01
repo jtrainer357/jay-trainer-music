@@ -411,6 +411,15 @@
   --container-article: 1000px;
   --container-press: 1040px;
   --container-wide: 1100px;
+  /* Download page (After Hours) */
+  --downloads-max: 1180px;
+  --downloads-side: 22rem;
+  --downloads-cover: 5.5rem;
+  --downloads-cover-sm: 4.5rem;
+  --downloads-head-pad: 9.5rem;
+  --font-size-downloads-title: clamp(2.6rem, 4.6vw, 3.8rem);
+  --shadow-cover-dark: 0 10px 24px var(--black-a45);
+  --downloads-glow: radial-gradient(120% 80% at 85% 0%, var(--coffee-a20), transparent 60%);
 
   /* ═══ LAYOUT & COMPONENT SIZES ═══ */
   --nav-height: 61px;

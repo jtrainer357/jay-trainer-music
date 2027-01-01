@@ -4,22 +4,31 @@ title: Thank You
 permalink: /cart/success/
 ---
 
-<div class="success-page">
-  <div class="success-icon">&#10003;</div>
-  <h1 class="success-title">Thank You</h1>
-  <p class="success-text" id="successText">Your order has been received. For physical items, expect a shipping confirmation within a few days.</p>
-  <div class="success-downloads" id="successDownloads" hidden>
-    <h2 class="success-downloads-title">Your downloads</h2>
-    <p class="success-text">Every release comes as a zip. Pick MP3 or full quality WAV, and bookmark this page to download again any time.</p>
-    <div class="format-switch" id="successFormat">
-      <button class="format-switch-label is-active" data-format="mp3" type="button">MP3</button>
-      <button class="format-switch-track" type="button" role="switch" aria-checked="false" aria-label="Full quality WAV"><span class="format-switch-thumb"></span></button>
-      <button class="format-switch-label" data-format="wav" type="button">WAV</button>
+<section class="dl-band" id="dlBand">
+  <div class="dl-inner">
+    <div class="dl-side">
+      <p class="dl-eyebrow">Order complete</p>
+      <h1 class="dl-title" id="dlTitle">Thank you.</h1>
+      <p class="dl-lede" id="dlLede">Your order is in. Physical items ship within a few days, and Stripe emails your receipt.</p>
+      <div class="format-switch" id="successFormat" hidden>
+        <button class="format-switch-label is-active" data-format="mp3" type="button">MP3</button>
+        <button class="format-switch-track" type="button" role="switch" aria-checked="false" aria-label="Full quality WAV"><span class="format-switch-thumb"></span></button>
+        <button class="format-switch-label" data-format="wav" type="button">WAV</button>
+      </div>
+      <ul class="dl-notes" id="dlNotes" hidden>
+        <li><span>01</span>Each release is one zip, with cover art inside.</li>
+        <li><span>02</span>Bookmark this page. Links refresh every visit.</li>
+        <li id="dlShipNote" hidden><span>03</span>Physical items ship within a few days.</li>
+      </ul>
+      <div class="dl-actions" id="dlActions">
+        <a href="/music/" class="btn-primary">Back to Music</a>
+        <a href="/" class="dl-link">Home</a>
+      </div>
     </div>
-    <ul class="success-download-list" id="successDownloadList"></ul>
+    <div class="dl-main" id="successDownloads" hidden>
+      <div class="dl-listhead"><span>Release</span><span>Size</span></div>
+      <ul class="dl-list" id="successDownloadList"></ul>
+      <p class="dl-help">Trouble downloading? <a href="/contact/">Get in touch</a>.</p>
+    </div>
   </div>
-  <div class="success-actions">
-    <a href="/music/" class="btn-primary">Back to Music</a>
-    <a href="/" class="btn-secondary">Home</a>
-  </div>
-</div>
+</section>
