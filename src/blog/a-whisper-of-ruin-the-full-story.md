@@ -28,7 +28,7 @@ I produced it, and the Jay Trainer Band played it. That's the name the band's we
 
 The way I liked to work then was to cut things mostly live in the studio and keep the first take when we could get it.
 
-I've written about [the deluxe sessions](/blog/recording-by-firelight/) separately, so I'll stick to the record as a whole here.
+I've written about [the deluxe sessions](/blog/the-making-of-the-deluxe-edition/) separately, so I'll stick to the record as a whole here.
 
 ## The Southern Winds
 
@@ -72,7 +72,7 @@ If you're listening on Apple or Spotify, you may see an older running order. The
 
 *Her Mind* closes the album. It was a San Francisco studio session.
 
-I've written up [how the deluxe sessions unfolded](/blog/recording-by-firelight/) if you want more on those last few.
+I've written up [how the deluxe sessions unfolded](/blog/the-making-of-the-deluxe-edition/) if you want more on those last few.
 
 ## What I think of it now
 

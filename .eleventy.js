@@ -18,6 +18,7 @@ module.exports = function (eleventyConfig) {
   }
   eleventyConfig.addPassthroughCopy("src/llms.txt");
   eleventyConfig.addPassthroughCopy("src/_headers");
+  eleventyConfig.addPassthroughCopy("src/_redirects");
   eleventyConfig.addPassthroughCopy({
     "src/bpr/brand-style-guide/assets": "bpr/brand-style-guide/assets",
     "src/bpr/brand-style-guide/fonts": "bpr/brand-style-guide/fonts",

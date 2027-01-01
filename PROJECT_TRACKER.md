@@ -110,7 +110,7 @@ jay-trainer-music/
 │   │   ├── on-writing-songs-in-the-dark-hours.md       (2026-02-15)
 │   │   ├── a-whisper-of-ruin-the-full-story.md         (2026-02-10) NEW
 │   │   ├── why-every-song-i-write-is-about-pittsburgh.md (2026-01-25) NEW
-│   │   ├── recording-by-firelight.md                   (2026-01-10)
+│   │   ├── the-making-of-the-deluxe-edition.md         (2026-01-10)
 │   │   └── roots-on-place-memory-and-pittsburgh.md     (2025-12-05)
 │   │
 │   ├── music/                # Album/single pages (Markdown)
@@ -220,7 +220,7 @@ jay-trainer-music/
 | On Writing Songs in the Dark Hours | 2026-02-15 | `on-writing-songs-in-the-dark-hours` |
 | A Whisper Of Ruin: The Full Story Behind the Album | 2026-02-10 | `a-whisper-of-ruin-the-full-story` |
 | Why Every Song I Write Is About Pittsburgh | 2026-01-25 | `why-every-song-i-write-is-about-pittsburgh` |
-| Recording by Firelight: The Making of the Deluxe Edition | 2026-01-10 | `recording-by-firelight` |
+| The Making of the Deluxe Edition | 2026-01-10 | `the-making-of-the-deluxe-edition` (301 from `recording-by-firelight`) |
 | Roots — On Place, Memory, and Why Pittsburgh Matters | 2025-12-05 | `roots-on-place-memory-and-pittsburgh` |
 
 ---
