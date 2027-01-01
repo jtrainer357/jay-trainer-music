@@ -34,7 +34,7 @@
   --white: #ffffff;
   --cream: #f5f0e8;
   --parchment: #ede5d5;
-  --coffee-dark: #444444;
+  --dark-grey: #444444;
   --bark: #2b2b2b; /* mirrored in src/_data/site.json themeColor (meta theme-color cannot read CSS) */
   --moss: #4a5e3a;
   --muted-red: #7a3d35;
@@ -112,10 +112,10 @@
   /* ═══ SEMANTIC — TEXT ═══ */
   --text-body: var(--charcoal);
   --text-heading: var(--bark);
-  --text-secondary: var(--coffee-dark);
+  --text-secondary: var(--dark-grey);
   --text-muted: var(--slate-blue-deep);
   --text-accent: var(--slate-blue);
-  --color-title-accent: var(--coffee-dark); /* accent words and labels in titles, light backgrounds */
+  --color-title-accent: var(--dark-grey); /* accent words and labels in titles, light backgrounds */
   --color-title-accent-on-dark: var(--cream); /* the same, on dark backgrounds */
   --text-light: var(--cream);
   --text-on-dark: var(--fog);
