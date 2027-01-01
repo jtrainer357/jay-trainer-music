@@ -39,6 +39,12 @@ assert.equal(params.get('cancel_url'), 'https://jaytrainermusic.com/music/?cart=
 assert.equal(params.get('line_items[0][quantity]'), '1');
 assert.equal((await checkout({ env: { STRIPE_SECRET_KEY: 'sk_test' }, request: post({ items: [] }) })).status, 400);
 
+// The discography is a download: one per order, whatever the cart says, and no shipping.
+await checkout({ env: { STRIPE_SECRET_KEY: 'sk_test' }, request: post({ items: [{ priceId: 'price_1TbO6VEOkdyXiRRFQIt1Naie', quantity: 4, type: 'digital' }] }) });
+params = new URLSearchParams(calls.at(-1).init.body);
+assert.equal(params.get('line_items[0][quantity]'), '1');
+assert.equal(params.get('shipping_address_collection[allowed_countries][0]'), null);
+
 // Webhook: valid signature passes and the email carries the address from collected_information.
 const secret = 'whsec_test';
 const sign = async (body, t) => {

@@ -70,7 +70,7 @@
       ));
       if (existing) {
         // A download is one per order; merch can stack.
-        existing.quantity = item.type === 'music' ? 1 : Math.min(existing.quantity + 1, MAX_QTY);
+        existing.quantity = item.type !== 'physical' ? 1 : Math.min(existing.quantity + 1, MAX_QTY);
         existing.name = item.name;
         existing.displayPrice = item.displayPrice;
         existing.image = item.image;
@@ -153,8 +153,8 @@
       itemsEl.innerHTML = this.items.map((item, idx) => {
         const options = this.formatOptions(item.options);
         const format = item.type === 'music' && item.format ? ` <span class="cart-item-format">${esc(item.format.toUpperCase())}</span>` : '';
-        // Digital music is one download per order, so it gets no quantity stepper.
-        const qty = item.type === 'music'
+        // Downloads (albums and the discography) are one per order, so they get no quantity stepper.
+        const qty = item.type !== 'physical'
           ? ''
           : `<div class="cart-item-qty">
               <button class="cart-qty-btn" type="button" data-qty-index="${idx}" data-delta="-1" aria-label="One fewer ${esc(item.name)}">&minus;</button>

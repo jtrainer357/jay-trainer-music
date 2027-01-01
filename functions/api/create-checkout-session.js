@@ -53,9 +53,9 @@ const appendParam = (params, key, value) => {
 
 const MAX_QTY = 10; // matches MAX_QTY in src/js/cart.js
 
-// Whole number from 1 to MAX_QTY; a download is always 1.
+// Whole number from 1 to MAX_QTY; a download (album or discography) is always 1.
 const cleanQuantity = (item) => {
-  if (item.type === "music") return 1;
+  if (item.type === "music" || PRODUCT_CATALOG[item.priceId]?.type === "digital") return 1;
   const n = Math.floor(Number(item.quantity));
   return Number.isFinite(n) ? Math.min(Math.max(n, 1), MAX_QTY) : 1;
 };
