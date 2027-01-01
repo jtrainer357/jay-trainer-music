@@ -43,7 +43,7 @@
     "bandcampUrl": "https://jaytrainer.bandcamp.com/track/lifeline",
     "description": "Pittsburgh guitarist and songwriter Jay Trainer's cover of Lifeline by Citizen Cope, released in 2023.",
     "subtitle": "Citizen Cope cover",
-    "price": "$1+",
+    "price": "$1",
     "stripePrice": "price_1TbO6SEOkdyXiRRFsyady6W5",
     "tracks": [
       { "title": "Lifeline", "duration": "3:48", "audioFile": "", "previewFile": "/assets/audio/previews/lifeline/01-lifeline.mp3" }
@@ -80,7 +80,7 @@
     "bandcampUrl": "https://jaytrainer.bandcamp.com/track/the-southern-winds-east-coast-mix",
     "description": "A reworked 2023 mix of The Southern Winds, the opening song on A Whisper Of Ruin (Deluxe Edition).",
     "subtitle": "East Coast Mix",
-    "price": "$1+",
+    "price": "$1",
     "stripePrice": "price_1TbO6TEOkdyXiRRFiPb2qm8V",
     "tracks": [
       { "title": "The Southern Winds (East Coast Mix)", "duration": "3:30", "audioFile": "", "previewFile": "/assets/audio/previews/the-southern-winds/01-the-southern-winds-east-coast-mix.mp3" }

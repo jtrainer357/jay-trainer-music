@@ -363,4 +363,5 @@
   .cart-drawer { width: 100%; max-width: 100%; }
   .cart-page { padding: var(--space-13xl) var(--space-5xl) var(--space-9xl); }
   .success-page { padding: var(--space-15xl) var(--space-5xl) var(--space-9xl); }
+  .success-download-title { flex-basis: 100%; }
 }

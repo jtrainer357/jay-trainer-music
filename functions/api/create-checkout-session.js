@@ -120,6 +120,15 @@ export async function onRequestPost({ request, env }) {
     appendParam(params, "mode", "payment");
     appendParam(params, "success_url", `${PUBLIC_SITE_URL}/cart/success/?session_id={CHECKOUT_SESSION_ID}`);
     appendParam(params, "cancel_url", `${PUBLIC_SITE_URL}${cleanReturnPath(returnPath)}?cart=open`);
+    // The Stripe account is shared with Jay Trainer Design, so the music store brands each session itself.
+    appendParam(params, "branding_settings[display_name]", "Jay Trainer Music");
+    appendParam(params, "branding_settings[icon][type]", "url");
+    appendParam(params, "branding_settings[icon][url]", `${PUBLIC_SITE_URL}/assets/images/apple-touch-icon.png`);
+    appendParam(params, "branding_settings[button_color]", "#8b5e3c");
+    appendParam(params, "branding_settings[background_color]", "#f5f0e8");
+    appendParam(params, "branding_settings[font_family]", "inter");
+    appendParam(params, "payment_intent_data[statement_descriptor_suffix]", "MUSIC");
+    appendParam(params, "allow_promotion_codes", "true");
     appendParam(params, "metadata[source]", "jay-trainer-website");
     appendParam(
       params,
