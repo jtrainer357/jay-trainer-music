@@ -3,7 +3,7 @@ title: "What Is Americana Music? A Blues-Rock Guitar Player's Take"
 date: 2026-05-20
 excerpt: "I came up on blues, soul and loud '70s rock. Here's where that meets Americana, and why a Hendrix and Allman Brothers kid ends up in the same tent."
 description: "Pittsburgh guitarist and songwriter Jay Trainer on what Americana music is, and where blues-rock and rock and roll fit into it."
-featureImage: "/assets/images/blog/americana-guitar.jpg"
+featureImage: "/assets/images/blog/river-town-fog.jpg"
 tldr: "Americana is a wide tent for American music built on country, folk, blues, R&B and rock and roll. Blues-rock belongs in it because it draws on the same old songs, just louder."
 keywords: ["what is Americana music", "Americana genre", "blues-rock and Americana", "Pittsburgh guitarist", "Pittsburgh songwriter", "Americana artists"]
 ---

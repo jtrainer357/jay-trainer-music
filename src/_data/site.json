@@ -5,7 +5,7 @@
   "url": "https://jaytrainermusic.com",
   "author": "Jay Trainer",
   "location": "Pittsburgh, Pennsylvania",
-  "image": "/assets/images/hero-bg.jpg",
+  "image": "/assets/images/share-porch-night.jpg",
   "twitterHandle": "@jaytrainerband",
   "themeColor": "#2b2b2b",
   "locale": "en_US",
@@ -19,13 +19,13 @@
       "paperCrease": "/assets/images/paper-crease.png"
     },
     "hero": {
-      "default": "/assets/images/hero-bg.jpg"
+      "default": "/assets/images/river-bridge-fog.jpg"
     },
     "about": {
       "homePrimary": "/assets/images/figure-misty-field.jpg",
       "homeSecondary": "/assets/images/jay-recording.jpg",
-      "pagePrimary": "/assets/images/about.jpg",
-      "pageSecondary": "/assets/images/jay-recording.jpg",
+      "pagePrimary": "/assets/images/about-hillside-dusk.jpg",
+      "pageSecondary": "/assets/images/about-guitar-case.jpg",
       "author": "/assets/images/about.jpg"
     },
     "icons": {

@@ -3,7 +3,7 @@ title: "Five Songs That Changed How I Write"
 date: 2026-03-28
 excerpt: "Townes Van Zandt, Chris Whitley, Neil Young, Gregory Alan Isakov and Bob Dylan, and what I took from one song by each."
 description: "Pittsburgh guitarist and songwriter Jay Trainer on five songs that changed how he writes, by Townes Van Zandt, Chris Whitley, Neil Young, Gregory Alan Isakov and Bob Dylan."
-featureImage: "/assets/images/blog/handwritten-lyrics.jpg"
+featureImage: "/assets/images/blog/turntable-window.jpg"
 tldr: "Five songs that changed how I write: Townes Van Zandt's 'Waitin' Around to Die,' Chris Whitley's 'Poison Girl,' Neil Young's 'Ambulance Blues,' Gregory Alan Isakov's 'San Luis' and Bob Dylan's 'Boots of Spanish Leather.'"
 keywords: ["Pittsburgh songwriter", "songwriting influences", "Townes Van Zandt", "Chris Whitley", "Neil Young", "Gregory Alan Isakov", "Bob Dylan"]
 ---
