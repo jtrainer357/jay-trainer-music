@@ -13,7 +13,7 @@
 .cart-badge {
   position: absolute;
   top: var(--badge-offset-top); right: var(--badge-offset-right);
-  background: var(--warm-tan);
+  background: var(--color-brand-primary);
   color: var(--text-heading);
   font-size: var(--font-size-3xs);
   font-weight: var(--weight-semibold);
@@ -282,7 +282,7 @@
   font-size: var(--font-size-sm);
   letter-spacing: var(--tracking-year);
   text-transform: uppercase;
-  color: var(--warm-tan);
+  color: var(--color-title-accent-on-dark);
   margin-bottom: var(--space-3xl);
 }
 
@@ -318,7 +318,7 @@
 
 .dl-notes span {
   font-family: var(--font-heading);
-  color: var(--warm-tan);
+  color: var(--color-title-accent-on-dark);
 }
 
 .dl-actions {
@@ -334,7 +334,7 @@
 
 .dl-link,
 .dl-help a {
-  color: var(--warm-tan);
+  color: var(--color-brand-primary);
   text-underline-offset: var(--space-px-4);
 }
 
@@ -393,9 +393,9 @@
   display: inline-flex;
   align-items: center;
   padding: var(--space-button-y) var(--space-8xl);
-  border: var(--border-width-hair) solid var(--warm-tan);
+  border: var(--border-width-hair) solid var(--color-brand-primary);
   border-radius: var(--radius-pill);
-  color: var(--warm-tan);
+  color: var(--color-brand-primary);
   font-size: var(--font-size-sm);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -406,7 +406,7 @@
 .dl-row:first-child .dl-button,
 .dl-button:hover,
 .dl-button:focus-visible {
-  background: var(--warm-tan);
+  background: var(--color-brand-primary);
   color: var(--ink);
 }
 
@@ -416,7 +416,8 @@
   color: var(--cream-a50);
 }
 
-/* Either/or switch: MP3 on the left, WAV on the right */
+/* Either/or switch: MP3 on the left, WAV on the right. Shared by album pages and the download page;
+   labels take the surrounding text color so it works on light and dark. */
 .format-switch {
   display: inline-flex;
   align-items: center;
@@ -431,8 +432,8 @@
   font-size: var(--font-size-sm);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-tight-caps);
-  color: var(--cream);
-  opacity: var(--opacity-40);
+  color: inherit;
+  opacity: var(--opacity-50);
   cursor: pointer;
   transition: opacity var(--duration-fast);
 }
@@ -448,7 +449,7 @@
   padding: 0;
   border: none;
   border-radius: var(--radius-pill);
-  background: var(--warm-tan);
+  background: var(--color-brand-primary);
   cursor: pointer;
 }
 
@@ -464,7 +465,7 @@
   width: var(--space-3xl);
   height: var(--space-3xl);
   border-radius: var(--radius-circle);
-  background: var(--ink);
+  background: var(--white);
   transition: transform var(--duration-fast) var(--ease-standard);
 }
 

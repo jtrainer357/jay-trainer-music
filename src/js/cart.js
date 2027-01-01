@@ -10,6 +10,12 @@
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
   ));
 
+  const switchFormat = sw => (sw.querySelector('.format-switch-track').getAttribute('aria-checked') === 'true' ? 'wav' : 'mp3');
+  const setSwitch = (sw, format) => {
+    sw.querySelector('.format-switch-track').setAttribute('aria-checked', String(format === 'wav'));
+    sw.querySelectorAll('.format-switch-label').forEach(b => b.classList.toggle('is-active', b.dataset.format === format));
+  };
+
   class Cart {
     constructor() {
       this.items = this.load();
@@ -242,13 +248,14 @@
 
     bindEvents() {
       document.addEventListener('click', (e) => {
-        // Format toggle buttons
-        const fmtBtn = e.target.closest('.format-btn');
-        if (fmtBtn) {
-          const selector = fmtBtn.closest('.format-selector');
-          if (selector) {
-            selector.querySelectorAll('.format-btn').forEach(b => b.classList.remove('active'));
-            fmtBtn.classList.add('active');
+        // MP3/WAV switch (album pages and the download page): click a label or the track.
+        const sw = e.target.closest('.format-switch');
+        if (sw) {
+          const label = e.target.closest('.format-switch-label');
+          if (label || e.target.closest('.format-switch-track')) {
+            const format = label ? label.dataset.format : (switchFormat(sw) === 'wav' ? 'mp3' : 'wav');
+            setSwitch(sw, format);
+            sw.dispatchEvent(new CustomEvent('formatchange', { detail: format }));
           }
           return;
         }
@@ -294,7 +301,7 @@
         // Music purchases use the selected audio format; merch should not inherit an album format label.
         const formatSelector = document.getElementById('formatSelector');
         const activeFormat = formatSelector
-          ? (formatSelector.querySelector('.format-btn.active')?.dataset.format || 'mp3')
+          ? switchFormat(formatSelector)
           : (btn.dataset.type === 'music' ? 'mp3' : '');
         this.add({
           name: btn.dataset.name,
@@ -367,21 +374,16 @@
           <a class="dl-button" data-title="${esc(r.title)}" data-mp3="${esc(r.mp3)}" data-wav="${esc(r.wav)}" download>Download</a>
         </li>`).join('');
       // One MP3/WAV switch for the whole list, starting on the format picked at checkout.
-      const track = band.querySelector('.format-switch-track');
+      const sw = $('successFormat');
       const setFormat = format => {
-        track.setAttribute('aria-checked', String(format === 'wav'));
-        band.querySelectorAll('.format-switch-label').forEach(b => b.classList.toggle('is-active', b.dataset.format === format));
+        setSwitch(sw, format);
         list.querySelectorAll('.dl-size').forEach(el => { el.textContent = el.dataset[format]; });
         list.querySelectorAll('.dl-button').forEach(a => {
           a.href = a.dataset[format];
           a.setAttribute('aria-label', `Download ${a.dataset.title} (${format.toUpperCase()})`);
         });
       };
-      $('successFormat').addEventListener('click', e => {
-        const label = e.target.closest('.format-switch-label');
-        if (label) setFormat(label.dataset.format);
-        else if (e.target.closest('.format-switch-track')) setFormat(track.getAttribute('aria-checked') === 'true' ? 'mp3' : 'wav');
-      });
+      sw.addEventListener('formatchange', e => setFormat(e.detail));
       setFormat(data.preferred === 'wav' ? 'wav' : 'mp3');
       $('dlTitle').innerHTML = 'Your music<br>is ready.';
       lede.textContent = 'Thank you for supporting independent music from Pittsburgh. Pick a format and grab your records.';

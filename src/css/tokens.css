@@ -34,14 +34,14 @@
   --white: #ffffff;
   --cream: #f5f0e8;
   --parchment: #ede5d5;
-  --warm-tan: #c9aa80;
   --coffee: #8b5e3c;
   --coffee-dark: #444444;
   --bark: #2b2b2b; /* mirrored in src/_data/site.json themeColor (meta theme-color cannot read CSS) */
   --moss: #4a5e3a;
   --muted-red: #7a3d35;
   --steel-blue: #5171A5;
-  --slate-blue: #7C98B3;
+  --slate-blue: #7C98B3; /* brand accent: buttons, toggles, player, focus */
+  --slate-blue-deep: #516e8c; /* text links on light backgrounds (AA on cream and paper) */
   --navy: #364B6D;
   --midnight: #07090E;
   --ink: #1f1f1f;
@@ -57,10 +57,10 @@
   --coffee-a12: rgba(139, 94, 60, 0.12);
   --coffee-a15: rgba(139, 94, 60, 0.15);
   --coffee-a20: rgba(139, 94, 60, 0.20);
-  --tan-a8: rgba(201, 170, 128, 0.08);
-  --tan-a15: rgba(201, 170, 128, 0.15);
-  --tan-a20: rgba(201, 170, 128, 0.20);
-  --tan-a30: rgba(201, 170, 128, 0.30);
+  --slate-a8: rgba(124, 152, 179, 0.08);
+  --slate-a15: rgba(124, 152, 179, 0.15);
+  --slate-a20: rgba(124, 152, 179, 0.20);
+  --slate-a30: rgba(124, 152, 179, 0.30);
   --ink-a85: rgba(42, 31, 20, 0.85);
   --ink-a30: rgba(42, 31, 20, 0.30);
   --ink-a10: rgba(42, 31, 20, 0.10);
@@ -84,8 +84,8 @@
   --midnight-a92: rgba(7, 9, 14, 0.92);
 
   /* ═══ SEMANTIC — COLORS ═══ */
-  --color-brand-primary: var(--warm-tan);
-  --color-brand-primary-hover: var(--coffee);
+  --color-brand-primary: var(--slate-blue);
+  --color-brand-primary-hover: var(--slate-blue-deep);
   --color-brand-secondary: var(--coffee);
   --color-brand-muted: var(--parchment);
   --color-brand-quiet: var(--fog);
@@ -95,12 +95,12 @@
   --color-action-fill-hover: var(--color-brand-primary-hover);
   --color-action-text: var(--bark);
   --color-action-text-hover: var(--cream);
-  --color-link: var(--coffee);
-  --color-link-hover: var(--warm-tan);
+  --color-link: var(--slate-blue-deep);
+  --color-link-hover: var(--navy);
   --color-border-subtle: var(--coffee-a8);
   --color-border-muted: var(--coffee-a10);
   --color-border-strong: var(--coffee-a20);
-  --color-border-on-dark: var(--tan-a20);
+  --color-border-on-dark: var(--slate-a20);
   --color-overlay-nav: var(--black-a72);
   --color-overlay-page: var(--black-a50);
 
@@ -118,7 +118,9 @@
   --text-heading: var(--bark);
   --text-secondary: var(--coffee-dark);
   --text-muted: var(--coffee);
-  --text-accent: var(--warm-tan);
+  --text-accent: var(--slate-blue);
+  --color-title-accent: var(--coffee-dark); /* accent words and labels in titles, light backgrounds */
+  --color-title-accent-on-dark: var(--cream); /* the same, on dark backgrounds */
   --text-light: var(--cream);
   --text-on-dark: var(--fog);
   --text-on-dark-bright: var(--white);
