@@ -28,6 +28,8 @@ const verifyStripeSignature = async ({ body, signature, secret }) => {
   );
 
   if (!parts.t || !parts.v1) return false;
+  // Reject replays: Stripe's own libraries allow 5 minutes of clock skew.
+  if (Math.abs(Date.now() / 1000 - Number(parts.t)) > 300) return false;
 
   const key = await crypto.subtle.importKey(
     "raw",
@@ -86,7 +88,9 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
 
   const to = env.ORDER_NOTIFICATION_TO || "jtrainer@gmail.com";
   const from = env.ORDER_NOTIFICATION_FROM || "Jay Trainer Store <onboarding@resend.dev>";
-  const addressLines = formatAddress(session.shipping_details);
+  // Newer Stripe API versions move shipping under collected_information.
+  const shipping = session.collected_information?.shipping_details || session.shipping_details || {};
+  const addressLines = formatAddress(shipping);
   const customer = session.customer_details || {};
   const currency = session.currency || "usd";
   const items = (lineItems.data || []).map((item) => ({
@@ -104,7 +108,7 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
     `Stripe payment: ${session.payment_intent || "n/a"}`,
     "",
     "Customer",
-    `Name: ${customer.name || session.shipping_details?.name || "n/a"}`,
+    `Name: ${customer.name || shipping.name || "n/a"}`,
     `Email: ${customer.email || "n/a"}`,
     `Phone: ${customer.phone || "n/a"}`,
     "",
@@ -122,7 +126,7 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
       <h1 style="margin: 0 0 16px;">New Jay Trainer store order</h1>
       <p style="font-size: 18px; margin: 0 0 20px;"><strong>Total:</strong> ${escapeHtml(formatMoney(session.amount_total, currency))}</p>
       <h2 style="font-size: 16px; margin: 24px 0 8px;">Customer</h2>
-      <p style="margin: 0;">${escapeHtml(customer.name || session.shipping_details?.name || "n/a")}<br>${escapeHtml(customer.email || "n/a")}<br>${escapeHtml(customer.phone || "n/a")}</p>
+      <p style="margin: 0;">${escapeHtml(customer.name || shipping.name || "n/a")}<br>${escapeHtml(customer.email || "n/a")}<br>${escapeHtml(customer.phone || "n/a")}</p>
       <h2 style="font-size: 16px; margin: 24px 0 8px;">Ship to</h2>
       <p style="margin: 0;">${addressLines.length ? addressLines.map(escapeHtml).join("<br>") : "No shipping address collected"}</p>
       <h2 style="font-size: 16px; margin: 24px 0 8px;">Items</h2>

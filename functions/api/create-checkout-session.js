@@ -51,10 +51,23 @@ const appendParam = (params, key, value) => {
   }
 };
 
+const MAX_QTY = 10; // matches MAX_QTY in src/js/cart.js
+
+// Whole number from 1 to MAX_QTY; a download is always 1.
+const cleanQuantity = (item) => {
+  if (item.type === "music") return 1;
+  const n = Math.floor(Number(item.quantity));
+  return Number.isFinite(n) ? Math.min(Math.max(n, 1), MAX_QTY) : 1;
+};
+
+// Only same-site paths like /music/the-waking-hours/ are accepted as the cancel destination.
+const cleanReturnPath = (path) =>
+  typeof path === "string" && /^\/[\w\-\/]*$/.test(path) && !path.startsWith("//") ? path : "/music/";
+
 const appendLineItem = (params, item, index) => {
   const catalogItem = PRODUCT_CATALOG[item.priceId];
   const optionSummary = getOptionSummary(item.options);
-  const quantity = item.quantity || 1;
+  const quantity = cleanQuantity(item);
 
   appendParam(params, `line_items[${index}][quantity]`, quantity);
 
@@ -92,9 +105,9 @@ export async function onRequestPost({ request, env }) {
   }
 
   try {
-    const { items } = await request.json();
+    const { items, returnPath } = await request.json();
 
-    if (!items || !items.length) {
+    if (!Array.isArray(items) || !items.length || items.length > 20) {
       return json({ error: "No items provided" }, 400);
     }
 
@@ -106,7 +119,7 @@ export async function onRequestPost({ request, env }) {
     const params = new URLSearchParams();
     appendParam(params, "mode", "payment");
     appendParam(params, "success_url", `${PUBLIC_SITE_URL}/cart/success/?session_id={CHECKOUT_SESSION_ID}`);
-    appendParam(params, "cancel_url", `${PUBLIC_SITE_URL}/music/`);
+    appendParam(params, "cancel_url", `${PUBLIC_SITE_URL}${cleanReturnPath(returnPath)}?cart=open`);
     appendParam(params, "metadata[source]", "jay-trainer-website");
     appendParam(
       params,
@@ -122,7 +135,7 @@ export async function onRequestPost({ request, env }) {
           const options = Object.entries(item.options)
             .map(([key, value]) => `${key}=${value}`)
             .join("|");
-          return `${item.name || item.priceId}:${options}:qty=${item.quantity || 1}`;
+          return `${item.name || item.priceId}:${options}:qty=${cleanQuantity(item)}`;
         })
         .join(",")
     );

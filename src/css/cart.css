@@ -154,6 +154,36 @@
 
 .cart-item-remove:hover { opacity: 1; }
 
+.cart-item-qty {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  margin-top: var(--space-3xs);
+  font-family: var(--font-body);
+  font-size: var(--font-size-xs-plus);
+  color: var(--text-secondary);
+}
+
+.cart-qty-btn {
+  background: none;
+  border: var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: var(--space-0) var(--space-xs);
+  font-size: var(--font-size-body);
+  line-height: 1;
+}
+
+.cart-qty-btn:hover { color: var(--text-heading); }
+
+.cart-message-inline {
+  font-family: var(--font-body);
+  font-size: var(--font-size-xs-plus);
+  color: var(--text-heading);
+  margin-top: var(--space-xs);
+}
+
 /* Empty state */
 .cart-drawer-empty {
   flex: 1;

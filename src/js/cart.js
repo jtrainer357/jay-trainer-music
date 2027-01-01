@@ -4,10 +4,16 @@
 (function () {
   const STORAGE_KEY = 'jaytrainer_cart';
   const FULL_DISCOGRAPHY_PRICE_ID = 'price_1TbO6VEOkdyXiRRFQIt1Naie';
+  const MAX_QTY = 10; // matches the server cap in functions/api/create-checkout-session.js
+
+  const esc = (value = '') => String(value).replace(/[&<>"']/g, c => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+  ));
 
   class Cart {
     constructor() {
       this.items = this.load();
+      this.lastFocus = null;
       this.updateBadge();
       this.bindEvents();
     }
@@ -27,6 +33,11 @@
     save() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(this.items));
       this.updateBadge();
+    }
+
+    clear() {
+      this.items = [];
+      this.save();
     }
 
     getOptionsKey(options = {}) {
@@ -52,7 +63,8 @@
         this.getOptionsKey(i.options) === optionKey
       ));
       if (existing) {
-        existing.quantity += 1;
+        // A download is one per order; merch can stack.
+        existing.quantity = item.type === 'music' ? 1 : Math.min(existing.quantity + 1, MAX_QTY);
         existing.name = item.name;
         existing.displayPrice = item.displayPrice;
         existing.image = item.image;
@@ -65,27 +77,29 @@
       this.openDrawer();
     }
 
-    remove(priceId) {
-      this.items = this.items.filter(i => i.priceId !== priceId);
+    // Lines are addressed by index: two shirt sizes share one priceId.
+    remove(index) {
+      this.items.splice(index, 1);
       this.save();
       this.renderDrawer();
     }
 
-    updateQuantity(priceId, delta) {
-      const item = this.items.find(i => i.priceId === priceId);
+    updateQuantity(index, delta) {
+      const item = this.items[index];
       if (!item) return;
-      item.quantity += delta;
-      if (item.quantity <= 0) {
-        this.remove(priceId);
+      const quantity = item.quantity + delta;
+      if (quantity <= 0) {
+        this.remove(index);
         return;
       }
+      item.quantity = Math.min(quantity, MAX_QTY);
       this.save();
       this.renderDrawer();
     }
 
     getTotal() {
       return this.items.reduce((sum, item) => {
-        const price = parseFloat(item.displayPrice.replace(/[^0-9.]/g, '')) || 0;
+        const price = parseFloat(String(item.displayPrice).replace(/[^0-9.]/g, '')) || 0;
         return sum + price * item.quantity;
       }, 0);
     }
@@ -100,6 +114,15 @@
       const count = this.count;
       badge.textContent = count;
       badge.style.display = count > 0 ? 'flex' : 'none';
+      const link = document.getElementById('cartIconLink');
+      if (link) link.setAttribute('aria-label', count ? `Shopping cart, ${count} item${count > 1 ? 's' : ''}` : 'Shopping cart');
+    }
+
+    setMessage(text) {
+      const el = document.getElementById('cartDrawerMessage');
+      if (!el) return;
+      el.textContent = text || '';
+      el.hidden = !text;
     }
 
     renderDrawer() {
@@ -123,60 +146,77 @@
 
       itemsEl.innerHTML = this.items.map((item, idx) => {
         const options = this.formatOptions(item.options);
+        const format = item.type === 'music' && item.format ? ` <span class="cart-item-format">${esc(item.format.toUpperCase())}</span>` : '';
+        // Digital music is one download per order, so it gets no quantity stepper.
+        const qty = item.type === 'music'
+          ? ''
+          : `<div class="cart-item-qty">
+              <button class="cart-qty-btn" type="button" data-qty-index="${idx}" data-delta="-1" aria-label="One fewer ${esc(item.name)}">&minus;</button>
+              <span aria-live="polite">Qty ${item.quantity}</span>
+              <button class="cart-qty-btn" type="button" data-qty-index="${idx}" data-delta="1" aria-label="One more ${esc(item.name)}"${item.quantity >= MAX_QTY ? ' disabled' : ''}>+</button>
+            </div>`;
         return `
-        <div class="cart-item" data-cart-index="${idx}">
-          <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+        <div class="cart-item">
+          <img src="${esc(item.image)}" alt="" class="cart-item-img">
           <div class="cart-item-details">
-            <div class="cart-item-name">${item.name}${item.format ? ' <span class="cart-item-format">' + item.format.toUpperCase() + '</span>' : ''}</div>
-            ${options ? '<div class="cart-item-options">' + options + '</div>' : ''}
-            <div class="cart-item-price">${item.displayPrice}${item.quantity > 1 ? ' x ' + item.quantity : ''}</div>
+            <div class="cart-item-name">${esc(item.name)}${format}</div>
+            ${options ? `<div class="cart-item-options">${esc(options)}</div>` : ''}
+            <div class="cart-item-price">${esc(item.displayPrice)}</div>
+            ${qty}
           </div>
-          <button class="cart-item-remove" data-remove-index="${idx}" aria-label="Remove">&times;</button>
+          <button class="cart-item-remove" type="button" data-remove-index="${idx}" aria-label="Remove ${esc(item.name)}">&times;</button>
         </div>
       `;
       }).join('');
 
       totalEl.textContent = '$' + this.getTotal().toFixed(2);
-
-      // Bind remove buttons
-      itemsEl.querySelectorAll('[data-remove-index]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const idx = parseInt(btn.dataset.removeIndex, 10);
-          this.items.splice(idx, 1);
-          this.save();
-          this.renderDrawer();
-        });
-      });
     }
 
     openDrawer() {
       const drawer = document.getElementById('cartDrawer');
       const overlay = document.getElementById('cartOverlay');
       if (!drawer) return;
+      this.setMessage('');
       this.renderDrawer();
+      this.lastFocus = document.activeElement;
       drawer.classList.add('active');
       overlay.classList.add('active');
+      drawer.setAttribute('aria-hidden', 'false');
+      drawer.inert = false;
+      document.getElementById('cartDrawerClose')?.focus();
     }
 
     closeDrawer() {
       const drawer = document.getElementById('cartDrawer');
       const overlay = document.getElementById('cartOverlay');
-      if (!drawer) return;
+      if (!drawer || !drawer.classList.contains('active')) return;
       drawer.classList.remove('active');
       overlay.classList.remove('active');
+      drawer.setAttribute('aria-hidden', 'true');
+      drawer.inert = true;
+      if (this.lastFocus && document.contains(this.lastFocus)) this.lastFocus.focus();
+    }
+
+    resetCheckoutButton() {
+      const checkoutBtn = document.getElementById('cartCheckoutBtn');
+      if (!checkoutBtn) return;
+      checkoutBtn.textContent = 'Checkout';
+      checkoutBtn.disabled = false;
     }
 
     async checkout() {
       if (!this.items.length) return;
       const checkoutBtn = document.getElementById('cartCheckoutBtn');
-      checkoutBtn.textContent = 'Processing...';
+      checkoutBtn.textContent = 'Opening secure checkout...';
       checkoutBtn.disabled = true;
+      this.setMessage('');
 
       try {
         const res = await fetch('/api/create-checkout-session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
+            returnPath: window.location.pathname,
             items: this.items.map(i => ({
               priceId: i.priceId,
               quantity: i.quantity,
@@ -195,32 +235,41 @@
           throw new Error(data.error || 'Checkout failed');
         }
       } catch (err) {
-        checkoutBtn.textContent = 'Checkout';
-        checkoutBtn.disabled = false;
-        alert('Something went wrong. Please try again.');
+        this.resetCheckoutButton();
+        this.setMessage('Checkout could not open. Please try again in a moment.');
       }
     }
 
     bindEvents() {
-      // Format toggle buttons
       document.addEventListener('click', (e) => {
+        // Format toggle buttons
         const fmtBtn = e.target.closest('.format-btn');
-        if (!fmtBtn) return;
-        const selector = fmtBtn.closest('.format-selector');
-        if (!selector) return;
-        selector.querySelectorAll('.format-btn').forEach(b => b.classList.remove('active'));
-        fmtBtn.classList.add('active');
-      });
+        if (fmtBtn) {
+          const selector = fmtBtn.closest('.format-selector');
+          if (selector) {
+            selector.querySelectorAll('.format-btn').forEach(b => b.classList.remove('active'));
+            fmtBtn.classList.add('active');
+          }
+          return;
+        }
 
-      // Add to cart buttons
-      document.addEventListener('click', (e) => {
+        // Drawer line controls
+        const qtyBtn = e.target.closest('[data-qty-index]');
+        if (qtyBtn) {
+          this.updateQuantity(parseInt(qtyBtn.dataset.qtyIndex, 10), parseInt(qtyBtn.dataset.delta, 10));
+          return;
+        }
+        const removeBtn = e.target.closest('[data-remove-index]');
+        if (removeBtn) {
+          this.remove(parseInt(removeBtn.dataset.removeIndex, 10));
+          return;
+        }
+
+        // Add to cart buttons
         const btn = e.target.closest('.add-to-cart-btn');
         if (!btn) return;
         e.preventDefault();
-        if (!btn.dataset.price) {
-          alert('This item is not available for checkout yet.');
-          return;
-        }
+        if (!btn.dataset.price) return;
         const merchItem = btn.closest('.merch-item');
         const optionControls = merchItem ? [...merchItem.querySelectorAll('[data-option-name]')] : [];
         const options = optionControls.reduce((selected, control) => {
@@ -228,11 +277,16 @@
           return selected;
         }, {});
         const missingOptions = optionControls.filter(control => !control.value);
+        const note = merchItem?.querySelector('.merch-option-note');
         if (missingOptions.length) {
-          alert('Please select a shirt size and color before adding this item to your cart.');
+          if (note) {
+            note.textContent = `Pick a ${missingOptions.map(c => c.dataset.optionName).join(' and ')} first.`;
+            note.hidden = false;
+          }
           missingOptions[0].focus();
           return;
         }
+        if (note) note.hidden = true;
         // Music purchases use the selected audio format; merch should not inherit an album format label.
         const formatSelector = document.getElementById('formatSelector');
         const activeFormat = formatSelector
@@ -244,7 +298,7 @@
           displayPrice: btn.dataset.displayPrice || btn.textContent.replace(/[^$0-9.]/g, ''),
           image: btn.dataset.image,
           type: btn.dataset.type,
-          format: activeFormat,
+          format: btn.dataset.type === 'music' ? activeFormat : '',
           options
         });
       });
@@ -263,15 +317,41 @@
       const overlay = document.getElementById('cartOverlay');
       if (closeBtn) closeBtn.addEventListener('click', () => this.closeDrawer());
       if (overlay) overlay.addEventListener('click', () => this.closeDrawer());
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') this.closeDrawer();
+      });
 
       // Checkout
       const checkoutBtn = document.getElementById('cartCheckoutBtn');
       if (checkoutBtn) {
         checkoutBtn.addEventListener('click', () => this.checkout());
       }
+
+      // Coming back from Stripe with the browser's Back button restores a frozen page.
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) {
+          this.items = this.load();
+          this.updateBadge();
+          this.resetCheckoutButton();
+        }
+      });
     }
   }
 
   // Initialize
   window.cart = new Cart();
+
+  const params = new URLSearchParams(window.location.search);
+  if (window.location.pathname.startsWith('/cart/success')) {
+    // Paid: empty the cart so nobody buys the same thing twice.
+    window.cart.clear();
+  } else if (params.get('cart') === 'open' || window.location.pathname === '/cart/') {
+    // Cancelled at Stripe, or the no-JS cart link: show the cart right away.
+    window.cart.openDrawer();
+    if (params.has('cart')) {
+      params.delete('cart');
+      const query = params.toString();
+      history.replaceState(history.state, '', window.location.pathname + (query ? `?${query}` : '') + window.location.hash);
+    }
+  }
 })();
