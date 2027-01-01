@@ -484,7 +484,7 @@
 
   .error-actions .btn-secondary {
     color: var(--text-heading);
-    border-color: var(--coffee);
+    border-color: var(--slate-blue-deep);
   }
 
   .error-actions .btn-secondary:hover {
@@ -529,7 +529,7 @@
   .section-label {
     font-family: var(--font-accent);
     font-size: var(--font-size-section-label);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     letter-spacing: var(--tracking-accent);
     margin-bottom: var(--space-md);
   }
@@ -545,7 +545,7 @@
 
   .section-title em {
     font-style: italic;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
   }
 
   .divider {
@@ -594,7 +594,7 @@
     top: var(--blob-offset); right: var(--blob-offset);
     width: var(--blob-size); height: var(--blob-size);
     border-radius: var(--radius-circle);
-    background: radial-gradient(circle, var(--coffee-a8) 0%, transparent 70%);
+    background: radial-gradient(circle, var(--slate-a8) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -608,7 +608,7 @@
 
   .music-card {
     background: var(--cream);
-    border: var(--border-width-hair) solid var(--coffee-a15);
+    border: var(--border-width-hair) solid var(--slate-a15);
     border-radius: var(--radius-lg);
     padding: var(--space-4xl);
     position: relative;
@@ -656,7 +656,7 @@
   .card-type {
     font-family: var(--font-accent);
     font-size: var(--font-size-title-sm);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     letter-spacing: var(--tracking-accent);
     margin-bottom: var(--space-xs);
   }
@@ -672,7 +672,7 @@
 
   .card-sub {
     font-size: var(--font-size-sm);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     letter-spacing: var(--tracking-caps);
     text-transform: uppercase;
     margin-bottom: var(--space-2xl);
@@ -701,7 +701,7 @@
   }
 
   .card-btn-listen:hover {
-    background: var(--coffee);
+    background: var(--slate-blue-deep);
   }
 
   .card-btn-dl {
@@ -729,7 +729,7 @@
     font-size: var(--font-size-2xs-plus);
     letter-spacing: var(--tracking-wide-caps);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     cursor: pointer;
     margin-bottom: var(--space-xl);
     transition: all var(--duration-quick);
@@ -798,7 +798,7 @@
     font-family: var(--font-body);
     font-size: var(--font-size-base-sm);
     font-weight: var(--weight-medium);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     opacity: var(--opacity-95);
     flex-shrink: 0;
   }
@@ -1064,7 +1064,7 @@
 
   .merch-item {
     background: var(--cream);
-    border: var(--border-width-hair) solid var(--coffee-a12);
+    border: var(--border-width-hair) solid var(--slate-a12);
     border-radius: var(--radius-xl);
     overflow: hidden;
     transition: transform var(--duration-base), box-shadow var(--duration-base);
@@ -1109,7 +1109,7 @@
 
   .merch-detail {
     font-size: var(--font-size-ui);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     opacity: var(--opacity-70);
     margin-bottom: var(--space-hair);
   }
@@ -1117,7 +1117,7 @@
   .merch-price {
     font-family: var(--font-accent);
     font-size: var(--font-size-title-3xl);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     margin-bottom: var(--space-button-y);
   }
 
@@ -1209,7 +1209,7 @@
   .blog-date {
     font-family: var(--font-accent);
     font-size: var(--font-size-title-md);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     margin-bottom: var(--space-sm);
   }
 
@@ -1225,7 +1225,7 @@
     transition: color var(--duration-quick);
   }
 
-  .blog-headline:hover { color: var(--coffee); }
+  .blog-headline:hover { color: var(--slate-blue-deep); }
 
   .blog-excerpt {
     font-size: var(--font-size-base-sm);
@@ -1238,7 +1238,7 @@
     font-size: var(--font-size-xs-plus);
     letter-spacing: var(--tracking-button);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     text-decoration: none;
     border-bottom: var(--border-width-hair) solid var(--color-brand-primary);
     padding-bottom: var(--link-underline-gap);
@@ -1578,7 +1578,7 @@
   }
 
   .card-title-link:hover .card-title {
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
   }
 
   /* ─── PAGE HERO ─── */
@@ -1654,14 +1654,14 @@
   .post-subtitle {
     font-family: var(--font-accent);
     font-size: var(--font-size-section-label);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     line-height: var(--line-readable);
     margin-bottom: var(--space-2xl);
   }
 
   .post-meta {
     font-size: var(--font-size-ui);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     opacity: var(--opacity-70);
     letter-spacing: var(--tracking-caps);
     text-transform: uppercase;
@@ -1760,7 +1760,7 @@
 
   .post-author-bio {
     font-size: var(--font-size-sm-plus);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     line-height: var(--line-readable);
   }
 
@@ -1769,7 +1769,7 @@
     font-size: var(--font-size-xs-plus);
     letter-spacing: var(--tracking-caps);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     opacity: var(--opacity-60);
     margin-bottom: var(--space-xs);
     display: flex;
@@ -1791,7 +1791,7 @@
   .post-tldr-inner {
     background: var(--cream);
     border: var(--border-muted);
-    border-left: var(--border-width-bold) solid var(--coffee);
+    border-left: var(--border-width-bold) solid var(--slate-blue-deep);
     border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
     padding: var(--space-3xl) var(--space-5xl);
     margin-bottom: var(--space-md);
@@ -1801,7 +1801,7 @@
     font-size: var(--font-size-xs);
     letter-spacing: var(--tracking-button);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     font-weight: var(--weight-semibold);
     margin-bottom: var(--space-sm);
   }
@@ -1827,7 +1827,7 @@
     font-size: var(--font-size-2xs-plus);
     letter-spacing: var(--tracking-tight-caps);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     background: var(--cream);
     border: var(--border-muted);
     border-radius: var(--radius-full);
@@ -1896,7 +1896,7 @@
   }
 
   .post-nav-link:hover {
-    border-color: var(--coffee);
+    border-color: var(--slate-blue-deep);
   }
 
   .post-nav-link--next {
@@ -1908,7 +1908,7 @@
     font-size: var(--font-size-2xs-plus);
     letter-spacing: var(--tracking-button);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     opacity: var(--opacity-70);
     margin-bottom: var(--space-xs);
   }
@@ -2526,7 +2526,7 @@
   .error-page h2 {
     font-family: var(--font-accent);
     font-size: var(--font-size-script-xl);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
     margin-bottom: var(--space-5xl);
     font-weight: var(--weight-regular);
   }
@@ -2720,7 +2720,7 @@
   .osf-art figcaption {
     margin-top: var(--space-xl);
     font-family: var(--font-accent);
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
   }
 
   .osf-title { margin-bottom: var(--space-4xl); }
@@ -2770,7 +2770,7 @@
 
   .osf-input:focus {
     outline: none;
-    border-color: var(--coffee);
+    border-color: var(--slate-blue-deep);
     box-shadow: var(--shadow-focus);
   }
 
@@ -2891,13 +2891,13 @@
     transition: border-color var(--duration-fast);
   }
 
-  .osf-callout:hover { border-color: var(--coffee); }
+  .osf-callout:hover { border-color: var(--slate-blue-deep); }
 
   .osf-callout-tag {
     font-size: var(--font-size-sm);
     letter-spacing: var(--tracking-label);
     text-transform: uppercase;
-    color: var(--coffee);
+    color: var(--slate-blue-deep);
   }
 
   /* ─── BRIAR PATCH RECORDS (label page) ─── */

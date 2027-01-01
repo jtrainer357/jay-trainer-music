@@ -34,7 +34,6 @@
   --white: #ffffff;
   --cream: #f5f0e8;
   --parchment: #ede5d5;
-  --coffee: #8b5e3c;
   --coffee-dark: #444444;
   --bark: #2b2b2b; /* mirrored in src/_data/site.json themeColor (meta theme-color cannot read CSS) */
   --moss: #4a5e3a;
@@ -52,12 +51,9 @@
   --brand-theme-color: #3d2b1a;
 
   /* ═══ ALPHA PALETTE ═══ */
-  --coffee-a8: rgba(139, 94, 60, 0.08);
-  --coffee-a10: rgba(139, 94, 60, 0.10);
-  --coffee-a12: rgba(139, 94, 60, 0.12);
-  --coffee-a15: rgba(139, 94, 60, 0.15);
-  --coffee-a20: rgba(139, 94, 60, 0.20);
   --slate-a8: rgba(124, 152, 179, 0.08);
+  --slate-a10: rgba(124, 152, 179, 0.10);
+  --slate-a12: rgba(124, 152, 179, 0.12);
   --slate-a15: rgba(124, 152, 179, 0.15);
   --slate-a20: rgba(124, 152, 179, 0.20);
   --slate-a30: rgba(124, 152, 179, 0.30);
@@ -86,7 +82,7 @@
   /* ═══ SEMANTIC — COLORS ═══ */
   --color-brand-primary: var(--slate-blue);
   --color-brand-primary-hover: var(--slate-blue-deep);
-  --color-brand-secondary: var(--coffee);
+  --color-brand-secondary: var(--slate-blue-deep);
   --color-brand-muted: var(--parchment);
   --color-brand-quiet: var(--fog);
   --color-state-success: var(--moss);
@@ -97,9 +93,9 @@
   --color-action-text-hover: var(--cream);
   --color-link: var(--slate-blue-deep);
   --color-link-hover: var(--navy);
-  --color-border-subtle: var(--coffee-a8);
-  --color-border-muted: var(--coffee-a10);
-  --color-border-strong: var(--coffee-a20);
+  --color-border-subtle: var(--slate-a8);
+  --color-border-muted: var(--slate-a10);
+  --color-border-strong: var(--slate-a20);
   --color-border-on-dark: var(--slate-a20);
   --color-overlay-nav: var(--black-a72);
   --color-overlay-page: var(--black-a50);
@@ -117,7 +113,7 @@
   --text-body: var(--charcoal);
   --text-heading: var(--bark);
   --text-secondary: var(--coffee-dark);
-  --text-muted: var(--coffee);
+  --text-muted: var(--slate-blue-deep);
   --text-accent: var(--slate-blue);
   --color-title-accent: var(--coffee-dark); /* accent words and labels in titles, light backgrounds */
   --color-title-accent-on-dark: var(--cream); /* the same, on dark backgrounds */
@@ -346,7 +342,7 @@
   --focus-ring-offset: 2px;
 
   /* ═══ SHADOWS, additions ═══ */
-  --shadow-focus: 0 0 0 3px var(--coffee-a15);
+  --shadow-focus: 0 0 0 3px var(--slate-a15);
   --shadow-art: 0 20px 50px var(--shadow-a15);
   --shadow-print: 0 30px 60px var(--black-a55);
   --shadow-record: 0 10px 24px var(--ink-a30);
@@ -421,7 +417,7 @@
   --downloads-head-pad: 9.5rem;
   --font-size-downloads-title: clamp(2.6rem, 4.6vw, 3.8rem);
   --shadow-cover-dark: 0 10px 24px var(--black-a45);
-  --downloads-glow: radial-gradient(120% 80% at 85% 0%, var(--coffee-a20), transparent 60%);
+  --downloads-glow: radial-gradient(120% 80% at 85% 0%, var(--slate-a20), transparent 60%);
 
   /* ═══ LAYOUT & COMPONENT SIZES ═══ */
   --nav-height: 61px;

@@ -207,7 +207,7 @@
 .album-hero-info .album-notes-inner {
   margin-top: var(--space-2xl);
   padding-top: var(--space-7xl);
-  border-top: var(--border-width-hair) solid var(--coffee-a10);
+  border-top: var(--border-width-hair) solid var(--slate-a10);
 }
 
 .album-description {
@@ -278,7 +278,7 @@
   font-family: var(--font-body);
   font-size: var(--font-size-base-tight);
   font-weight: var(--weight-medium);
-  color: var(--coffee);
+  color: var(--slate-blue-deep);
   opacity: var(--opacity-95);
   flex-shrink: 0;
   padding-left: var(--space-2xl);
@@ -295,7 +295,7 @@
 
 .album-actions .btn-secondary {
   color: var(--text-heading);
-  border-color: var(--coffee);
+  border-color: var(--slate-blue-deep);
 }
 
 .album-actions .btn-secondary:hover {
@@ -318,7 +318,7 @@
 .album-credits {
   margin-top: var(--space-2xl);
   padding-top: var(--space-2xl);
-  border-top: var(--border-width-hair) solid var(--coffee-a10);
+  border-top: var(--border-width-hair) solid var(--slate-a10);
 }
 
 .album-credits p {

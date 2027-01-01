@@ -205,7 +205,7 @@
 .cart-drawer-footer {
   display: none;
   padding: var(--space-5xl) var(--space-6xl);
-  border-top: var(--border-width-hair) solid var(--coffee-a15);
+  border-top: var(--border-width-hair) solid var(--slate-a15);
 }
 
 .cart-drawer-total {
