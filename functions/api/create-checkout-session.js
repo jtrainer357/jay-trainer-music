@@ -125,6 +125,7 @@ export async function onRequestPost({ request, env }) {
     appendParam(params, "branding_settings[icon][type]", "url");
     appendParam(params, "branding_settings[icon][url]", `${PUBLIC_SITE_URL}/assets/images/apple-touch-icon.png`);
     appendParam(params, "branding_settings[button_color]", "#7c98b3");
+    appendParam(params, "branding_settings[border_style]", "pill");
     appendParam(params, "branding_settings[background_color]", "#f5f0e8");
     appendParam(params, "branding_settings[font_family]", "inter");
     appendParam(params, "payment_intent_data[statement_descriptor_suffix]", "MUSIC");
