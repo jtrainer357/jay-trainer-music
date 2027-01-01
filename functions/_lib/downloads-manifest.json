@@ -1,0 +1,746 @@
+{
+ "a-whisper-of-ruin-deluxe": {
+  "folder": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band",
+  "formats": {
+   "wav": [
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 01 The Southern Winds.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 01 The Southern Winds.wav",
+     "size": 44581416,
+     "crc32": 1800808040
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 02 Alibi.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 02 Alibi.wav",
+     "size": 38797958,
+     "crc32": 1149398994
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 03 Lovely In Black.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 03 Lovely In Black.wav",
+     "size": 81643686,
+     "crc32": 2018436709
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 04 While The World Burns Down.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 04 While The World Burns Down.wav",
+     "size": 76727424,
+     "crc32": 423918326
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 05 Wide Open Eyes.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 05 Wide Open Eyes.wav",
+     "size": 75712950,
+     "crc32": 4160619399
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 06 Blackout Asylum (Part 1).wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 06 Blackout Asylum (Part 1).wav",
+     "size": 66894886,
+     "crc32": 3661549394
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 07 Last December Dance.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 07 Last December Dance.wav",
+     "size": 44469902,
+     "crc32": 3751681459
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 08 By Cover Of A Great Lie.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 08 By Cover Of A Great Lie.wav",
+     "size": 101855018,
+     "crc32": 415696300
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 09 Better To Breathe.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 09 Better To Breathe.wav",
+     "size": 40769378,
+     "crc32": 353395134
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 10 Everything We Never Said.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 10 Everything We Never Said.wav",
+     "size": 54045240,
+     "crc32": 4149865080
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 11 Fractured (Acoustic).wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 11 Fractured (Acoustic).wav",
+     "size": 31676216,
+     "crc32": 1813245922
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 12 Voodoo Child (Live).wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 12 Voodoo Child (Live).wav",
+     "size": 66233482,
+     "crc32": 1552429883
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 13 Better To Breathe (Acoustic).wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 13 Better To Breathe (Acoustic).wav",
+     "size": 30003328,
+     "crc32": 1545692220
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 14 Of The Sun (Live).wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 14 Of The Sun (Live).wav",
+     "size": 58251372,
+     "crc32": 3937585583
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/wav/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 15 Her Mind.wav",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 15 Her Mind.wav",
+     "size": 37125068,
+     "crc32": 1151321982
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/cover.jpg",
+     "name": "cover.jpg",
+     "size": 195277,
+     "crc32": 2936337373
+    }
+   ],
+   "mp3": [
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 01 The Southern Winds.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 01 The Southern Winds.mp3",
+     "size": 10209999,
+     "crc32": 847772620
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 02 Alibi.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 02 Alibi.mp3",
+     "size": 8898639,
+     "crc32": 2449338296
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 03 Lovely In Black.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 03 Lovely In Black.mp3",
+     "size": 11467025,
+     "crc32": 3242900260
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 04 While The World Burns Down.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 04 While The World Burns Down.mp3",
+     "size": 10784476,
+     "crc32": 1435355750
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 05 Wide Open Eyes.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 05 Wide Open Eyes.mp3",
+     "size": 10643344,
+     "crc32": 3125508159
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 06 Blackout Asylum (Part 1).mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 06 Blackout Asylum (Part 1).mp3",
+     "size": 9419354,
+     "crc32": 1339414686
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 07 Last December Dance.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 07 Last December Dance.mp3",
+     "size": 10134780,
+     "crc32": 3093572112
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 08 By Cover Of A Great Lie.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 08 By Cover Of A Great Lie.mp3",
+     "size": 14274073,
+     "crc32": 3497676322
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 09 Better To Breathe.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 09 Better To Breathe.mp3",
+     "size": 9295725,
+     "crc32": 3808927530
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 10 Everything We Never Said.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 10 Everything We Never Said.mp3",
+     "size": 12356225,
+     "crc32": 2667603779
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 11 Fractured (Acoustic).mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 11 Fractured (Acoustic).mp3",
+     "size": 7284287,
+     "crc32": 2368861630
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 12 Voodoo Child (Live).mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 12 Voodoo Child (Live).mp3",
+     "size": 15119975,
+     "crc32": 149042969
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 13 Better To Breathe (Acoustic).mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 13 Better To Breathe (Acoustic).mp3",
+     "size": 6904997,
+     "crc32": 521542834
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 14 Of The Sun (Live).mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 14 Of The Sun (Live).mp3",
+     "size": 13310210,
+     "crc32": 2939699514
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/mp3/A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 15 Her Mind.mp3",
+     "name": "A Whisper Of Ruin (Deluxe Edition) - Jay Trainer Band - 15 Her Mind.mp3",
+     "size": 8519344,
+     "crc32": 2051421076
+    },
+    {
+     "key": "a-whisper-of-ruin-deluxe/cover.jpg",
+     "name": "cover.jpg",
+     "size": 195277,
+     "crc32": 2936337373
+    }
+   ]
+  }
+ },
+ "lifeline": {
+  "folder": "Jay Trainer - Lifeline",
+  "formats": {
+   "wav": [
+    {
+     "key": "lifeline/wav/Jay Trainer - Lifeline.wav",
+     "name": "Jay Trainer - Lifeline.wav",
+     "size": 65705582,
+     "crc32": 3808712185
+    },
+    {
+     "key": "lifeline/cover.jpg",
+     "name": "cover.jpg",
+     "size": 310152,
+     "crc32": 3418715567
+    }
+   ],
+   "mp3": [
+    {
+     "key": "lifeline/mp3/Jay Trainer - Lifeline.mp3",
+     "name": "Jay Trainer - Lifeline.mp3",
+     "size": 9292865,
+     "crc32": 2829459697
+    },
+    {
+     "key": "lifeline/cover.jpg",
+     "name": "cover.jpg",
+     "size": 310152,
+     "crc32": 3418715567
+    }
+   ]
+  }
+ },
+ "last-days-of-summer": {
+  "folder": "Jay Trainer Band - Last Days Of Summer",
+  "formats": {
+   "wav": [
+    {
+     "key": "last-days-of-summer/wav/Jay Trainer Band - Last Days Of Summer.wav",
+     "name": "Jay Trainer Band - Last Days Of Summer.wav",
+     "size": 64447004,
+     "crc32": 4116808923
+    },
+    {
+     "key": "last-days-of-summer/cover.jpg",
+     "name": "cover.jpg",
+     "size": 558742,
+     "crc32": 1251085648
+    }
+   ],
+   "mp3": [
+    {
+     "key": "last-days-of-summer/mp3/Jay Trainer Band - Last Days Of Summer.mp3",
+     "name": "Jay Trainer Band - Last Days Of Summer.mp3",
+     "size": 9273641,
+     "crc32": 1759980212
+    },
+    {
+     "key": "last-days-of-summer/cover.jpg",
+     "name": "cover.jpg",
+     "size": 558742,
+     "crc32": 1251085648
+    }
+   ]
+  }
+ },
+ "the-southern-winds": {
+  "folder": "Jay Trainer - The Southern Winds (East Coast Mix)",
+  "formats": {
+   "wav": [
+    {
+     "key": "the-southern-winds/wav/Jay Trainer - The Southern Winds (East Coast Mix).wav",
+     "name": "Jay Trainer - The Southern Winds (East Coast Mix).wav",
+     "size": 37088944,
+     "crc32": 762397092
+    },
+    {
+     "key": "the-southern-winds/cover.jpg",
+     "name": "cover.jpg",
+     "size": 218423,
+     "crc32": 2572994856
+    }
+   ],
+   "mp3": [
+    {
+     "key": "the-southern-winds/mp3/Jay Trainer - The Southern Winds (East Coast Mix).mp3",
+     "name": "Jay Trainer - The Southern Winds (East Coast Mix).mp3",
+     "size": 8528091,
+     "crc32": 1492093292
+    },
+    {
+     "key": "the-southern-winds/cover.jpg",
+     "name": "cover.jpg",
+     "size": 218423,
+     "crc32": 2572994856
+    }
+   ]
+  }
+ },
+ "blackout-asylum": {
+  "folder": "Jay Trainer - Blackout Asylum (Remastered)",
+  "formats": {
+   "wav": [
+    {
+     "key": "blackout-asylum/wav/Jay Trainer - Blackout Asylum (Remastered) - 01 The Clearing.wav",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 01 The Clearing.wav",
+     "size": 68516354,
+     "crc32": 147875533
+    },
+    {
+     "key": "blackout-asylum/wav/Jay Trainer - Blackout Asylum (Remastered) - 02 Born Under A Bad Sign.wav",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 02 Born Under A Bad Sign.wav",
+     "size": 86363504,
+     "crc32": 160086527
+    },
+    {
+     "key": "blackout-asylum/wav/Jay Trainer - Blackout Asylum (Remastered) - 03 Begun Today.wav",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 03 Begun Today.wav",
+     "size": 95545256,
+     "crc32": 467429211
+    },
+    {
+     "key": "blackout-asylum/wav/Jay Trainer - Blackout Asylum (Remastered) - 04 Same As A Poor Man.wav",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 04 Same As A Poor Man.wav",
+     "size": 84284534,
+     "crc32": 1807751832
+    },
+    {
+     "key": "blackout-asylum/wav/Jay Trainer - Blackout Asylum (Remastered) - 05 Of What Is Soon To Come.wav",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 05 Of What Is Soon To Come.wav",
+     "size": 102104978,
+     "crc32": 149294337
+    },
+    {
+     "key": "blackout-asylum/cover.jpg",
+     "name": "cover.jpg",
+     "size": 245581,
+     "crc32": 3327527538
+    }
+   ],
+   "mp3": [
+    {
+     "key": "blackout-asylum/mp3/Jay Trainer - Blackout Asylum (Remastered) - 01 The Clearing.mp3",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 01 The Clearing.mp3",
+     "size": 9665340,
+     "crc32": 4254705670
+    },
+    {
+     "key": "blackout-asylum/mp3/Jay Trainer - Blackout Asylum (Remastered) - 02 Born Under A Bad Sign.mp3",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 02 Born Under A Bad Sign.mp3",
+     "size": 12144069,
+     "crc32": 2621528297
+    },
+    {
+     "key": "blackout-asylum/mp3/Jay Trainer - Blackout Asylum (Remastered) - 03 Begun Today.mp3",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 03 Begun Today.mp3",
+     "size": 13419899,
+     "crc32": 909455347
+    },
+    {
+     "key": "blackout-asylum/mp3/Jay Trainer - Blackout Asylum (Remastered) - 04 Same As A Poor Man.mp3",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 04 Same As A Poor Man.mp3",
+     "size": 11855106,
+     "crc32": 4167112319
+    },
+    {
+     "key": "blackout-asylum/mp3/Jay Trainer - Blackout Asylum (Remastered) - 05 Of What Is Soon To Come.mp3",
+     "name": "Jay Trainer - Blackout Asylum (Remastered) - 05 Of What Is Soon To Come.mp3",
+     "size": 14330951,
+     "crc32": 1156583237
+    },
+    {
+     "key": "blackout-asylum/cover.jpg",
+     "name": "cover.jpg",
+     "size": 245581,
+     "crc32": 3327527538
+    }
+   ]
+  }
+ },
+ "den-of-thieves": {
+  "folder": "Jay Trainer - Den Of Thieves",
+  "formats": {
+   "wav": [
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 01 My Wide Open Eyes.wav",
+     "name": "Jay Trainer - Den Of Thieves - 01 My Wide Open Eyes.wav",
+     "size": 46922448,
+     "crc32": 4142266916
+    },
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 02 Run Baby Run.wav",
+     "name": "Jay Trainer - Den Of Thieves - 02 Run Baby Run.wav",
+     "size": 53989572,
+     "crc32": 1465176339
+    },
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 03 Ever More.wav",
+     "name": "Jay Trainer - Den Of Thieves - 03 Ever More.wav",
+     "size": 49789844,
+     "crc32": 998926095
+    },
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 04 Imagine.wav",
+     "name": "Jay Trainer - Den Of Thieves - 04 Imagine.wav",
+     "size": 29128524,
+     "crc32": 3391861679
+    },
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 05 Better To Breathe (Acoustic).wav",
+     "name": "Jay Trainer - Den Of Thieves - 05 Better To Breathe (Acoustic).wav",
+     "size": 39083052,
+     "crc32": 810855702
+    },
+    {
+     "key": "den-of-thieves/wav/Jay Trainer - Den Of Thieves - 06 Tiny Chinese (Live).wav",
+     "name": "Jay Trainer - Den Of Thieves - 06 Tiny Chinese (Live).wav",
+     "size": 78086444,
+     "crc32": 250167858
+    },
+    {
+     "key": "den-of-thieves/cover.jpg",
+     "name": "cover.jpg",
+     "size": 326621,
+     "crc32": 1896123828
+    }
+   ],
+   "mp3": [
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 01 My Wide Open Eyes.mp3",
+     "name": "Jay Trainer - Den Of Thieves - 01 My Wide Open Eyes.mp3",
+     "size": 10820538,
+     "crc32": 893628519
+    },
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 02 Run Baby Run.mp3",
+     "name": "Jay Trainer - Den Of Thieves - 02 Run Baby Run.mp3",
+     "size": 12423407,
+     "crc32": 1617901697
+    },
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 03 Ever More.mp3",
+     "name": "Jay Trainer - Den Of Thieves - 03 Ever More.mp3",
+     "size": 11471502,
+     "crc32": 2860648256
+    },
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 04 Imagine.mp3",
+     "name": "Jay Trainer - Den Of Thieves - 04 Imagine.mp3",
+     "size": 6786177,
+     "crc32": 1731951312
+    },
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 05 Better To Breathe (Acoustic).mp3",
+     "name": "Jay Trainer - Den Of Thieves - 05 Better To Breathe (Acoustic).mp3",
+     "size": 9043178,
+     "crc32": 1190287789
+    },
+    {
+     "key": "den-of-thieves/mp3/Jay Trainer - Den Of Thieves - 06 Tiny Chinese (Live).mp3",
+     "name": "Jay Trainer - Den Of Thieves - 06 Tiny Chinese (Live).mp3",
+     "size": 17887185,
+     "crc32": 1638135964
+    },
+    {
+     "key": "den-of-thieves/cover.jpg",
+     "name": "cover.jpg",
+     "size": 326621,
+     "crc32": 1896123828
+    }
+   ]
+  }
+ },
+ "of-the-sun": {
+  "folder": "Jay Trainer - Of The Sun",
+  "formats": {
+   "wav": [
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 01 Better To Breathe.wav",
+     "name": "Jay Trainer - Of The Sun - 01 Better To Breathe.wav",
+     "size": 40428572,
+     "crc32": 3357403468
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 02 Witness.wav",
+     "name": "Jay Trainer - Of The Sun - 02 Witness.wav",
+     "size": 51040796,
+     "crc32": 3505168186
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 03 Ever More.wav",
+     "name": "Jay Trainer - Of The Sun - 03 Ever More.wav",
+     "size": 37013468,
+     "crc32": 1568043564
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 04 Tom Smith Program.wav",
+     "name": "Jay Trainer - Of The Sun - 04 Tom Smith Program.wav",
+     "size": 45635900,
+     "crc32": 754378111
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 05 Of The Sun.wav",
+     "name": "Jay Trainer - Of The Sun - 05 Of The Sun.wav",
+     "size": 48987500,
+     "crc32": 2667918560
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 06 By Cover of a Great Lie.wav",
+     "name": "Jay Trainer - Of The Sun - 06 By Cover of a Great Lie.wav",
+     "size": 45003212,
+     "crc32": 3006560507
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 07 Soulful Rights, Soulful Days.wav",
+     "name": "Jay Trainer - Of The Sun - 07 Soulful Rights, Soulful Days.wav",
+     "size": 65830172,
+     "crc32": 2883000947
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 08 It's Not My Cross to Bear.wav",
+     "name": "Jay Trainer - Of The Sun - 08 It's Not My Cross to Bear.wav",
+     "size": 81854348,
+     "crc32": 3489910103
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 09 Fractured.wav",
+     "name": "Jay Trainer - Of The Sun - 09 Fractured.wav",
+     "size": 54211292,
+     "crc32": 2502129525
+    },
+    {
+     "key": "of-the-sun/wav/Jay Trainer - Of The Sun - 10 The Evening Wore On.wav",
+     "name": "Jay Trainer - Of The Sun - 10 The Evening Wore On.wav",
+     "size": 72606284,
+     "crc32": 3950079429
+    },
+    {
+     "key": "of-the-sun/cover.jpg",
+     "name": "cover.jpg",
+     "size": 314487,
+     "crc32": 1565123148
+    }
+   ],
+   "mp3": [
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 01 Better To Breathe.mp3",
+     "name": "Jay Trainer - Of The Sun - 01 Better To Breathe.mp3",
+     "size": 9387547,
+     "crc32": 3011284801
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 02 Witness.mp3",
+     "name": "Jay Trainer - Of The Sun - 02 Witness.mp3",
+     "size": 11793937,
+     "crc32": 398619818
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 03 Ever More.mp3",
+     "name": "Jay Trainer - Of The Sun - 03 Ever More.mp3",
+     "size": 8613270,
+     "crc32": 2100684784
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 04 Tom Smith Program.mp3",
+     "name": "Jay Trainer - Of The Sun - 04 Tom Smith Program.mp3",
+     "size": 10568282,
+     "crc32": 3664586226
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 05 Of The Sun.mp3",
+     "name": "Jay Trainer - Of The Sun - 05 Of The Sun.mp3",
+     "size": 11327916,
+     "crc32": 3800018893
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 06 By Cover of a Great Lie.mp3",
+     "name": "Jay Trainer - Of The Sun - 06 By Cover of a Great Lie.mp3",
+     "size": 10425137,
+     "crc32": 739088540
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 07 Soulful Rights, Soulful Days.mp3",
+     "name": "Jay Trainer - Of The Sun - 07 Soulful Rights, Soulful Days.mp3",
+     "size": 15148081,
+     "crc32": 3187175375
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 08 It's Not My Cross to Bear.mp3",
+     "name": "Jay Trainer - Of The Sun - 08 It's Not My Cross to Bear.mp3",
+     "size": 18781188,
+     "crc32": 3435357290
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 09 Fractured.mp3",
+     "name": "Jay Trainer - Of The Sun - 09 Fractured.mp3",
+     "size": 12512829,
+     "crc32": 4263578085
+    },
+    {
+     "key": "of-the-sun/mp3/Jay Trainer - Of The Sun - 10 The Evening Wore On.mp3",
+     "name": "Jay Trainer - Of The Sun - 10 The Evening Wore On.mp3",
+     "size": 16684072,
+     "crc32": 3857615727
+    },
+    {
+     "key": "of-the-sun/cover.jpg",
+     "name": "cover.jpg",
+     "size": 314487,
+     "crc32": 1565123148
+    }
+   ]
+  }
+ },
+ "the-waking-hours": {
+  "folder": "Jay Trainer - The Waking Hours",
+  "formats": {
+   "wav": [
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 01 Maybe Off to Wonder.wav",
+     "name": "Jay Trainer - The Waking Hours - 01 Maybe Off to Wonder.wav",
+     "size": 44603372,
+     "crc32": 3072586173
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 02 Tiny Chinese.wav",
+     "name": "Jay Trainer - The Waking Hours - 02 Tiny Chinese.wav",
+     "size": 55918844,
+     "crc32": 1326461098
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 03 Tinseltown.wav",
+     "name": "Jay Trainer - The Waking Hours - 03 Tinseltown.wav",
+     "size": 48726428,
+     "crc32": 1196355766
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 04 In The Waking Hours.wav",
+     "name": "Jay Trainer - The Waking Hours - 04 In The Waking Hours.wav",
+     "size": 67255484,
+     "crc32": 373161520
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 05 A Knight, Death and the Devil.wav",
+     "name": "Jay Trainer - The Waking Hours - 05 A Knight, Death and the Devil.wav",
+     "size": 47216444,
+     "crc32": 4122997754
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 06 Fractured (Live).wav",
+     "name": "Jay Trainer - The Waking Hours - 06 Fractured (Live).wav",
+     "size": 50652716,
+     "crc32": 3828327515
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 07 August Brings (Live).wav",
+     "name": "Jay Trainer - The Waking Hours - 07 August Brings (Live).wav",
+     "size": 56189324,
+     "crc32": 865907680
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 08 Tiny Chinese (Live).wav",
+     "name": "Jay Trainer - The Waking Hours - 08 Tiny Chinese (Live).wav",
+     "size": 78086444,
+     "crc32": 250167858
+    },
+    {
+     "key": "the-waking-hours/wav/Jay Trainer - The Waking Hours - 09 Voodoo Child (Live).wav",
+     "name": "Jay Trainer - The Waking Hours - 09 Voodoo Child (Live).wav",
+     "size": 68055164,
+     "crc32": 2631060614
+    },
+    {
+     "key": "the-waking-hours/cover.jpg",
+     "name": "cover.jpg",
+     "size": 60297,
+     "crc32": 2457834790
+    }
+   ],
+   "mp3": [
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 01 Maybe Off to Wonder.mp3",
+     "name": "Jay Trainer - The Waking Hours - 01 Maybe Off to Wonder.mp3",
+     "size": 10167076,
+     "crc32": 1375857046
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 02 Tiny Chinese.mp3",
+     "name": "Jay Trainer - The Waking Hours - 02 Tiny Chinese.mp3",
+     "size": 12733338,
+     "crc32": 3790750241
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 03 Tinseltown.mp3",
+     "name": "Jay Trainer - The Waking Hours - 03 Tinseltown.mp3",
+     "size": 11102250,
+     "crc32": 395507240
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 04 In The Waking Hours.mp3",
+     "name": "Jay Trainer - The Waking Hours - 04 In The Waking Hours.mp3",
+     "size": 15303794,
+     "crc32": 111753733
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 05 A Knight, Death and the Devil.mp3",
+     "name": "Jay Trainer - The Waking Hours - 05 A Knight, Death and the Devil.mp3",
+     "size": 10759543,
+     "crc32": 927220329
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 06 Fractured (Live).mp3",
+     "name": "Jay Trainer - The Waking Hours - 06 Fractured (Live).mp3",
+     "size": 11539024,
+     "crc32": 707600413
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 07 August Brings (Live).mp3",
+     "name": "Jay Trainer - The Waking Hours - 07 August Brings (Live).mp3",
+     "size": 12793950,
+     "crc32": 2743120455
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 08 Tiny Chinese (Live).mp3",
+     "name": "Jay Trainer - The Waking Hours - 08 Tiny Chinese (Live).mp3",
+     "size": 17759304,
+     "crc32": 189034150
+    },
+    {
+     "key": "the-waking-hours/mp3/Jay Trainer - The Waking Hours - 09 Voodoo Child (Live).mp3",
+     "name": "Jay Trainer - The Waking Hours - 09 Voodoo Child (Live).mp3",
+     "size": 15484561,
+     "crc32": 1304830563
+    },
+    {
+     "key": "the-waking-hours/cover.jpg",
+     "name": "cover.jpg",
+     "size": 60297,
+     "crc32": 2457834790
+    }
+   ]
+  }
+ }
+}

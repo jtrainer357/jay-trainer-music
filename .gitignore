@@ -32,3 +32,4 @@ Jay Trainer Site Inspiration Images/
 
 # Private local working files that must not be deployed or pushed
 private/
+exports/downloads/

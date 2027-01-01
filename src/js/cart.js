@@ -342,13 +342,43 @@
     }
   }
 
+  // Thank-you page: the server checks the order with Stripe and returns fresh signed download links.
+  async function loadDownloads(sessionId) {
+    const box = document.getElementById('successDownloads');
+    const list = document.getElementById('successDownloadList');
+    const text = document.getElementById('successText');
+    if (!sessionId || !box || !list) return;
+    try {
+      const res = await fetch(`/api/downloads?session_id=${encodeURIComponent(sessionId)}`);
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'failed');
+      if (data.status === 'pending') {
+        text.textContent = 'Your payment is still processing. Refresh this page in a minute and your downloads will be here.';
+        return;
+      }
+      if (!data.releases.length) return;
+      list.innerHTML = data.releases.map(r => `
+        <li class="success-download">
+          <span class="success-download-title">${esc(r.title)}</span>
+          <span class="success-download-links">
+            <a class="btn-primary" href="${esc(r.mp3)}" download>MP3</a>
+            <a class="btn-secondary" href="${esc(r.wav)}" download>WAV</a>
+          </span>
+        </li>`).join('');
+      box.hidden = false;
+    } catch {
+      text.textContent = 'Your order went through, but your downloads did not load. Refresh this page, or reach out on the contact page and Jay will sort it out.';
+    }
+  }
+
   // Initialize
   window.cart = new Cart();
 
   const params = new URLSearchParams(window.location.search);
   if (window.location.pathname.startsWith('/cart/success')) {
-    // Paid: empty the cart so nobody buys the same thing twice.
+    // Paid: empty the cart so nobody buys the same thing twice, then show any downloads.
     window.cart.clear();
+    loadDownloads(params.get('session_id'));
   } else if (params.get('cart') === 'open' || window.location.pathname === '/cart/') {
     // Cancelled at Stripe, or the no-JS cart link: show the cart right away.
     window.cart.openDrawer();
