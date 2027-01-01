@@ -3,7 +3,7 @@ title: "The Gear Behind the Sound: Recording Guitar and Voice"
 date: 2026-04-18
 excerpt: "What I use, plus the practical stuff about mic placement, your recording space and tracking voice and guitar together."
 description: "Pittsburgh guitarist and songwriter Jay Trainer on recording voice and guitar: mic placement, setting up your space, live takes and light mixing."
-featureImage: "/assets/images/blog/microphone-lamp.jpg"
+featureImage: "/assets/images/blog/record-needle.jpg"
 tldr: "You can record voice and guitar with one good mic, a two-input interface, a DAW and headphones. Spend your time on mic placement and the take, and keep the mix light."
 keywords: ["Pittsburgh guitarist", "Pittsburgh songwriter", "recording acoustic guitar at home", "home studio singer-songwriter", "DIY music recording", "recording voice and guitar together"]
 ---

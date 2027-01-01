@@ -3,7 +3,7 @@ title: "The Making of the Deluxe Edition"
 date: 2026-01-24
 excerpt: "Two acoustic takes, two live cuts and a closer called Her Mind. Here's what's on the Deluxe Edition of A Whisper Of Ruin, and what I can tell you about each one."
 description: "Jay Trainer, a Pittsburgh guitarist and songwriter, on the acoustic takes, live cuts and closing song of A Whisper Of Ruin, Deluxe Edition (2019)."
-featureImage: "/assets/images/blog/firelight-armchair.jpg"
+featureImage: "/assets/images/blog/snow-tavern.jpg"
 keywords: ["A Whisper Of Ruin", "deluxe edition", "Jay Trainer", "Pittsburgh songwriter", "live recordings", "acoustic versions"]
 ---
 
