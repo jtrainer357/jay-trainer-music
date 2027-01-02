@@ -26,17 +26,10 @@
   /* SUBTLE STAIN TEXTURE */
   .page-stain {
     position: fixed;
-    top: -20%;
-    right: -20%;
-    left: auto;
-    bottom: auto;
-    width: 80%;
-    height: 80%;
+    /* Full screen, edge to edge, so no crop line can show on any size. */
+    inset: 0;
     z-index: var(--z-base);
     background: var(--media-stain) center / cover no-repeat;
-    /* Feather every edge so the image's crop line never shows (it did on phones). */
-    -webkit-mask-image: radial-gradient(closest-side, black 55%, transparent);
-    mask-image: radial-gradient(closest-side, black 55%, transparent);
     mix-blend-mode: multiply;
     opacity: var(--opacity-70);
     pointer-events: none;
