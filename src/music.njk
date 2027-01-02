@@ -52,7 +52,15 @@ permalink: /music/
     {% endfor %}
     {% for item in merch %}
       {% if item.type == "digital" %}
-        {% include "partials/merch-card.njk" %}
+      <div class="music-card reveal">
+        <img src="{{ item.image }}" alt="{{ item.name }}" class="card-cover" loading="lazy">
+        <div class="card-type">Bundle · 2006 to 2023</div>
+        <div class="card-title">{{ item.name }}</div>
+        <div class="card-sub">{{ item.detail }}</div>
+        <div class="card-actions">
+          <button class="card-btn card-btn-dl add-to-cart-btn" data-name="{{ item.name }}" data-price="{{ item.stripePrice }}" data-display-price="{{ item.price }}" data-image="{{ item.image }}" data-type="{{ item.type }}" data-slug="{{ item.slug }}">Add To Cart ({{ item.price }})</button>
+        </div>
+      </div>
       {% endif %}
     {% endfor %}
   </div>

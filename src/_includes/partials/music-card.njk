@@ -23,5 +23,8 @@
   {% endif %}
   <div class="card-actions">
     <a href="/music/{{ r.slug }}/" class="card-btn card-btn-listen">Listen</a>
+    {% if r.stripePrice %}
+    <button class="card-btn card-btn-dl add-to-cart-btn" data-name="{{ r.title }}" data-price="{{ r.stripePrice }}" data-display-price="{{ r.price }}" data-image="{{ r.coverArt }}" data-type="music">Add To Cart ({{ r.price }})</button>
+    {% endif %}
   </div>
 </div>
