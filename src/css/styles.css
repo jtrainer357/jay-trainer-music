@@ -34,6 +34,9 @@
     height: 80%;
     z-index: var(--z-base);
     background: var(--media-stain) center / cover no-repeat;
+    /* Feather every edge so the image's crop line never shows (it did on phones). */
+    -webkit-mask-image: radial-gradient(closest-side, black 55%, transparent);
+    mask-image: radial-gradient(closest-side, black 55%, transparent);
     mix-blend-mode: multiply;
     opacity: var(--opacity-70);
     pointer-events: none;
@@ -349,7 +352,9 @@
     .hero-video-controls {
       right: var(--space-md);
       bottom: auto;
-      top: calc(var(--nav-height) + var(--hero-video-height) - var(--hero-controls-offset));
+      /* Straddle the video's bottom edge: half on, half off */
+      top: calc(var(--nav-height) + var(--hero-video-height));
+      transform: translateY(-50%);
     }
     .hvc-label { display: none; }
   }
