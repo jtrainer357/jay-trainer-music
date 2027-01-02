@@ -198,9 +198,10 @@
 {% endif %}
 {% endif %}
 
-{# ─── MERCH PAGE: Product + Offers ─── #}
-{% if page.url == "/merch/" %}
+{# ─── MERCH PAGE: Product + Offers (the discography is sold on /music/) ─── #}
+{% if page.url == "/merch/" or page.url == "/music/" %}
 {% for item in merch %}
+{% if (item.type == "digital") == (page.url == "/music/") %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -217,10 +218,11 @@
     "price": "{{ item.price | replace('$', '') }}",
     "priceCurrency": "USD",
     "availability": "https://schema.org/InStock",
-    "url": "{{ site.url }}/merch/"
+    "url": "{{ site.url }}{{ page.url }}"
   }
 }
 </script>
+{% endif %}
 {% endfor %}
 {% endif %}
 

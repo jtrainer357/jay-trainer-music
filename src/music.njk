@@ -50,6 +50,11 @@ permalink: /music/
         {% include "partials/music-card.njk" %}
       {% endif %}
     {% endfor %}
+    {% for item in merch %}
+      {% if item.type == "digital" %}
+        {% include "partials/merch-card.njk" %}
+      {% endif %}
+    {% endfor %}
   </div>
 </div>
 

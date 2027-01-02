@@ -1,25 +1,13 @@
 const PUBLIC_SITE_URL = "https://jaytrainermusic.com";
 
-const PRODUCT_CATALOG = {
-  "price_1TbO6UEOkdyXiRRF5ltDX7zV": {
-    name: "Blackout Asylum - Poster",
-    unitAmount: 1499,
-    image: "/assets/images/poster-blackout-asylum.jpg",
-    type: "physical",
-  },
-  "price_1TbO6VEOkdyXiRRFLlIK8ABn": {
-    name: "Jay Trainer - T-Shirt",
-    unitAmount: 1699,
-    image: "/assets/images/tshirt-blackout-asylum.jpg",
-    type: "physical",
-  },
-  "price_1TbO6VEOkdyXiRRFQIt1Naie": {
-    name: "Full Digital Discography",
-    unitAmount: 9900,
-    image: "/assets/images/full-discography-covers.jpg",
-    type: "digital",
-  },
-};
+import { CATALOG as PRODUCT_CATALOG, printfulItem } from "../_lib/merch.js";
+
+// The pre-Printful poster and shirt. Old carts may still hold them; refuse rather than sell
+// something nobody will print.
+const RETIRED_PRICE_IDS = new Set(["price_1TbO6UEOkdyXiRRF5ltDX7zV", "price_1TbO6VEOkdyXiRRFLlIK8ABn"]);
+
+const SHIPPING_CENTS = 599;
+const FREE_SHIPPING_FROM_CENTS = 5000;
 
 const PHYSICAL_PRICE_IDS = new Set(
   Object.entries(PRODUCT_CATALOG)
@@ -111,9 +99,22 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "No items provided" }, 400);
     }
 
-    const invalidItem = items.find((item) => !item.priceId || !item.priceId.startsWith("price_"));
+    const invalidItem = items.find(
+      (item) =>
+        typeof item.priceId !== "string" ||
+        RETIRED_PRICE_IDS.has(item.priceId) ||
+        !(PRODUCT_CATALOG[item.priceId] || item.priceId.startsWith("price_"))
+    );
     if (invalidItem) {
       return json({ error: "Invalid item price" }, 400);
+    }
+
+    // Printed merch must name a size and color we actually stock, or Printful can't make it.
+    const unprintable = items.find(
+      (item) => PRODUCT_CATALOG[item.priceId]?.printful && !printfulItem(PRODUCT_CATALOG[item.priceId], item.options)
+    );
+    if (unprintable) {
+      return json({ error: "Pick a size and color for every shirt" }, 400);
     }
 
     const params = new URLSearchParams();
@@ -152,6 +153,13 @@ export async function onRequestPost({ request, env }) {
 
     items.forEach((item, index) => appendLineItem(params, item, index));
 
+    // What the webhook sends to Printful, one key per printed line: priceId|color|size|qty.
+    items.forEach((item, index) => {
+      if (!PRODUCT_CATALOG[item.priceId]?.printful) return;
+      const { color = "", size = "" } = item.options || {};
+      appendParam(params, `metadata[pf_${index}]`, [item.priceId, color, size, cleanQuantity(item)].join("|"));
+    });
+
     const hasPhysicalItems = items.some(
       (item) => item.type === "physical" || PHYSICAL_PRICE_IDS.has(item.priceId)
     );
@@ -159,6 +167,22 @@ export async function onRequestPost({ request, env }) {
     if (hasPhysicalItems) {
       appendParam(params, "shipping_address_collection[allowed_countries][0]", "US");
       appendParam(params, "phone_number_collection[enabled]", "true");
+
+      const merchCents = items.reduce(
+        (sum, item) =>
+          PHYSICAL_PRICE_IDS.has(item.priceId) ? sum + PRODUCT_CATALOG[item.priceId].unitAmount * cleanQuantity(item) : sum,
+        0
+      );
+      const free = merchCents >= FREE_SHIPPING_FROM_CENTS;
+      const rate = "shipping_options[0][shipping_rate_data]";
+      appendParam(params, `${rate}[type]`, "fixed_amount");
+      appendParam(params, `${rate}[fixed_amount][amount]`, free ? 0 : SHIPPING_CENTS);
+      appendParam(params, `${rate}[fixed_amount][currency]`, "usd");
+      appendParam(params, `${rate}[display_name]`, free ? "Free shipping (orders over $50)" : "Standard shipping");
+      appendParam(params, `${rate}[delivery_estimate][minimum][unit]`, "business_day");
+      appendParam(params, `${rate}[delivery_estimate][minimum][value]`, 5);
+      appendParam(params, `${rate}[delivery_estimate][maximum][unit]`, "business_day");
+      appendParam(params, `${rate}[delivery_estimate][maximum][value]`, 12);
     }
 
     const response = await fetch("https://api.stripe.com/v1/checkout/sessions", {

@@ -1,25 +1,176 @@
 [
   {
-    "name": "Blackout Asylum Poster",
-    "slug": "blackout-asylum-poster",
-    "detail": "12\" x 18\"",
-    "price": "$14.99",
-    "stripePrice": "price_1TbO6UEOkdyXiRRF5ltDX7zV",
-    "image": "/assets/images/poster-blackout-asylum.jpg",
-    "bandcampUrl": "https://jaytrainer.bandcamp.com/album/blackout-asylum-remastered",
-    "type": "physical"
-  },
-  {
-    "name": "Jay Trainer T-Shirt",
-    "slug": "jay-trainer-tshirt",
-    "detail": "Grey, Black, or White",
-    "price": "$16.99",
-    "stripePrice": "price_1TbO6VEOkdyXiRRFLlIK8ABn",
-    "image": "/assets/images/tshirt-blackout-asylum.jpg",
-    "bandcampUrl": "https://jaytrainer.bandcamp.com/album/blackout-asylum-remastered",
+    "name": "A Whisper Of Ruin T-Shirt",
+    "slug": "whisper-of-ruin-tee",
+    "detail": "Black tee · Cover art by Shawn Cook",
+    "price": "$28",
+    "stripePrice": "merch_whisper-of-ruin-tee",
+    "image": "/assets/images/merch/whisper-of-ruin-tee.jpg",
     "type": "physical",
     "sizes": ["S", "M", "L", "XL", "2XL"],
-    "colors": ["Grey", "Black", "White"]
+    "colors": ["Black"],
+    "printful": {
+      "width": 1650,
+      "height": 1529,
+      "top": 150,
+      "colors": {
+        "Black": {
+          "file": 1166016405,
+          "variants": [4016, 4017, 4018, 4019, 4020]
+        }
+      }
+    }
+  },
+  {
+    "name": "Jay Trainer Wordmark T-Shirt",
+    "slug": "wordmark-tee",
+    "detail": "Black or Natural",
+    "price": "$28",
+    "stripePrice": "merch_wordmark-tee",
+    "image": "/assets/images/merch/wordmark-tee.jpg",
+    "type": "physical",
+    "sizes": ["S", "M", "L", "XL", "2XL"],
+    "colors": ["Black", "Natural"],
+    "printful": {
+      "width": 1500,
+      "height": 427,
+      "top": 450,
+      "colors": {
+        "Black": {
+          "file": 1165990756,
+          "variants": [4016, 4017, 4018, 4019, 4020]
+        },
+        "Natural": {
+          "file": 1165990019,
+          "variants": [14682, 14683, 14684, 14685, 14686]
+        }
+      }
+    }
+  },
+  {
+    "name": "Last Days Of Summer Poster",
+    "slug": "ldos-poster",
+    "detail": "11\" x 17\" matte poster",
+    "price": "$20",
+    "stripePrice": "merch_ldos-poster",
+    "image": "/assets/images/merch/ldos-poster.jpg",
+    "type": "physical",
+    "printful": {
+      "variant": 48494,
+      "file": 1165987504
+    }
+  },
+  {
+    "name": "Jay Trainer Portrait T-Shirt",
+    "slug": "portrait-tee",
+    "detail": "Natural, White or Heather Grey",
+    "price": "$28",
+    "stripePrice": "merch_portrait-tee",
+    "image": "/assets/images/merch/portrait-tee.jpg",
+    "type": "physical",
+    "sizes": ["S", "M", "L", "XL", "2XL"],
+    "colors": ["Natural", "White", "Heather Grey"],
+    "printful": {
+      "width": 1800,
+      "height": 2170,
+      "top": 60,
+      "colors": {
+        "Natural": {
+          "file": 1165989042,
+          "variants": [14682, 14683, 14684, 14685, 14686]
+        },
+        "White": {
+          "file": 1165989042,
+          "variants": [4011, 4012, 4013, 4014, 4015]
+        },
+        "Heather Grey": {
+          "file": 1165989042,
+          "variants": [6948, 6949, 6950, 6951, 6952]
+        }
+      }
+    }
+  },
+  {
+    "name": "Jay Trainer Band Logo T-Shirt",
+    "slug": "jtb-logo-tee",
+    "detail": "Heather Grey, Natural or Black",
+    "price": "$28",
+    "stripePrice": "merch_jtb-logo-tee",
+    "image": "/assets/images/merch/jtb-logo-tee.jpg",
+    "type": "physical",
+    "sizes": ["S", "M", "L", "XL", "2XL"],
+    "colors": ["Heather Grey", "Natural", "Black"],
+    "printful": {
+      "width": 1050,
+      "height": 1036,
+      "top": 300,
+      "colors": {
+        "Heather Grey": {
+          "file": 1165991601,
+          "variants": [6948, 6949, 6950, 6951, 6952]
+        },
+        "Natural": {
+          "file": 1165991601,
+          "variants": [14682, 14683, 14684, 14685, 14686]
+        },
+        "Black": {
+          "file": 1165992154,
+          "variants": [4016, 4017, 4018, 4019, 4020]
+        }
+      }
+    }
+  },
+  {
+    "name": "A Whisper Of Ruin Poster",
+    "slug": "whisper-of-ruin-poster",
+    "detail": "12\" x 12\" matte poster · Cover art by Shawn Cook",
+    "price": "$20",
+    "stripePrice": "merch_whisper-of-ruin-poster",
+    "image": "/assets/images/merch/whisper-of-ruin-poster.jpg",
+    "type": "physical",
+    "printful": {
+      "variant": 4464,
+      "file": 1166003572
+    }
+  },
+  {
+    "name": "Blackout Asylum Poster",
+    "slug": "blackout-asylum-poster",
+    "detail": "11\" x 17\" matte poster",
+    "price": "$20",
+    "stripePrice": "merch_blackout-asylum-poster",
+    "image": "/assets/images/merch/blackout-asylum-poster.jpg",
+    "type": "physical",
+    "printful": {
+      "variant": 48494,
+      "file": 1165986127
+    }
+  },
+  {
+    "name": "The Southern Winds Poster",
+    "slug": "southern-winds-poster",
+    "detail": "11\" x 17\" matte poster",
+    "price": "$20",
+    "stripePrice": "merch_southern-winds-poster",
+    "image": "/assets/images/merch/southern-winds-poster.jpg",
+    "type": "physical",
+    "printful": {
+      "variant": 48494,
+      "file": 1165984761
+    }
+  },
+  {
+    "name": "Jay Trainer Band Skull Poster",
+    "slug": "jtb-skull-poster",
+    "detail": "11\" x 17\" matte poster",
+    "price": "$20",
+    "stripePrice": "merch_jtb-skull-poster",
+    "image": "/assets/images/merch/jtb-skull-poster.jpg",
+    "type": "physical",
+    "printful": {
+      "variant": 48494,
+      "file": 1166017161
+    }
   },
   {
     "name": "Full Digital Discography",
@@ -28,7 +179,6 @@
     "price": "$99",
     "stripePrice": "price_1TbO6VEOkdyXiRRFQIt1Naie",
     "image": "/assets/images/full-discography-covers.jpg",
-    "bandcampUrl": "https://jaytrainer.bandcamp.com",
     "type": "digital"
   }
 ]

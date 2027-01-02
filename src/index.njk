@@ -120,11 +120,11 @@ description: "Pittsburgh guitarist and songwriter Jay Trainer plays rock and blu
 <!-- MERCH -->
 <section id="merch">
   <div class="section-label">Shop</div>
-  <h2 class="section-title">Merch & <em>Physical</em></h2>
+  <h2 class="section-title">Shirts and <em>Posters</em></h2>
   <div class="divider"></div>
-  <p class="merch-intro">Posters, shirts and the digital discography from the official Jay Trainer store.</p>
+  <p class="merch-intro">Shirts and posters from the official Jay Trainer store.</p>
   <div class="merch-grid">
-    {% for item in merch %}
+    {% for item in merch | limit(4) %}
       {% include "partials/merch-card.njk" %}
     {% endfor %}
   </div>

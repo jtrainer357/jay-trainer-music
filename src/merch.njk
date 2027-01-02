@@ -1,22 +1,24 @@
 ---
 layout: layouts/base.njk
-title: Merch & Physical
-description: "Shop Jay Trainer merch: posters, apparel and the full digital discography from the Pittsburgh guitarist and songwriter."
+title: Shirts and Posters
+description: "Shop Jay Trainer shirts and posters from the Pittsburgh guitarist and songwriter."
 permalink: /merch/
 ---
 
 <div class="listing-header">
   <img src="{{ site.media.decorative.listingHeader }}" alt="" class="listing-header-bg" loading="eager">
   <div class="section-label">Shop</div>
-  <h1 class="section-title">Merch & <em>Physical</em></h1>
+  <h1 class="section-title">Shirts and <em>Posters</em></h1>
   <div class="divider"></div>
-  <p class="merch-intro">Posters, shirts and the full digital discography, straight from the official Jay Trainer store.</p>
+  <p class="merch-intro">Shirts and posters, straight from the official Jay Trainer store.</p>
 </div>
 
 <div class="listing-content">
   <div class="merch-grid">
     {% for item in merch %}
-      {% include "partials/merch-card.njk" %}
+      {% if item.type != "digital" %}
+        {% include "partials/merch-card.njk" %}
+      {% endif %}
     {% endfor %}
   </div>
 </div>

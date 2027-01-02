@@ -4,6 +4,8 @@
 (function () {
   const STORAGE_KEY = 'jaytrainer_cart';
   const FULL_DISCOGRAPHY_PRICE_ID = 'price_1TbO6VEOkdyXiRRFQIt1Naie';
+  // The pre-Printful poster and shirt; the server refuses them (functions/api/create-checkout-session.js).
+  const RETIRED_PRICE_IDS = ['price_1TbO6UEOkdyXiRRF5ltDX7zV', 'price_1TbO6VEOkdyXiRRFLlIK8ABn'];
   const MAX_QTY = 10; // matches the server cap in functions/api/create-checkout-session.js
 
   const esc = (value = '') => String(value).replace(/[&<>"']/g, c => (
@@ -26,7 +28,7 @@
 
     load() {
       try {
-        return (JSON.parse(localStorage.getItem(STORAGE_KEY)) || []).map(item => (
+        return (JSON.parse(localStorage.getItem(STORAGE_KEY)) || []).filter(item => !RETIRED_PRICE_IDS.includes(item.priceId)).map(item => (
           item.priceId === FULL_DISCOGRAPHY_PRICE_ID
             ? { ...item, displayPrice: '$99' }
             : item

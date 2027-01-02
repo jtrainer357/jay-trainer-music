@@ -26,7 +26,7 @@
         <select data-option-name="color" aria-label="Select shirt color">
           <option value="">Select color</option>
           {% for color in item.colors %}
-          <option value="{{ color }}">{{ color }}</option>
+          <option value="{{ color }}"{% if item.colors | length == 1 %} selected{% endif %}>{{ color }}</option>
           {% endfor %}
         </select>
       </label>

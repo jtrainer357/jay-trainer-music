@@ -1,3 +1,5 @@
+import { CATALOG, printfulItem } from "../_lib/merch.js";
+
 const encoder = new TextEncoder();
 
 const json = (body, status = 200) =>
@@ -80,7 +82,62 @@ const stripeGet = async ({ env, path }) => {
   return response.json();
 };
 
-const sendOrderNotification = async ({ env, session, lineItems }) => {
+// Newer Stripe API versions move shipping under collected_information.
+const shippingOf = (session) => session.collected_information?.shipping_details || session.shipping_details || {};
+
+const printfulFetch = (env, path, init = {}) =>
+  fetch(`https://api.printful.com${path}`, {
+    ...init,
+    headers: { Authorization: `Bearer ${env.PRINTFUL_API_KEY}`, "Content-Type": "application/json" },
+  });
+
+// Paid order with printed merch -> a Printful DRAFT. Drafts cost nothing until Jay confirms
+// them in Printful. Keyed by the Stripe session, so a retried webhook never makes a second one.
+const createPrintfulDraft = async ({ env, session }) => {
+  const metadata = session.metadata || {};
+  const items = Object.keys(metadata)
+    .filter((key) => /^pf_\d+$/.test(key))
+    .map((key) => {
+      const [priceId, color, size, qty] = metadata[key].split("|");
+      return printfulItem(CATALOG[priceId], { color, size }, Math.max(1, Number(qty) || 1));
+    });
+  if (!items.length) return null;
+  if (items.includes(null)) throw new Error("an item no longer matches the Printful catalog");
+  if (!env.PRINTFUL_API_KEY) throw new Error("PRINTFUL_API_KEY is not configured");
+
+  // Printful caps external_id at 32 characters; the tail of a Stripe session id is unique.
+  const externalId = session.id.slice(-32);
+  const existing = await printfulFetch(env, `/orders/@${externalId}`);
+  if (existing.ok) return { id: (await existing.json()).result.id, duplicate: true };
+
+  const shipping = shippingOf(session);
+  const address = shipping.address || {};
+  const customer = session.customer_details || {};
+  const response = await printfulFetch(env, "/orders", {
+    method: "POST",
+    body: JSON.stringify({
+      external_id: externalId,
+      shipping: "STANDARD",
+      recipient: {
+        name: shipping.name || customer.name,
+        address1: address.line1,
+        address2: address.line2 || undefined,
+        city: address.city,
+        state_code: address.state,
+        country_code: address.country,
+        zip: address.postal_code,
+        phone: customer.phone || undefined,
+        email: customer.email || undefined,
+      },
+      items,
+    }),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(`Printful ${response.status}: ${data.error?.message || data.result || "order failed"}`);
+  return { id: data.result.id };
+};
+
+const sendOrderNotification = async ({ env, session, lineItems, printful }) => {
   if (!env.RESEND_API_KEY) {
     console.warn("Order notification skipped: RESEND_API_KEY is not configured.");
     return;
@@ -88,8 +145,7 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
 
   const to = env.ORDER_NOTIFICATION_TO || "jtrainer@gmail.com";
   const from = env.ORDER_NOTIFICATION_FROM || "Jay Trainer Store <onboarding@resend.dev>";
-  // Newer Stripe API versions move shipping under collected_information.
-  const shipping = session.collected_information?.shipping_details || session.shipping_details || {};
+  const shipping = shippingOf(session);
   const addressLines = formatAddress(shipping);
   const customer = session.customer_details || {};
   const currency = session.currency || "usd";
@@ -99,6 +155,12 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
     amount: formatMoney(item.amount_total, item.currency || currency),
   }));
   const dashboardUrl = `https://dashboard.stripe.com/payments/${session.payment_intent}`;
+  const printfulUrl = "https://www.printful.com/dashboard/default/orders";
+  const printfulLine = !printful
+    ? ""
+    : printful.error
+      ? `PRINTFUL DRAFT FAILED (${printful.error}). Make this order by hand in Printful: ${printfulUrl}`
+      : `Printful draft #${printful.id} is waiting for your approval: ${printfulUrl}`;
 
   const text = [
     "New Jay Trainer store order",
@@ -106,6 +168,7 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
     `Total: ${formatMoney(session.amount_total, currency)}`,
     `Stripe session: ${session.id}`,
     `Stripe payment: ${session.payment_intent || "n/a"}`,
+    ...(printfulLine ? ["", printfulLine] : []),
     "",
     "Customer",
     `Name: ${customer.name || shipping.name || "n/a"}`,
@@ -125,6 +188,7 @@ const sendOrderNotification = async ({ env, session, lineItems }) => {
     <div style="font-family: Inter, Arial, sans-serif; color: #15110f; line-height: 1.5;">
       <h1 style="margin: 0 0 16px;">New Jay Trainer store order</h1>
       <p style="font-size: 18px; margin: 0 0 20px;"><strong>Total:</strong> ${escapeHtml(formatMoney(session.amount_total, currency))}</p>
+      ${printfulLine ? `<p style="margin: 0 0 20px;"><strong>${escapeHtml(printfulLine.replace(printfulUrl, "").replace(/:\s*$/, ""))}</strong><br><a href="${printfulUrl}">Open Printful orders</a></p>` : ""}
       <h2 style="font-size: 16px; margin: 24px 0 8px;">Customer</h2>
       <p style="margin: 0;">${escapeHtml(customer.name || shipping.name || "n/a")}<br>${escapeHtml(customer.email || "n/a")}<br>${escapeHtml(customer.phone || "n/a")}</p>
       <h2 style="font-size: 16px; margin: 24px 0 8px;">Ship to</h2>
@@ -178,12 +242,23 @@ export async function onRequestPost({ request, env }) {
     event.type === "checkout.session.async_payment_succeeded"
   ) {
     const session = event.data.object;
+    // A delayed payment method completes unpaid first; fulfill only once the money is in.
+    const paid = session.payment_status === "paid" || session.payment_status === "no_payment_required";
+    let printful = null;
+    if (paid) {
+      try {
+        printful = await createPrintfulDraft({ env, session });
+      } catch (err) {
+        console.error("Printful draft failed:", err.message);
+        printful = { error: err.message };
+      }
+    }
     try {
       const lineItems = await stripeGet({
         env,
         path: `/checkout/sessions/${session.id}/line_items?limit=100`,
       });
-      await sendOrderNotification({ env, session, lineItems });
+      await sendOrderNotification({ env, session, lineItems, printful });
     } catch (err) {
       console.error("Order notification failed:", err.message);
     }
