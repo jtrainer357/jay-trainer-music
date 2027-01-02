@@ -3,6 +3,18 @@
  * Delegated on document so forms inside soft-navigated <main> content work too.
  */
 (function () {
+  // Save link tags (utm_*) on landing, so a signup on a later page still credits
+  // the link that brought the visitor. Kept for this browser tab only.
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (UTM_KEYS.some((k) => params.get(k))) {
+      const tags = {};
+      UTM_KEYS.forEach((k) => { if (params.get(k)) tags[k] = params.get(k); });
+      sessionStorage.setItem('jtm-utm', JSON.stringify(tags));
+    }
+  } catch (_) { /* storage blocked: signups still work, just untagged */ }
+
   document.addEventListener('submit', async (e) => {
     const form = e.target.closest('.newsletter-form');
     if (!form) return;
@@ -24,6 +36,9 @@
     try {
       const endpoint = form.dataset.action || '/api/newsletter-subscribe';
       const payload = { firstName, email };
+      const pittsburgh = form.querySelector('[name="pittsburgh"]:checked');
+      if (pittsburgh) payload.pittsburgh = pittsburgh.value;
+      try { Object.assign(payload, JSON.parse(sessionStorage.getItem('jtm-utm') || '{}')); } catch (_) {}
       // Optional: route this signup to a specific Kit form (e.g. a lead magnet).
       if (form.dataset.form) payload.form = form.dataset.form;
       const res = await fetch(endpoint, {

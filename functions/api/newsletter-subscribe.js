@@ -4,9 +4,28 @@ const json = (body, status = 200) =>
     headers: { "Content-Type": "application/json" },
   });
 
+// Kit custom fields this form fills. Each must exist in Kit (Subscribers >
+// custom fields) with exactly this key, or Kit drops the value.
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
+
+// Only trusted shapes reach Kit: "yes" or "no" for the Pittsburgh question, and
+// link tags in the site's own format (lower case, digits, hyphens, max 64).
+export function cleanFields(body) {
+  const fields = {};
+  if (body.pittsburgh === "yes" || body.pittsburgh === "no") {
+    fields.pittsburgh_area = body.pittsburgh;
+  }
+  for (const key of UTM_KEYS) {
+    const value = typeof body[key] === "string" ? body[key].trim().toLowerCase() : "";
+    if (/^[a-z0-9-]{1,64}$/.test(value)) fields[key] = value;
+  }
+  return fields;
+}
+
 export async function onRequestPost({ request, env }) {
   try {
-    const { firstName, email, form } = await request.json();
+    const body = await request.json();
+    const { firstName, email, form } = body;
 
     if (!email) {
       return json({ error: "Email is required" }, 400);
@@ -38,6 +57,7 @@ export async function onRequestPost({ request, env }) {
           api_key: env.CONVERTKIT_API_KEY,
           email,
           first_name: firstName || "",
+          fields: cleanFields(body),
         }),
       }
     );

@@ -2812,6 +2812,11 @@
 
   .osf-optional { text-transform: none; letter-spacing: 0; }
 
+  .osf-choice { display: block; border: 0; margin: 0; padding: 0; }
+  .osf-choice legend { padding: 0; margin-bottom: var(--space-sm); }
+  .osf-choice-option { display: inline-flex; align-items: center; gap: var(--space-sm); min-height: var(--tap-target); margin-right: var(--space-2xl); color: var(--ink); cursor: pointer; }
+  .osf-choice-option input { accent-color: var(--slate-blue-deep); width: var(--tap-target-compact); height: var(--tap-target-compact); margin: 0; }
+
   .osf-input {
     padding: var(--space-lg) var(--space-2xl);
     background: var(--white);
