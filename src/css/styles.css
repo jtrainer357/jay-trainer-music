@@ -35,12 +35,12 @@
     z-index: var(--z-base);
     background: var(--media-stain) center / cover no-repeat;
     mix-blend-mode: multiply;
-    opacity: var(--opacity-70);
+    opacity: var(--opacity-40);
     pointer-events: none;
   }
   /* Handhelds: edge to edge so the stain's left edge never shows as a line. */
   @media (max-width: 900px) {
-    .page-stain { inset: 0; width: auto; height: auto; }
+    .page-stain { inset: 0; width: auto; height: auto; opacity: var(--opacity-70); }
   }
 
 
