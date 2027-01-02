@@ -610,11 +610,11 @@
     background: var(--cream);
     border: var(--border-width-hair) solid var(--slate-a15);
     border-radius: var(--radius-lg);
-    padding: var(--space-4xl);
     position: relative;
-    transition: transform var(--duration-base), box-shadow var(--duration-base);
-    cursor: pointer;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
+    transition: transform var(--duration-base), box-shadow var(--duration-base);
   }
 
   .music-card:hover {
@@ -623,17 +623,23 @@
   }
 
   .card-cover {
+    display: block;
     width: 100%;
     aspect-ratio: var(--ratio-square);
     object-fit: cover;
-    margin-bottom: var(--space-2xl);
-    border-radius: var(--radius-sm);
     filter: var(--filter-desat);
     transition: filter var(--duration-base);
   }
 
   .music-card:hover .card-cover {
     filter: var(--filter-full-color);
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: var(--space-3xl) var(--space-3xl) var(--space-2xl);
   }
 
   .card-cover-placeholder {
@@ -671,78 +677,123 @@
   }
 
   .card-sub {
-    font-size: var(--font-size-sm);
-    color: var(--slate-blue-deep);
-    letter-spacing: var(--tracking-caps);
-    text-transform: uppercase;
+    font-size: var(--font-size-base-sm);
+    color: var(--dark-grey);
     margin-bottom: var(--space-2xl);
+  }
+
+  .card-sub:has(+ .card-tracklist-toggle) {
+    margin-bottom: var(--space-sm);
+  }
+
+  .card-foot {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    padding-top: var(--space-xl);
+    border-top: var(--border-width-hair) solid var(--slate-a20);
+  }
+
+  .card-price {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-title-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--bark);
+  }
+
+  .card-price-free {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base-sm);
+    font-weight: var(--weight-regular);
+    color: var(--slate-blue-deep);
   }
 
   .card-actions {
     display: flex;
-    gap: var(--space-lg);
-    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-md);
+    margin-left: auto;
   }
 
-  .card-btn {
-    font-size: var(--font-size-xs);
-    letter-spacing: var(--tracking-wide-caps);
-    text-transform: uppercase;
-    padding: var(--space-sm-plus) var(--space-2xl);
-    text-decoration: none;
-    border-radius: var(--radius-full);
-    transition: all var(--duration-fast);
-    font-family: var(--font-body);
-  }
-
-  .card-btn-listen {
+  .card-play {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--card-control-size);
+    height: var(--card-control-size);
+    border-radius: var(--radius-circle);
     background: var(--bark);
     color: var(--cream);
+    transition: background var(--duration-fast);
   }
 
-  .card-btn-listen:hover {
+  .card-play:hover {
     background: var(--slate-blue-deep);
   }
 
-  .card-btn-dl {
-    background: var(--color-brand-primary);
-    border: none;
-    box-shadow: none;
-    color: var(--bark);
+  .card-play svg {
+    width: var(--card-control-icon);
+    height: var(--card-control-icon);
+    fill: currentColor;
   }
 
-  .card-btn-dl:hover {
+  .card-buy {
+    height: var(--card-control-size);
+    padding: var(--space-0) var(--space-2xl);
+    border: none;
+    box-shadow: none;
+    border-radius: var(--radius-full);
+    background: var(--color-brand-primary);
+    color: var(--bark);
+    font-family: var(--font-body);
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background var(--duration-fast), color var(--duration-fast);
+  }
+
+  .card-buy:hover {
     background: var(--color-brand-primary-hover);
     color: var(--cream);
   }
 
   /* ─── CARD TRACKLIST ─── */
   .card-tracklist-toggle {
-    display: block;
-    width: 100%;
-    background: var(--parchment);
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    background: none;
     border: none;
     box-shadow: none;
-    border-radius: var(--radius-full);
-    padding: var(--space-sm) var(--space-button-y);
+    padding: var(--space-0);
+    margin-bottom: var(--space-2xl);
     font-family: var(--font-body);
-    font-size: var(--font-size-2xs-plus);
-    letter-spacing: var(--tracking-wide-caps);
-    text-transform: uppercase;
+    font-size: var(--font-size-ui);
     color: var(--slate-blue-deep);
     cursor: pointer;
-    margin-bottom: var(--space-xl);
-    transition: all var(--duration-quick);
+  }
+
+  .card-tracklist-toggle::after {
+    content: "";
+    width: var(--space-sm);
+    height: var(--space-sm);
+    border-right: var(--border-width-hair) solid currentColor;
+    border-bottom: var(--border-width-hair) solid currentColor;
+    transform: translateY(calc(var(--space-3xs) * -1)) rotate(var(--toggle-bar-angle));
+    transition: transform var(--duration-fast);
+  }
+
+  .card-tracklist-toggle[aria-expanded="true"]::after {
+    transform: rotate(calc(var(--angle-diagonal) * -1));
   }
 
   .card-tracklist-toggle:hover {
-    background: var(--parchment);
-    border-color: var(--color-brand-primary);
-  }
-
-  .card-tracklist-toggle[aria-expanded="true"] {
-    background: var(--parchment);
-    border-color: var(--color-brand-primary);
+    color: var(--bark);
   }
 
   .card-tracklist {

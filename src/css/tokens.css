@@ -448,6 +448,8 @@
   --grid-record-min: 200px;
   --press-aside-min: 280px;
   --icon-placeholder: 40px;
+  --card-control-size: 34px;
+  --card-control-icon: 14px;
   --tracklist-open-max: 600px;
   --featured-tracklist-max: 280px;
   --featured-image-height-mobile: 280px;
