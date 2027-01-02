@@ -26,14 +26,23 @@
   /* SUBTLE STAIN TEXTURE */
   .page-stain {
     position: fixed;
-    /* Full screen, edge to edge, so no crop line can show on any size. */
-    inset: 0;
+    top: -20%;
+    right: -20%;
+    left: auto;
+    bottom: auto;
+    width: 80%;
+    height: 80%;
     z-index: var(--z-base);
     background: var(--media-stain) center / cover no-repeat;
     mix-blend-mode: multiply;
     opacity: var(--opacity-70);
     pointer-events: none;
   }
+  /* Handhelds: edge to edge so the stain's left edge never shows as a line. */
+  @media (max-width: 900px) {
+    .page-stain { inset: 0; width: auto; height: auto; }
+  }
+
 
   main {
     position: relative;
